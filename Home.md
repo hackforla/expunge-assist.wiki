@@ -11,3 +11,6 @@ The Record Clearance Project initially was created to address new developments f
 
 ### Why do it?
 Clearing your record can help remove barriers to getting a job, housing, and educational opportunities. There are 200,000+ residents of LA county who are eligible for record clearance, and we aim to make that process easier for them.
+
+## Project One Sheet
+You can access our [project one sheet here](https://docs.google.com/document/d/1JFZGKxeEBWVak_GATgIt0Knyr9_gJ15CBirynebb4tg/edit?usp=sharing).
