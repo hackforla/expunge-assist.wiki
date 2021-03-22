@@ -1,25 +1,24 @@
-**_DRAFT NOT YET FILLED OUT_**
 
 ### Introduction
 
-Welcome to the [INSERT PROJECT NAME HERE] team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
+Welcome to the Expunge Assist team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
 
 ***
 
 ### Let's go!
 If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.  
 
-1. Read [Introduction to the Project](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki) if you haven't already read it.  
-1. Join the [INSERT PROJECT NAME HERE](https://hackforla.slack.com/archives/[INSERT-PROJECT-SLACK-ID]) Slack channel and introduce yourself.
-1. Slack our PM [INSERT PM NAME HERE](https://hackforla.slack.com/team/SLACK-MEMBER-ID-FOR-PM) with your Gmail address.
-1. Accept your Google Drive invite to access the [shared folder](INSERT-GOOGLE-FOLDER-URL).
-1. Add yourself to the [Team Roster](INSERT-GOOGLE-SPREADSHEET-LINK) and inform PM after you have done so.
-1. Review the [Glossary](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Glossary).
-1. Attend our weekly meetings on Thursdays at [INSERT MEETING TIMES].  You can find the link pinned in our slack channel.
+1. Read [Introduction to the Project](https://github.com/hackforla/expunge-assist/wiki) if you haven't already read it.  
+1. Join the #expunge-assist(https://hackforla.slack.com/archives/CN8NXTPK5) Slack channel and introduce yourself.
+1. Slack our PMs (Myranda Pierce, Andan Eddy, or Gretchen Howard) (https://hackforla.slack.com/archives/CN8NXTPK5) with your Gmail address.
+1. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/folders/1hBhOeNyjjEaHcWAKSu9eW--FF9HnKNqe?usp=sharing).
+1. Add yourself to the [Team Roster](https://drive.google.com/file/d/12sAwYiQJP4fmEONF6-oUVYFVupTwSkci/view?usp=sharing) and inform PM after you have done so.
+1. Review the [Glossary](https://github.com/hackforla/expunge-assist/wiki/Glossary).
+1. Attend our **biweekly Team Meetings** (alternating Mondays at 6 pm PST) as well as either the **Design & Research Meetings** (Tuesdays at 6 pm PST) or the **Development Meetings** (Thursdays at 6 pm PST).  You can find the zoom links in our slack channel.
 
 
 ***
-
+**_DRAFT NOT YET FILLED OUT_**
 
 ### Who are you?
 
