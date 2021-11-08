@@ -7,3 +7,8 @@
 | Brandon Howard | Product Manager |
 | Tierney Sadowski | UX Designer & Researcher |
 | Daniel Xiao | Tech Lead |
+| Christine Ving | UX/UI Designer |
+| Brad | Frontend Developer |
+| David Greenwold | Frontend Developer |
+
+
