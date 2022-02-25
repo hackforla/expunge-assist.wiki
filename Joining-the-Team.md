@@ -32,15 +32,17 @@ Get acquainted with accessibility: https://www.ada.gov/pcatoolkit/chap5toolkit.h
 
 Click the link that applies to you to find a sequence of immediate action steps:
 
-[Web Developer](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Web-Developer)
+[Web Developer](https://github.com/hackforla/expunge-assist/wiki/Web-Developer)
 
-[UI/UX Designer](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/UI-UX-Designer)
+[UI/UX Designer](https://github.com/hackforla/expunge-assist/wiki/UI-UX-Designer)
 
-[Data Scientist](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Data-Scientist)
+[UI/UX Researcher](https://github.com/hackforla/expunge-assist/wiki/UI-UX-Researcher)
 
-[Content Writer](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Content-Writer)
+[Data Scientist](https://github.com/hackforla/expunge-assist/wiki/Data-Scientist)
 
-[Product Manager/Owner](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Product-Manager-and-Owner)
+[Content Writer](https://github.com/hackforla/expunge-assist/wiki/Content-Writer)
 
-[Other Volunteer](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Other-Volunteer)
+[Product Manager/Owner](https://github.com/hackforla/expunge-assist/wiki/Product-Manager-and-Owner)
+
+[Other Volunteer](https://github.com/hackforla/expunge-assist/wiki/Other-Volunteer)
 
