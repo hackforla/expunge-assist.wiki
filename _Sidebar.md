@@ -7,9 +7,9 @@
 [The Team](The-Team)
 
 ## UX Research
-[Past Reseaarch](Past Research)
+[Past Research](Past-Research)
 
-[Ongoing Researchh](Ongoing Research)
+[Ongoing Research](Ongoing-Research)
 
 ## Information
 [Resources](Resources)
