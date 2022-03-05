@@ -6,7 +6,7 @@
 
 [The Team](The-Team)
 
-##UX Research
+## UX Research
 [Past Reseaarch](Past Research)
 
 [Ongoing Researchh](Ongoing Research)
