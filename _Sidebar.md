@@ -6,6 +6,11 @@
 
 [The Team](The-Team)
 
+##UX Research
+[Past Reseaarch](Past Research)
+
+[Ongoing Researchh](Ongoing Research)
+
 ## Information
 [Resources](Resources)
 
