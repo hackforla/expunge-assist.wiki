@@ -21,8 +21,7 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
    1. Research Meeting (Friday at 11 am PST)
    1. Content Meeting (Tuesday 11 am PST)
 1. If you are a new PM - also attend 1) PM Meeting (Monday at 3 PST) and 2) Org Meeting (Thursday at 4 PST)
-
-either the **Design & Research Meetings** (Tuesdays at 6 pm PST) or the **Development Meetings** (Thursdays at 6 pm PST).  You can find the zoom links in our slack channel.
+You can find the zoom links in our slack channel.
 
 ***
 
