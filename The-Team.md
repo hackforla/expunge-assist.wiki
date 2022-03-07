@@ -1,11 +1,12 @@
 
 | **Name**   |      **Role**      |
 |------------------|-------------------------------------|
-| Daisy | UX/UI Design Lead |
 | Daniel Xiao | Tech Lead |
-| Valeriya Metla | Research PM |
 | Thomas Demoner | Development PM |
-| Brad | Frontend Developer |
-| David Greenwold | Frontend Developer |
+| Daisy | UX/UI Design Lead |
+|       | Desing PM 
+| Ana Maria Lobos | UX Research Lead
+| Valeriya Metla | Research PM |
+| 
 
 
