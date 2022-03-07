@@ -9,12 +9,13 @@ Welcome to the Expunge Assist team! This guide will help get you up to speed on 
 If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.  
 
 1. Read [Introduction to the Project](https://github.com/hackforla/expunge-assist/wiki) if you haven't already read it.  
-1. Join the #expunge-assist(https://hackforla.slack.com/archives/CN8NXTPK5) Slack channel and introduce yourself.
-1. Slack our PMs (Myranda Pierce, Andan Eddy, or Gretchen Howard) (https://hackforla.slack.com/archives/CN8NXTPK5) with your Gmail address.
-1. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/folders/1hBhOeNyjjEaHcWAKSu9eW--FF9HnKNqe?usp=sharing).
-1. Add yourself to the [Team Roster](https://drive.google.com/file/d/12sAwYiQJP4fmEONF6-oUVYFVupTwSkci/view?usp=sharing) and inform PM after you have done so.
-1. Review the [Glossary](https://github.com/hackforla/expunge-assist/wiki/Glossary).
-1. Attend our **biweekly Team Meetings** (alternating Mondays at 6 pm PST) as well as either the **Design & Research Meetings** (Tuesdays at 6 pm PST) or the **Development Meetings** (Thursdays at 6 pm PST).  You can find the zoom links in our slack channel.
+1. Join the #expunge-assist(https://app.slack.com/client/T04502KQX/CN8NXTPK5) Slack channel and introduce yourself.
+1. Slack our PMs (Thomas Demoner and Valeriya Metla) with your desired volunteer role and Gmail address.
+1. PMs will onboard you using [GitHub onboarding issue for UX Researchers](https://github.com/hackforla/expunge-assist/issues/464)
+   1. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/folders/1hBhOeNyjjEaHcWAKSu9eW--FF9HnKNqe?usp=sharing).
+   1. Add yourself to the [Team Roster](https://drive.google.com/file/d/12sAwYiQJP4fmEONF6-oUVYFVupTwSkci/view?usp=sharing) and inform PM after you have done so.
+   1. Review the [Glossary](https://github.com/hackforla/expunge-assist/wiki/Glossary).
+   1. Attend our **biweekly Team Meetings** (alternating Mondays at 6 pm PST) as well as either the **Design & Research Meetings** (Tuesdays at 6 pm PST) or the **Development Meetings** (Thursdays at 6 pm PST).  You can find the zoom links in our slack channel.
 
 ***
 
