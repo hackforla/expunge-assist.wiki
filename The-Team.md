@@ -3,7 +3,8 @@
 |------------------|-------------------------------------|
 | Daniel Xiao | Tech Lead |
 | Thomas Demoner | Development PM |
-| Brad Morgan | Fronted Developer
+| Brad Morgan | Frontend Developer
+| Sydney Walcoff | Frontend Developer
 | Utkarsh Saboo | Full Stack Developer 
 | Daisy Yie | UX/UI Design Lead |
 |       | Desing PM 
