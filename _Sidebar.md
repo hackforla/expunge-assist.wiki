@@ -12,9 +12,9 @@
 [Ongoing Research](Ongoing-Research)
 
 ## UX Content Writing 
-[Past writing] [Past-writing]
+[Past writing](Past-writing)
 
-[Ongoing writing] [Ongoing-writing]
+[Ongoing writing](Ongoing-writing)
 
 ## Information
 [Resources](Resources)
