@@ -12,7 +12,7 @@
 | Cherry Yiu | UX Designer 
 | Ana Maria Lobos | UX Research Lead
 | Valeriya Metla | Research PM |
-| Samantha Hyler | Content Lead and PM
+| Samantha Hyler | Content Writing Lead
 | Irene Sin | Content Writer 
 | Yumeng Luo | UX Researcher 
 | Larisa Gavrilova | UX Researcher 
