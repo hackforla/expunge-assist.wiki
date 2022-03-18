@@ -7,7 +7,7 @@
 | Sydney Walcoff | Frontend Developer
 | Utkarsh Saboo | Full Stack Developer 
 | Daisy Yie | UX/UI Design Lead |
-|       | Desing PM 
+|       | Design PM 
 | Christine Ving | UX Designer 
 | Cherry Yiu | UX Designer 
 | Ana Maria Lobos | UX Research Lead
