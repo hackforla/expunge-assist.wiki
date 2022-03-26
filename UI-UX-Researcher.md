@@ -1,2 +1,1 @@
-[Research Timeline](Research Timeline)
-
+[Research Timeline](https://github.com/hackforla/expunge-assist/wiki/Research-Timeline)
