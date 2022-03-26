@@ -24,6 +24,7 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 You can find the zoom links in our slack channel.
 1. Review [Communication & Style Guidelines](https://drive.google.com/drive/u/0/folders/10aUM9OD_CiIav_0pAvH3VVKBF5mwk2yK) for the project 
 
+
 ***
 
 ### Accessibility standards
