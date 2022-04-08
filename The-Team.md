@@ -6,7 +6,7 @@
 | Brad Morgan | Frontend Developer
 | Sydney Walcoff | Frontend Developer
 | Utkarsh Saboo | Full Stack Developer 
-| Daisy Yie | UX/UI Design Lead |
+| Daisy Yiu | UX/UI Design Lead |
 | Jamie Siu | Design PM 
 | Ana Maria Lobos | UX Research Lead
 | Valeriya Metla | Research PM |
