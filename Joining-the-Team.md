@@ -47,8 +47,6 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [UI/UX Researcher](https://github.com/hackforla/expunge-assist/wiki/UI-UX-Researcher)
 
-[Data Scientist](https://github.com/hackforla/expunge-assist/wiki/Data-Scientist)
-
 [Content Writer](https://github.com/hackforla/expunge-assist/wiki/Content-Writer)
 
 [Product Manager/Owner](https://github.com/hackforla/expunge-assist/wiki/Product-Manager-and-Owner)
