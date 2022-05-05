@@ -10,3 +10,5 @@
 [Resources](Resources)
 
 [Glossary](Glossary)
+
+[Updating Content](Updating-Content)
