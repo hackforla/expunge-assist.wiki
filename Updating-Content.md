@@ -1,5 +1,6 @@
 This article is meant to help those who are not developers update the text content for the project. 
 
+## Guide
 1. To begin, go to the [translation.json file](https://github.com/hackforla/expunge-assist/blob/main/products/statement-generator/public/locales/en/translation.json) on GitHub.
 2. Click the pencil icon to start editing.
 ![update_translation-edit-step](https://user-images.githubusercontent.com/2266545/167044212-cbe4d675-558b-4bf2-a0e7-4635b95e0379.png)
@@ -9,7 +10,7 @@ This article is meant to help those who are not developers update the text conte
 ![update_translation-commit2-step](https://user-images.githubusercontent.com/2266545/167044704-78f12924-2f42-4c95-819c-b8f7223d62ed.png)
 5. Propose changes so it may be reviewed.
 
-Note:
+## Troubleshooting
 `json` is a specific file format for data, and has some structure in order to make it readable for the computer. Some notable oopsies that can occur are
 * No comma between the different entries.
 * Extra comma at the end of an entry that has nothing after it.
