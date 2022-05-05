@@ -13,8 +13,37 @@ This article is meant to help those who are not developers update the text conte
 ## Troubleshooting
 `json` is a specific file format for data, and has some structure in order to make it readable for the computer. Some notable oopsies that can occur are
 * No comma between the different entries.
+  - incorrect: 
+      ```
+      "paragraph1": "blah blah blah"
+      "paragraph2": "blah blah blah"
+      ```
+  - correct: 
+      ```
+      "paragraph1": "blah blah blah",
+      "paragraph2": "blah blah blah"
+      ```
+
 * Extra comma at the end of an entry that has nothing after it.
+  - incorrect: 
+      ```
+      {
+        "paragraph1": "blah blah blah",
+        "paragraph2": "blah blah blah",
+      }
+      ```
+  - correct: 
+      ```
+      {
+        "paragraph1": "blah blah blah",
+        "paragraph2": "blah blah blah"
+      }
+      ```
+
 * Missing quotation marks.
+  - incorrect: `"paragraph1": where are my quotes,`
+  - correct: `"paragraph1": "there's my quotes",`
+
 * Using quotation marks in an entry without using an escape `\` character.
-  - incorrect usage: `"This sentence has multiple "quotes" inside the entry."`
-  - correct usage: `"This sentence has multiple \"quotes\" inside the entry."`
+  - incorrect: `"This sentence has multiple "quotes" inside the entry."`
+  - correct: `"This sentence has multiple \"quotes\" inside the entry."`
