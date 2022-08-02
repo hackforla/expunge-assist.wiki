@@ -11,8 +11,6 @@
 | Jamie Siu | Design PM 
 | Ana Maria Lobos | UX Research Lead
 | Valeriya Metla | Research PM |
-| Samantha Hyler | Content Writer (Lead) & UX Researcher
-| Irene Sin | Content Writer 
 | Yumeng Luo | UX Researcher 
 | Larisa Gavrilova | UX Researcher 
 | Thomas Pietruszewski | UX Researcher 
@@ -21,4 +19,6 @@
 | Nick Doyle | UX Researcher (Lead)
 | Nikita Shah | UX Researcher
 | Alba Garcia | UX Researcher
+| Samantha Hyler | Content Writer (Lead) & UX Researcher
+| Irene Sin | Content Writer 
 
