@@ -23,7 +23,7 @@ Content was established as its own team in June 2021 when two writers joined the
 
 Lori Westphal  [Lori Westphal on Slack]
 
-Samantha Hyler  [Sam H on Slack]
+[Samantha Hyler](https://github.com/hackforla/expunge-assist/issues/assigned/SamHyler)  [Sam H on Slack]
 
 
 ## Timeline 
