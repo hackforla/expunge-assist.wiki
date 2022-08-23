@@ -19,7 +19,7 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
     1. Development Meeting (Thursday at 6pm PST)
     1. Dev/Design/Product Collab. Meeting (Monday at 5pm PST)
     1. Research Meeting (Friday at 11 am PST)
-    1. Content Meeting (Tuesday 11 am PST)
+    1. Content Meeting (Thursday 11 am PST)
     1. If you are a new PM - also attend:
         1) PM Meeting (Monday at 3 PST) and 2) Org Meeting (Thursday at 4 PST)
 1. Review [Communication & Style Guidelines](https://drive.google.com/drive/u/0/folders/10aUM9OD_CiIav_0pAvH3VVKBF5mwk2yK) for the project 
