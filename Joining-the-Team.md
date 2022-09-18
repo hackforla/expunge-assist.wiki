@@ -14,7 +14,6 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 1. PMs will onboard you using the GitHub onboarding issue for your team:
    1. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/folders/1hBhOeNyjjEaHcWAKSu9eW--FF9HnKNqe?usp=sharing).
    1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/12sAwYiQJP4fmEONF6-oUVYFVupTwSkci/edit?usp=sharing&ouid=111226151859288956886&rtpof=true&sd=true) and inform PM after you have done so.
-1. Review the [Glossary](https://github.com/hackforla/expunge-assist/wiki/Glossary).
 1. Attend our **biweekly Team Meetings** (alternating Tuesdays at 5pm PST) as well as meeting for your team (all links in the Slack channel):
     1. Development Meeting (Thursday at 6pm PST)
     1. Dev/Design/Product Collab. Meeting (Monday at 5pm PST)
@@ -23,6 +22,8 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
     1. If you are a new PM - also attend:
         1) PM Meeting (Monday at 3 PST) and 2) Org Meeting (Thursday at 4 PST)
 1. Review [Communication & Style Guidelines](https://drive.google.com/drive/u/0/folders/10aUM9OD_CiIav_0pAvH3VVKBF5mwk2yK) for the project 
+1. Review [HfLA Guide: Kanban for Successfull Open Source Projects (WIP)](https://docs.google.com/document/d/1n-IS8IWxnzfDtgnfRHa2jufRaDHwLeNOXfMx5qF3s4U/edit)
+    1. Review [Basic GitHub HOW-TO GitHub for Expunge Assist Team](https://docs.google.com/document/d/1KuNrH_yKli4gvjdSF7DkPi0GtUArh2axYMJip6LlPFA/edit#)
 
 
 ***
