@@ -20,5 +20,5 @@
 | Nikita Shah | UX Researcher
 | Alba Garcia | UX Researcher
 | Samantha Hyler | Content Writer (Lead) & UX Researcher
-| Irene Sin | Content Writer 
+| Kyle Whitaker | Content Writer 
 
