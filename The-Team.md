@@ -19,6 +19,6 @@
 | Nick Doyle | UX Researcher (Lead)
 | Nikita Shah | UX Researcher
 | Alba Garcia | UX Researcher
-| Samantha Hyler | Content Writer (Lead) & UX Researcher
-| Kyle Whitaker | Content Writer 
+| Samantha Hyler | Content Designer (Lead) & UX Researcher
+| Kyle Whitaker | Content Designer 
 
