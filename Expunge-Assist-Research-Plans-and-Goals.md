@@ -2,6 +2,9 @@
 
 ### Expunge Assist Research Plans and Goals
 
+Below we have detailed all of the research we intend to perform during the Expunge Assist Project.
+
+
 <html>
 <body>
 <!--StartFragment-->
