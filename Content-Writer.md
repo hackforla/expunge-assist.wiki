@@ -19,13 +19,11 @@ Content was established as its own team in June 2021 when two writers joined the
 [Samantha Hyler (Sam)](https://github.com/hackforla/expunge-assist/issues/assigned/SamHyler):  (lead)  [Sam H on Slack]
 
 
-## Past team
+## Past team members
 
 [Irene Sin](https://github.com/hackforla/expunge-assist/issues/assigned/cynphonic)  [Irene on slack]
 
 Lori Westphal  [Lori Westphal on Slack]
-
-[Samantha Hyler](https://github.com/hackforla/expunge-assist/issues/assigned/SamHyler)  [Sam H on Slack]
 
 
 ## Timeline 
