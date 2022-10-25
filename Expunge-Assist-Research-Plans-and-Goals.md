@@ -6,10 +6,10 @@
 <body>
 <!--StartFragment-->
 
-Name of Research | Goal | Length in minutes | Frequency | Day | Plan | Survey/Script
+Name of Research | Goal | Length in minutes | Frequency | Day/Date | Plan | Survey/Script
 -- | -- | -- | -- | -- | -- | --
 Surveys |   |   |   |   |   |  
-Terminology Survey / Prospecting Survey Oct 2022 | Understand terminology used by two key user groups to refer to the processes of (a) clearing a record and (b) submitting a letter to the court. Identify and obtain contact information from legal professionals who work on expungement cases and other target users interested in using EA. | 1-2 | One-Time ~Q4 2022 | N/A | Plan (insert link) | Survey (insert link)
+Terminology Survey / Prospecting Survey Oct 2022 | Understand terminology used by two key user groups to refer to the processes of (a) clearing a record and (b) submitting a letter to the court. Identify and obtain contact information from legal professionals who work on expungement cases and other target users interested in using EA. | 1-2 | One-Time | Q4 2022 | Plan (insert link) | Survey (insert link)
 
 <!--EndFragment-->
 </body>
