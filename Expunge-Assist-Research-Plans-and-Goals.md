@@ -10,7 +10,7 @@ Below we have detailed all of the research we intend to perform during the Expun
 <!--StartFragment-->
 
 Name of Research | Method | Goal | Length in minutes| Day/Date | Plan | Relevant docs&links
--- | -- | -- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | -- | --
 Stakeholder interviews | xxx | Understand how users ... | 30 | 2022-04-01 | Plan (insert link) | Survey (insert link)
 Literature reviews | xxx | Understand how users ... | 30 | 2022-04-01 | Plan (insert link) | Survey (insert link)
 IUT1 | xxx | Understand how users ... | 30 | 2022-04-01 | Plan (insert link) | Survey (insert link)
