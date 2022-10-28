@@ -21,4 +21,5 @@
 | Alba Garcia | UX Researcher
 | Samantha Hyler | Content Designer (Lead) & UX Researcher
 | Kyle Whitaker | Content Designer 
+| Minqi Chai | UX Researcher (Lead)
 
