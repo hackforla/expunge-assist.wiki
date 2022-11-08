@@ -9,6 +9,8 @@
 | Jamie Siu | Design PM 
 | Anita Morales | Design Lead |
 | Serena Sanders | Design Lead |
+| David Lee | UX Designer |
+| Phuong | UX Designer |
 | Samantha Hyler | Content Design Lead & UX Researcher
 | Kyle Whitaker | Content Designer & UX Researcher
 | Sheron Virani | Research PM
