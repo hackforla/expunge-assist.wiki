@@ -6,20 +6,17 @@
 | Brad Morgan | Frontend Developer
 | Sydney Walcoff | Frontend Developer
 | Utkarsh Saboo | Full Stack Developer 
-| Anita Morales | Design |
-| Serena Sanders | Design |
 | Jamie Siu | Design PM 
-| Ana Maria Lobos | UX Research Lead
-| Valeriya Metla | Research PM |
-| Yumeng Luo | UX Researcher 
-| Larisa Gavrilova | UX Researcher 
-| Thomas Pietruszewski | UX Researcher 
-| Rhianna Bennett | UX Researcher 
-| Joanna Steinhardt | UX Researcher (Lead)
-| Nick Doyle | UX Researcher (Lead)
-| Nikita Shah | UX Researcher
-| Alba Garcia | UX Researcher
-| Samantha Hyler | Content Designer (Lead) & UX Researcher
+| Anita Morales | Design Lead |
+| Serena Sanders | Design Lead |
+| Samantha Hyler | Content Design Lead & UX Researcher
 | Kyle Whitaker | Content Designer 
-| Minqi Chai | UX Researcher (Lead)
+| Sheron Virani | Research PM
+| Minqi Chai | UX Research Lead
+| Kelsey Robbins | UX Research Lead
+| Ayah Abo-Basha | UX Researcher
+| Yumeng Luo | UX Researcher 
+| Thomas Pietruszewski | UX Researcher 
+| Nikita Shah | UX Researcher
+| Joanna Steinhardt | UX Researcher
 
