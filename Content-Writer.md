@@ -10,6 +10,8 @@ Content was established as its own team in June 2021 when two writers joined the
 
 [Main Figma - Expunge Assist product](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?node-id=0%3A1)
 
+[Content/Writing Guidelines, on Figma (with intro for new writers)](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?node-id=2%3A19)
+
 [Sandbox for content writing on Figma](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?node-id=2%3A5)
 
 ## Current team
