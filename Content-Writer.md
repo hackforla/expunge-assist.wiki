@@ -98,11 +98,14 @@ June 2022
 * Established a solid collaboration with Design in July 2022 - weekly and soon bi-weekly Design/Content syncs to work on tasks like landing pages, site map, design/content system
 
 
-### Phase 5: Iteration 1 leading up to second internal usability testing
-July 2022- ongoing
-* Content decides to tackle MUST category tasks (so labeled “high priority” in Github)
+### Phase 5: Iteration 1 leading up to second internal usability testing (or IUT 2)
+July 2022- October
+* Content decided to tackle MUST category tasks (so labeled “high priority” in Github)
 * Estimates 1-2 months before completed
 * Based on collaboration with Design, must also prioritize some of the lower prio tasks to help Design complete their MUST tasks before testing (primarily related to new and re-worked content on the landing page and final Letter Generator (LG) page) 
+* 
 
 
-### Phase 6: Iteration 2 leading up to _____
+### Phase 6: Iteration 2, AKA W2 leading up to "Wx" and testing with target users
+November 2022 - ?
+* Content tasks for this period include: improving source of truth for content on figma and better collab with Design, improving Design system for Content, cleaning up the glossary issue. 
