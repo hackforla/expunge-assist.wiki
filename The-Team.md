@@ -10,7 +10,7 @@
 | Anita Morales | Design Lead |
 | Serena Sanders | Design Lead |
 | Samantha Hyler | Content Design Lead & UX Researcher
-| Kyle Whitaker | Content Designer 
+| Kyle Whitaker | Content Designer & UX Researcher
 | Sheron Virani | Research PM
 | Minqi Chai | UX Research Lead
 | Kelsey Robbins | UX Research Lead
