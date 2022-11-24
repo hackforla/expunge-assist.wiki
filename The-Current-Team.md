@@ -3,14 +3,16 @@
 |------------------|-------------------------------------|
 | Daniel Xiao | Tech Lead |
 | Thomas Demoner | Development PM |
-| Brad Morgan | Frontend Developer
+| Lexie Ulven | Development PM |
 | Sydney Walcoff | Frontend Developer
-| Utkarsh Saboo | Full Stack Developer 
-| Jamie Siu | Design PM 
-| Anita Morales | Design Lead |
-| Serena Sanders | Design Lead |
+| Arpita | Frontend Developer
+| Davide Molino | Full Stack Developer 
+| Jamie Siu | Design/Content PM 
+| Anita Morales | Design Co-Lead |
+| Serena Sanders | Design Co-Lead |
 | David Lee | UX Designer |
 | Phuong | UX Designer |
+| Justin Yeh | UX Designer |
 | Samantha Hyler | Content Design Lead & UX Researcher
 | Kyle Whitaker | Content Designer & UX Researcher
 | Sheron Virani | Research PM
