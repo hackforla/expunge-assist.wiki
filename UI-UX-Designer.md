@@ -8,6 +8,17 @@
 
 1. Communicate with PM your interest in being assigned a task.
 
+## Key Resources / Links
+* [Figma](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?t=8Z24mbj6yVw6c8Go-0)
+* [Google Shared Drive](https://drive.google.com/drive/folders/1qR-5gm7a-3h-Zm6Tu8IxDQ6yL488kf1n)
+* [Public Facing Website/Product](https://expungeassist.org/#/)
+* [Github Project Board](https://github.com/hackforla/expunge-assist/projects/1)
+* [Github Project Board - Filtered for Design Issues](https://github.com/hackforla/expunge-assist/projects/1?card_filter_query=label%3A%22role%3A+design%22)
+* Slack Channels **#expunge-assist** / **#expunge-assist-design-and-content** 
+* [Figjam](https://www.figma.com/file/SRsM0BvWhtmFwpg23bKTLB/EA-Internal-Usability-Pilot-Results-(Design%2FContent)?t=8Z24mbj6yVw6c8Go-0)
+* Google Calendar Invites - Please ask Team Leads/PM for invite
+* [Project Team Page on HackForLA](https://www.hackforla.org/projects/expunge-assist.html)
+
 ## Additional Reading
 
 1. This is a [generic software development lifecycle diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing) for Hack for LA. We would like to talk to you about how this project is different.
