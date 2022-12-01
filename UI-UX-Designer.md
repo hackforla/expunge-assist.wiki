@@ -8,6 +8,15 @@
 
 1. Communicate with PM your interest in being assigned a task.
 
+## Weekly Meeting Times
+The UX Design team works closely with other teams under the Expunge Assist project to develop holistic and feasible solutions. One way we promote cross-collaboration is by meeting with our own team and others on a weekly basis. As a UX Designer, we highly encourage you to attend our weekly meetings:
+- **Mondays** from 5pm-6pm PST: Dev + Design Sync
+- **Wednesdays** from 5pm-6pm PST: Design Team Meeting
+- **Fridays** from 9:30am-10:30am PST: Content and Design Sync
+
+If you are unable to attend any of these meetings, please notify the Design Leads and PM. 
+
+
 ## Key Resources / Links
 * [Figma](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?t=8Z24mbj6yVw6c8Go-0)
 * [Google Shared Drive](https://drive.google.com/drive/folders/1qR-5gm7a-3h-Zm6Tu8IxDQ6yL488kf1n)
