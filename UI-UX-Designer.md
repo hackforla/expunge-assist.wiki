@@ -1,8 +1,22 @@
-**_DRAFT NOT YET FILLED OUT_**
+**_DRAFT: Waiting Review_**
+
+The UX Design team is focused on understanding the needs and values of our users to create a usable, meaningful, and accessible product. We are responsible for all aspects of the Expunge Assist website's development, including usability, visual design, and accessibility. Our work touches on all points of the end-to-end user journey and user interactions, thus we value cross-collaboration with teams to better improve our work. 
+
+
+
+We currently are working on the next phase of our website development and are awaiting the results of Internal Usability testing. In this phase, we are working on re-organizing our Figma workspace and improving our Design System. *See our journey here*
 
 ## Starting Checklist
 
-1. Review the ~[Personas and User Stories Board]()~.
+1. Before getting started as a UX Designer, it is important to know the background of the Expunge Assist project. Review the [Onboarding doc](https://docs.google.com/document/d/1rHijfUGbV8G8Q_7yFriNYs9JbSyEQDkM/edit#heading=h.gjdgxs) and [Wiki Intro page](https://github.com/hackforla/expunge-assist/wiki).
+
+1. Learn about our users and review [Personas](https://drive.google.com/file/d/1TdHOnpQnXE41-N0aCxghk4aBKNo-SHXX/view).
+
+1. Review previous [Internal Usability test results](https://docs.google.com/spreadsheets/d/1NfqYUQKl7GRz1-r-vWI0kBWa-mgkXagCDAz9wMAa6Bc/edit#gid=0).
+
+1. Visit the [Expunge Assist website](https://expungeassist.org/#/./) and familiarize yourself with current features.
+
+1. View and learn our current [Design System](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?node-id=2630%3A24725&t=8MeJ4mboU2z1v85C-4).
 
 1. Review the UI/UX issues on the [Project Management Board](https://github.com/hackforla/[INSERT-REPO-NAME]/projects/1?card_filter_query=label%3A%22role%3A+ui%2Fux%22) and identify an actionable backlog item.
 
@@ -14,7 +28,18 @@ The UX Design team works closely with other teams under the Expunge Assist proje
 - **Wednesdays** from 5pm-6pm PST: Design Team Meeting
 - **Fridays** from 9:30am-10:30am PST: Content and Design Sync
 
-If you are unable to attend any of these meetings, please notify the Design Leads and PM. 
+*If you are unable to attend any of these meetings, please notify the Design Leads and PM.* 
+
+## Current Design Team
+
+- Jamie Siu (Design PM)
+- Anita Morales (Design Co-Lead)
+- Serena Sanders (Design Co-Lead)
+- David Lee (UX Designer)
+- Phu (UX Designer)
+- Justin Yeh (UX Designer)
+
+To learn more about the responsibilities of each role on the UX Design team, check out our [Roles and Responsibilities sheet](https://docs.google.com/spreadsheets/d/1v4AZC_1jF0bbYCQevZT5AdymupBQHTX5KDFWcuv7cFk/edit?usp=sharing). 
 
 
 ## Key Resources / Links
