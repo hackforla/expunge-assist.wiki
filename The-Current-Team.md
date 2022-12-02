@@ -24,3 +24,12 @@
 | Nikita Shah | UX Researcher
 | Joanna Steinhardt | UX Researcher
 
+
+## Current Design Team
+
+- Jamie Siu (Design PM)
+- Anita Morales (Design Co-Lead)
+- Serena Sanders (Design Co-Lead)
+- David Lee (UX Designer)
+- Phu (UX Designer)
+- Justin Yeh (UX Designer)
