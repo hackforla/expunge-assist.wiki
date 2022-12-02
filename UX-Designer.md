@@ -18,7 +18,7 @@ We currently are working on the next phase of our website development and are aw
 
 1. View and learn our current [Design System](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?node-id=2630%3A24725&t=8MeJ4mboU2z1v85C-4).
 
-1. Review the UI/UX issues on the [Project Management Board](https://github.com/hackforla/[INSERT-REPO-NAME]/projects/1?card_filter_query=label%3A%22role%3A+ui%2Fux%22) and identify an actionable backlog item.
+1. Review the UI/UX issues on the [EA Project Tracking Board](https://github.com/hackforla/expunge-assist/projects/1?card_filter_query=label%3A%22role%3A+design%22) and identify an actionable backlog item.
 
 1. Communicate with PM your interest in being assigned a task.
 
