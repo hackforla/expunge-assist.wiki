@@ -3,9 +3,6 @@
 The UX Design team is focused on understanding the needs and values of our users to create a usable, meaningful, and accessible product. We are responsible for all aspects of the Expunge Assist website's development, including usability, visual design, and accessibility. Our work touches on all points of the end-to-end user journey and user interactions, thus we value cross-collaboration with teams to better improve our work. 
 
 
-
-We currently are working on the next phase of our website development and are awaiting the results of Internal Usability testing. In this phase, we are working on re-organizing our Figma workspace and improving our Design System. *See our journey here*
-
 ## Starting Checklist
 
 1. Before getting started as a UX Designer, it is important to know the background of the Expunge Assist project. Review the [Onboarding doc](https://docs.google.com/document/d/1rHijfUGbV8G8Q_7yFriNYs9JbSyEQDkM/edit#heading=h.gjdgxs) and [Wiki Intro page](https://github.com/hackforla/expunge-assist/wiki).
