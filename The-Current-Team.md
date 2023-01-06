@@ -16,10 +16,10 @@
 | Samantha Hyler | Content Design Lead & UX Researcher
 | Kyle Whitaker | Content Designer & UX Researcher
 | Sheron Virani | Research PM
-| Minqi Chai | UX Research Lead
+| Yumeng Luo | UX Research Lead
 | Kelsey Robbins | UX Research Lead
 | Ayah Abo-Basha | UX Researcher
-| Yumeng Luo | UX Researcher 
+| Minqi Chai | UX Researcher 
 | Thomas Pietruszewski | UX Researcher 
 | Nikita Shah | UX Researcher
 | Joanna Steinhardt | UX Researcher
