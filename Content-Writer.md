@@ -5,7 +5,7 @@ Last updated: August 2022 by Sam H.
 UX Writing and Content Design are two terms for similar roles.  Content designers work within the design team and focus specifically on the content of websites and apps, designing the words themselves, information architecture, hierarchy, and structure. Content designers can also work with strategy, a higher level process focused on what will happen in content in relation to the other teams, and why.
 
 # Overview
-Content was established as its own team in June 2021 when two writers joined the project - Lori and Sam. Content was built from the ground up by creating the voice, tone, and style for the product, and establishing work flows and processes (for example, for handing off work to Development and how to collaborate with Design). All previous Content/Writing on the product was done by unknown persons. Most likely by the Design team directly in Figma.
+Content was established as its own team in June 2021 when two writers joined the project - Lori and Sam. Content was built from the ground up by creating the voice, tone, and style for the product, and establishing work flows and processes with other teams(for example, for handing off work to Development and how to collaborate with Design and Research). All previous Content/Writing on the product was done by unknown persons. Most likely by the Design team directly in Figma.
 
 ### Resources:
 [Github board filtered by ux writing tasks](https://github.com/hackforla/expunge-assist/projects/1?card_filter_query=label%3A%22role%3A+ux+content+writing%22#card-84520286)
