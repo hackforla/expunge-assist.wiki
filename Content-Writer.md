@@ -1,5 +1,9 @@
 Last updated: August 2022 by Sam H.
 
+# What is UX Writing and Content Design?
+
+UX Writing and Content Design are two terms for similar roles.  Content designers work within the design team and focus specifically on the content of websites and apps, designing the words themselves, information architecture, hierarchy, and structure. Content designers can also work with strategy, a higher level process focused on what will happen in content in relation to the other teams, and why.
+
 # Overview
 Content was established as its own team in June 2021 when two writers joined the project - Lori and Sam. Content was built from the ground up by creating the voice, tone, and style for the product, and establishing work flows and processes (for example, for handing off work to Development and how to collaborate with Design). All previous Content/Writing on the product was done by unknown persons. Most likely by the Design team directly in Figma.
 
@@ -14,18 +18,7 @@ Content was established as its own team in June 2021 when two writers joined the
 
 [Sandbox for content writing on Figma](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?node-id=2%3A5)
 
-## Current team
 
-[Kyle Whitaker](https://github.com/kyle-whitaker) [Kyle Whitaker] on slack
-
-[Samantha Hyler (Sam)](https://github.com/hackforla/expunge-assist/issues/assigned/SamHyler):  (lead)  [Sam H on Slack]
-
-
-## Past team members
-
-[Irene Sin](https://github.com/hackforla/expunge-assist/issues/assigned/cynphonic)  [Irene on slack]
-
-Lori Westphal  [Lori Westphal on Slack]
 
 
 
