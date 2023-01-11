@@ -15,4 +15,5 @@ For the Expunge Assist project, Content was established as its own team in June 
 
 [Main Figma - Expunge Assist product](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?node-id=0%3A1)
 
-[Content/Writing Guidelines, on Figma (with intro and resources for new writers)](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?node-id=2%3A19).  For historical reference, the Content Guidelines were originally written (in 2021) in Google docs  [Writing/Content Guidelines](https://docs.google.com/document/d/1w8iHLEjgBlkwi6jm7XgLoI0RE3JtmUnJtCq3psks1nI/edit) (includes style, voice, tone, and best practices for anyone writing on the team) and are currently most up to date on Figma. 
+[Content/Writing Guidelines, on Figma (with intro and resources for new writers)](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?node-id=2%3A19).  
+*For historical reference, the Content Guidelines were originally written (in 2021) in Google docs  [Writing/Content Guidelines](https://docs.google.com/document/d/1w8iHLEjgBlkwi6jm7XgLoI0RE3JtmUnJtCq3psks1nI/edit) (includes style, voice, tone, and best practices for anyone writing on the team). The current and most up to date version of the guidelines are housed in Figma. 
