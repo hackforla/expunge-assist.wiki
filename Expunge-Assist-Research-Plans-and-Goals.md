@@ -1,6 +1,4 @@
-***Page is a work in progress***
 
-### Expunge Assist Research Plans and Goals
 
 Below we have detailed all of the research we intend to perform during the Expunge Assist Project.
 
@@ -22,3 +20,7 @@ IUT2 - Internal Usability Testing Round 2 | Usability Testing (internal with HfL
 </body>
 </html>
 
+
+---
+### Related Wiki Pages
+- [Research Home](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Research)
