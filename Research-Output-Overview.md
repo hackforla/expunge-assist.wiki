@@ -3,8 +3,8 @@ This page will house all the research done by the Expunge Assist Research team. 
 [Summary of Research Plans and Goals](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Research-Plans-and-Goals)
 
 ## Research Documents by User Group
-* Legal Professionals
-* Justice Impacted Individuals
+* [Legal Professionals](https://github.com/hackforla/expunge-assist/wiki/Legal-Professionals)
+* [Justice Impacted Individuals](https://github.com/hackforla/expunge-assist/wiki/Justice-Impacted-Individuals)
 
 ## Research Documents by Each Plan
 ### Completed
