@@ -1,5 +1,3 @@
-**_DRAFT: Waiting Review_**
-
 The UX Design team is focused on understanding the needs and values of our users to create a usable, meaningful, and accessible product. We are responsible for all aspects of the Expunge Assist website's development, including usability, visual design, and accessibility. Our work touches on all points of the end-to-end user journey and user interactions, thus we value cross-collaboration with teams to better improve our work. 
 
 
