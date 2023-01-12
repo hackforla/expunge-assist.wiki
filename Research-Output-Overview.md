@@ -7,6 +7,6 @@ This page will house all the research done by the Expunge Assist Research team. 
 * Justice Impacted Individuals
 
 ## Research Documents by Each Plan
-# Completed
-# In Progress
-# Future Research
+### Completed
+### In Progress
+### Future Research
