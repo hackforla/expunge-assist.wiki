@@ -1,2 +1,6 @@
-[Research Timeline](https://github.com/hackforla/expunge-assist/wiki/Research-Timeline) | 
-[UX Research Plan and Goals](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Research-Plans-and-Goals)
+### What is UX Research?
+
+### UX Research for Expunge Assist
+
+### Joining the Research Team
+
