@@ -15,3 +15,4 @@ This page will house all the research done by the Expunge Assist Research team. 
 ---
 ### Related Wiki Pages
 - [Research Home](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Research)
+- [Research Output Overview](https://github.com/hackforla/expunge-assist/wiki/Research-Output-Overview)
