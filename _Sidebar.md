@@ -4,7 +4,7 @@
 ## Our Team
 [Joining the Team](Joining-the-Team)
 
-[The Team](The-Team)
+[The Team](The-Current-Team)
 
 ## Information
 [Resources](Resources)
