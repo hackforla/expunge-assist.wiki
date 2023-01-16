@@ -23,6 +23,6 @@
 | Ayah Abo-Basha | UX Researcher
 | Thomas Pietruszewski | UX Researcher 
 | Nikita Shah | UX Researcher
-| Caroline Bäckstrom | UX Researcher 
+| Caroline Bäckström | UX Researcher 
 
 
