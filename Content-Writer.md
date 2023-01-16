@@ -20,3 +20,5 @@ Get in touch with an active PM or the current Content Lead [from the Team Roster
 
 [Content/Writing Guidelines, on Figma (with intro and resources for new writers)](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?node-id=2%3A19).  
 *For historical reference, the Content Guidelines were originally written (in 2021) in Google docs  [Writing/Content Guidelines](https://docs.google.com/document/d/1w8iHLEjgBlkwi6jm7XgLoI0RE3JtmUnJtCq3psks1nI/edit) (includes style, voice, tone, and best practices for anyone writing on the team). The current and most up to date version of the guidelines are housed in Figma. 
+
+[Content Timeline](https://docs.google.com/document/d/1W2zFZxBvFfzLaPlv51LEzQx3J_0fCiy_XlBYjN59IUA/edit#heading=h.ass02svzyll7). Please read the timeline once you are onboarded to get a sense of what has happened previously. The Content Lead need to update this document every quarter for documentation purposes.
