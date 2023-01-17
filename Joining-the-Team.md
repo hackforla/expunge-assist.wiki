@@ -50,7 +50,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [UX Designer](https://github.com/hackforla/expunge-assist/wiki/UX-Designer)
 
-[UX Researcher](https://github.com/hackforla/expunge-assist/wiki/UI-UX-Researcher)
+[UX Researcher](https://github.com/hackforla/expunge-assist/wiki/UX-Researcher). 
 
 [Content Designer/UX Writer](https://github.com/hackforla/expunge-assist/wiki/Content-Writer)
 
