@@ -13,6 +13,7 @@ Get in touch with an active PM or a current Research Lead [from the Team Roster]
 Below are a few resources to get you started. 
 
 [UXR folder in Google Drive](https://drive.google.com/drive/folders/19_poQEFMDggXKmbfkEqF8FwLuCu8d-Qn)
+
 [Research Output Overview](https://github.com/hackforla/expunge-assist/wiki/Research-Output-Overview)
 
 
