@@ -7,6 +7,8 @@ This page will house all the research done by the Expunge Assist Research team. 
 * [Justice Impacted Individuals](https://github.com/hackforla/expunge-assist/wiki/Justice-Impacted-Individuals)
 
 ## Research Documents by Each Plan
+_Note:_ Numbered research plans (Research Plan 1, Research Plan 2, etc.) indicate that the research involves target users. 
+
 ### Completed
 * [Project Background: Stakeholder Interviews](https://github.com/hackforla/expunge-assist/wiki/Project-Background:-Stakeholder-Interviews)
 * [Project Background: Literature Reviews](https://github.com/hackforla/expunge-assist/wiki/Project-Background:-Literature-Reviews)
