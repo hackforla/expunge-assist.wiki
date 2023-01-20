@@ -9,7 +9,7 @@ UX Research at Expunge Assist (EA) has been primarily qualitative and focused on
 ### Joining the Research Team
 Get in touch with an active PM or a current Research Lead [from the Team Roster](https://github.com/hackforla/expunge-assist/wiki/The-Current-Team) for the Expunge Assist project. They can help you with onboarding and any additional resources/reading necessary. 
 
-# Resources
+### Resources
 Below are a few resources to get you started. 
 
 [UXR folder in Google Drive](https://drive.google.com/drive/folders/19_poQEFMDggXKmbfkEqF8FwLuCu8d-Qn)
