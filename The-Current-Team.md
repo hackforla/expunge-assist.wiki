@@ -12,8 +12,7 @@
 | Anita Morales | Design Co-Lead |
 | Serena Sanders | Design Co-Lead |
 | David Lee | UX Designer |
-| Phuong | UX Designer |
-| Phu | UX Designer 
+| Phu | UX Designer |
 | Justin Yeh | UX Designer |
 | Samantha Hyler | Content Design Lead & UX Researcher
 | Kyle Whitaker | Content Designer & UX Researcher
