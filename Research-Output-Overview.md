@@ -10,6 +10,7 @@ This page will house all the research done by the Expunge Assist Research team. 
 ### Completed
 * [Project Background: Stakeholder Interviews](https://github.com/hackforla/expunge-assist/wiki/Project-Background:-Stakeholder-Interviews)
 * [Project Background: Literature Reviews](https://github.com/hackforla/expunge-assist/wiki/Project-Background:-Literature-Reviews)
+* [Internal Usability Testing, Round 1](https://github.com/hackforla/expunge-assist/wiki/Internal-Usability-Testing,-Round-1)
 ### In Progress
 * [Research Plan 1: Information Gathering Survey](https://github.com/hackforla/expunge-assist/wiki/Research-Plan-1:-Information-Gathering-Survey)
 * [Research Plan 2: Terminology Survey](https://github.com/hackforla/expunge-assist/wiki/Research-Plan-2:-Terminology-Survey)
