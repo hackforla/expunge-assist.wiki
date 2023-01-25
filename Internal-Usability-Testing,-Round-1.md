@@ -40,10 +40,10 @@ We also want to:
 
 
 ### Methods
-​​Type: Usability Testing 
-# of participants: 6-8
-Duration: 30 minutes 
-Location: Zoom session
+​​Type: Usability Testing. 
+Number of participants: 6-8. 
+Duration: 30 minutes. 
+Location: Zoom session.
 
 We will have two groups. The first group will receive general instructions. The second group will receive general instructions but instead of creating their own personas as they go through the letter, they will receive a pre-written user profile to test with.
 
