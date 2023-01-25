@@ -3,8 +3,6 @@
 ## Summary of Research
 
 ### Questions
-
-
 Are there any pain points from first time users?
 * Design
 * Is the overall design conducive to the effective creation of a declaration letter?
@@ -55,6 +53,7 @@ Complete
 [Research plan & guide](https://github.com/hackforla/expunge-assist/issues/507); [Success metrics](https://github.com/hackforla/expunge-assist/issues/465); [Usability testing guide](https://github.com/hackforla/expunge-assist/issues/444); [Usability testing research plan](https://github.com/hackforla/expunge-assist/issues/443); [Usability testing plan](https://github.com/hackforla/expunge-assist/issues/442); [Feedback for IUT1](https://github.com/hackforla/expunge-assist/issues/566); [Feedback for IUT1 also](https://github.com/hackforla/expunge-assist/issues/565); [IUT1 test analysis](https://github.com/hackforla/expunge-assist/issues/549); [IUT 1 Report](https://github.com/hackforla/expunge-assist/issues/562)
 
 ## Outstanding Task Items
+None
 
 ## Assets
 Google Drive folders
