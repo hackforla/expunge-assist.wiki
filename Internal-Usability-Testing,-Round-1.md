@@ -4,17 +4,60 @@
 
 ### Questions
 
+
+Are there any pain points from first time users?
+* Design
+* Is the overall design conducive to the effective creation of a declaration letter?
+* Content
+* Did the prompts help users create personalized responses?
+* Does the final product feel like an authentic letter? 
+* What can be improved upon to make the letter more personal?
+
+Ease of Use examinations:
+* Were users able to create a declaration letter using the website? 
+* Do users have to personally edit or alter the declaration letter ? 
+* Did users run into issues using the website and were they able to overcome those issues?
+* Were users able to save the declaration letter in their preferred format?
+* What formats do users select for saving and/or downloading the declaration letter?
+* How long did it take users to create a declaration letter?
+* Do users find the tasks difficult or easy to finish?
+* Are users satisfied with the end result (generated declaration letter)?
+* How do users feel about creating a Declaration Letter?
+* If they are satisfied, what tasks, designs, or usability aspects were satisfactory?
+
 ### Purpose
+The purpose is to gain insight from HfLA volunteers regarding their impressions of the product's design, content, and ease of use. Pilot test the product and establish a baseline for future comparisons.
+
+The main goal of the internal testing is to detect usability problems and make recommendations for further iterations. We want to gain insight on several topics:
+* design
+* content 
+* ease of use
+* satisfaction with the product
+
+We also want to:
+* establish a benchmark for future comparison
+* pilot test the product with volunteers from HfLA in preparation for testing the next iteration of the MVP with 1) individuals who are going through the expungement process and 2) legal professionals who might use the product to assist their clients.
+
 
 ### Methods
+​​Type: Usability Testing 
+# of participants: 6-8
+Duration: 30 minutes 
+Location: Zoom session
+
+We will have two groups. The first group will receive general instructions. The second group will receive general instructions but instead of creating their own personas as they go through the letter, they will receive a pre-written user profile to test with.
+
 
 ## Current Status
+Complete
 
 ## Relevant Issues
 
 ## Outstanding Task Items
 
 ## Assets
+Google Drive folders
+
 
 ***
 
