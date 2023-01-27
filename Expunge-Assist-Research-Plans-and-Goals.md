@@ -24,4 +24,4 @@ IUT2 - Internal Usability Testing Round 2 | Usability Testing (internal with HfL
 ---
 ### Related Wiki Pages
 - [Research Home](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Research)
-- [Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
+- [Research Output Overview](https://github.com/hackforla/expunge-assist/wiki/Research-Output-Overview)
