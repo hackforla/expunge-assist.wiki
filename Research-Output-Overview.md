@@ -10,8 +10,8 @@ This page will house all the research done by the Expunge Assist Research team. 
 _Note:_ Numbered research plans (Research Plan 1, Research Plan 2, etc.) indicate that the research involves target users. 
 
 ### Completed
-* [Project Background: Stakeholder Interviews](https://github.com/hackforla/expunge-assist/wiki/Project-Background:-Stakeholder-Interviews)
-* [Project Background: Literature Reviews](https://github.com/hackforla/expunge-assist/wiki/Project-Background:-Literature-Reviews)
+* [Discovery Research, Phase 1](https://github.com/hackforla/expunge-assist/wiki/Discovery-Research---Phase-1)
+* [Discovery Research, Phase 2](https://github.com/hackforla/expunge-assist/wiki/Discovery-Research-Phase-2)
 * [Internal Usability Testing, Round 1](https://github.com/hackforla/expunge-assist/wiki/Internal-Usability-Testing,-Round-1)
 ### In Progress
 * [Research Plan 1: Information Gathering Survey](https://github.com/hackforla/expunge-assist/wiki/Research-Plan-1:-Information-Gathering-Survey)
