@@ -1,5 +1,3 @@
-Last updated: August 2022 by Sam H.
-
 # What is UX Writing and Content Design?
 
 UX Writing and Content Design are two terms for similar roles. While we don't differentiate the roles at Expunge Assist, the term "Content" is often used to refer to this role and team. 
