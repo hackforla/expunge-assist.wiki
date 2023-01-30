@@ -50,14 +50,44 @@ We will have two groups. The first group will receive general instructions. The 
 Complete
 
 ## Relevant Issues
-[Research plan & guide](https://github.com/hackforla/expunge-assist/issues/507); [Success metrics](https://github.com/hackforla/expunge-assist/issues/465); [Usability testing guide](https://github.com/hackforla/expunge-assist/issues/444); [Usability testing research plan](https://github.com/hackforla/expunge-assist/issues/443); [Usability testing plan](https://github.com/hackforla/expunge-assist/issues/442); [Feedback for IUT1](https://github.com/hackforla/expunge-assist/issues/566); [Feedback for IUT1 also](https://github.com/hackforla/expunge-assist/issues/565); [IUT1 test analysis](https://github.com/hackforla/expunge-assist/issues/549); [IUT 1 Report](https://github.com/hackforla/expunge-assist/issues/562)
+[Research plan & guide](https://github.com/hackforla/expunge-assist/issues/507)
+
+[Success metrics](https://github.com/hackforla/expunge-assist/issues/465)
+
+[Usability testing guide](https://github.com/hackforla/expunge-assist/issues/444)
+
+[Usability testing research plan](https://github.com/hackforla/expunge-assist/issues/443)
+
+[Usability testing plan](https://github.com/hackforla/expunge-assist/issues/442)
+
+[Feedback for IUT1](https://github.com/hackforla/expunge-assist/issues/566)
+
+[Feedback for IUT1 also](https://github.com/hackforla/expunge-assist/issues/565)
+
+[IUT1 test analysis](https://github.com/hackforla/expunge-assist/issues/549)
+
+[IUT 1 Report](https://github.com/hackforla/expunge-assist/issues/562)
 
 ## Outstanding Task Items
 None
 
 ## Assets
 [Google Drive folder](https://drive.google.com/drive/folders/1JAOjtmwxqSeDVpHdl--Inh7mnwVGssUk)
+
 [Research Plan](https://drive.google.com/drive/folders/1JAOjtmwxqSeDVpHdl--Inh7mnwVGssUk)
+
+[All documents IUT1 Folder](https://drive.google.com/drive/folders/1JAOjtmwxqSeDVpHdl--Inh7mnwVGssUk)
+
+[Moderator Guide](https://docs.google.com/document/d/1RPihaS53bJnAF9oTFwglpQj_DUY2j260U0Xn_wNBTd0/edit)
+
+[All session recordings and notes](https://drive.google.com/drive/folders/1ufB6WiSjrNIMN39XYlsD7yUBtVf0FuVm)
+
+[Results Tracker](https://docs.google.com/spreadsheets/d/1NfqYUQKl7GRz1-r-vWI0kBWa-mgkXagCDAz9wMAa6Bc/edit#gid=0)
+
+[Research insights (slides)](https://docs.google.com/presentation/d/1C8ZFBHaPPWqYnUbJjnwkoapPqeQ5vFxd300_ian1O8I/edit#slide=id.g12b13aabb4a_0_35) 
+
+[Final report](https://docs.google.com/document/d/1N0u7c1RwbxglQpLk_lIgbhDnAenMhCwNPazcNHI9aJI/edit#heading=h.gpri51glck6b) 
+
 
 ***
 
