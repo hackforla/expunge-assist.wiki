@@ -56,8 +56,8 @@ Complete
 None
 
 ## Assets
-Google Drive folders
-
+[Google Drive folder](https://drive.google.com/drive/folders/1JAOjtmwxqSeDVpHdl--Inh7mnwVGssUk)
+[Research Plan](https://drive.google.com/drive/folders/1JAOjtmwxqSeDVpHdl--Inh7mnwVGssUk)
 
 ***
 
