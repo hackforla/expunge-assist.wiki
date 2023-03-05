@@ -1,5 +1,4 @@
-**_DRAFT NOT YET FILLED OUT_**
-When we have a shiny glossary it will appear here.
+
 
 <table><tr valign= "bottom"><td>
 <b>Term</b></td>
