@@ -6,6 +6,8 @@
 
 [The Team](The-Current-Team)
 
+[Weekly Monthly Team Meetings](Team-Weekly-Monthly-Meetings)
+
 ## Information
 [Resources](Resources)
 
