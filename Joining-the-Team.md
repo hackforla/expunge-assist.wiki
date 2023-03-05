@@ -8,10 +8,12 @@ Welcome to the Expunge Assist team! This guide will help get you up to speed on 
 1. Read the [HackforLA Guide for New Volunteers](https://www.hackforla.org/getting-started).
 1. Read [Introduction to the Project](https://github.com/hackforla/expunge-assist/wiki). 
 1. Join the #expunge-assist Slack channel and introduce yourself.
+1. Join your respective discipline team Slack channel(s) (e.g. #expunge-assist-design-and-content)
 1. Slack our [PMs/Leads](https://github.com/hackforla/expunge-assist/wiki/The-Current-Team) with your desired volunteer role and email address.
 1. PMs will onboard you using the GitHub onboarding issue for your team:
    1. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/folders/1hBhOeNyjjEaHcWAKSu9eW--FF9HnKNqe?usp=sharing).
    1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/12sAwYiQJP4fmEONF6-oUVYFVupTwSkci/edit?usp=sharing&ouid=111226151859288956886&rtpof=true&sd=true) and inform PM after you have done so.
+1. Review [Team Resources / Bookmark links](https://github.com/hackforla/expunge-assist/wiki/Resources)
 1. Attend [Weekly / Monthly Team Meetings](https://github.com/hackforla/expunge-assist/wiki/Team-Weekly-Monthly-Meetings) according to your discipline. 
 1. Review [Communication & Style Guidelines](https://drive.google.com/drive/u/0/folders/10aUM9OD_CiIav_0pAvH3VVKBF5mwk2yK) for the project 
 1. Review Gudes about using GitHub
