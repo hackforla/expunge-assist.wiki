@@ -11,3 +11,17 @@
 * Team Planning (first Friday every month) - Leads/PM's meet to decide on team goals for month. Please see pinned Slack post in #expunge-assist for schedule
 * Planning Week - During week of Team Planning, all recurring discipline syncs are cancelled. Leads/PM's will meet ad hoc as needed.
 * All-Team Meeting (Tuesday following Planning week) - where team monthly goals are presented, new team members introduced, Q&A open forum
+
+## Holidays
+Our team observes the major federal holidays (meetings are cancelled and discipline teams take the day off) 
+* New Years Eve / New Years 
+* Martin Luther King Jr. Day
+* President's Day
+* Memorial Day
+* Juneteenth
+* Independence Day
+* Labor Day
+* Veteran's Day
+* Thanksgiving
+* Black Friday
+* _Special note for Month of December_ - During December, typically the HackForLA org takes a break for the month. Many project teams also observe this in whole or part, working at a reduced capacity. 
