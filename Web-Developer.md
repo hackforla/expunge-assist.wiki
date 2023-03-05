@@ -1,19 +1,13 @@
-**_DRAFT NOT YET FILLED OUT_**
-
 ## Starting Checklist
 
-1. Read the development [Readme](https://github.com/hackforla/[INSERT-REPO-NAME]/blob/main/README.md) and set up your development environment.
+1. Read the development [Contributing Page](https://github.com/hackforla/expunge-assist/blob/main/products/statement-generator/CONTRIBUTING.md) and set up your development environment. If you need help, please ping the #expunge-assist-dev channel. 
 
-1. Review the project board by the type of issue you are looking for. The [Front End Coding Project Board]([INSERT-BOARD-FILTERED-BY-FRONT-END-LABEL]) or the [Back End Coding Project Board]([INSERT-BOARD-FILTERED-BY-BACK-END-LABEL]). Or you can check out the entire [project board](https://github.com/hackforla/[INSERT-REPO-NAME-HERE]/projects/1) here.
+1. Review the project board using the [Dev Issues filter](https://github.com/hackforla/expunge-assist/projects/1?card_filter_query=label%3A%22role%3A+development%22). 
 
-1. Communicate with the PM about your interest in being assigned a task.
-
-1. Your first commit will likely be an issue labeled good first issue. Check [the board](https://github.com/hackforla/[INSERT-REPO-NAME-HERE]/projects/1?card_filter_query=label%3A%22good+first+issue%22) for those issues. Don't worry if you don't see anything now, we are working on it.
+1. Communicate with the PM and Dev Lead about your interest in being assigned a task.
 
 ## Additional Reading
 
 1. Read about [WCAG 2.0 accessibility standards](https://github.com/civictechindex/CTI-website-frontend/wiki/ADA-Guide) and set up third-party tools for compliance testing.
 
-1. Review notes on [security updates](https://github.com/hackforla/[INSERT-REPO-NAME-HERE]/wiki/Security-Updates).
-
-1. [Site architecture document]() is coming soon.
+1. Review notes on [security updates](https://github.com/hackforla/expunge-assist/wiki/Security-Updates).
