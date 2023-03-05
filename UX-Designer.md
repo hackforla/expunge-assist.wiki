@@ -31,9 +31,10 @@ The UX Design team works closely with other teams under the Expunge Assist proje
 - Jamie Siu (Design PM)
 - Anita Morales (Design Co-Lead)
 - Serena Sanders (Design Co-Lead)
-- David Lee (UX Designer)
 - Phu (UX Designer)
 - Justin Yeh (UX Designer)
+
+[Current Expunge Assist Team](https://github.com/hackforla/expunge-assist/wiki/The-Current-Team)
 
 To learn more about the responsibilities of each role on the UX Design team, check out our [Roles and Responsibilities sheet](https://docs.google.com/spreadsheets/d/1v4AZC_1jF0bbYCQevZT5AdymupBQHTX5KDFWcuv7cFk/edit?usp=sharing). 
 
