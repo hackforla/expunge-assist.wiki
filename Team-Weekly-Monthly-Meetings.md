@@ -9,7 +9,7 @@
 
 ## Monthly Meetings / Notes
 * Team Planning (first Friday every month) - Leads/PM's meet to decide on team goals for month. Please see pinned Slack post in #expunge-assist for schedule
-* Planning Week - During week of Team Planning, all recurring discipline syncs are cancelled. Leads/PM's will meet ad hoc as needed.
+* Planning Week - During the week of Team Planning, all recurring discipline syncs are cancelled. Leads/PM's will meet ad hoc as needed.
 * All-Team Meeting (Tuesday following Planning week) - Entire team / all disciplines meet together. Team monthly goals are shared, new team members are introduced, recognition of team changes and transitions, open forum for Q&A.
 
 ## Holidays
