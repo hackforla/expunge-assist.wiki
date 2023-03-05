@@ -1,0 +1,13 @@
+## Recurring Weekly Meetings
+* Dev/Design/Product Sync Meeting (Monday at 5pm PT / 8pm ET)
+* UX Design Team meeting (Wednesday at 5pm PT / 8pm ET)
+* Content Meeting (Thursday 11am PT / 2pm ET)
+* Content and Design Collaboration Meeting (Friday 9:30am PT / 12:30pm ET)
+* Research Meeting (Friday at 11am PT / 2pm ET)
+* PM Meeting (Monday at 3pm PT / 6pm ET) 
+* PM Meeting with Bonnie/HFLA Org (Thursday at 4pm PT / 7pm ET)
+
+## Monthly Meetings / Notes
+* Team Planning (first Friday every month) - Leads/PM's meet to decide on team goals for month. Please see pinned Slack post in #expunge-assist for schedule
+* Planning Week - During week of Team Planning, all recurring discipline syncs are cancelled. Leads/PM's will meet ad hoc as needed.
+* All-Team Meeting (Tuesday following Planning week) - where team monthly goals are presented, new team members introduced, Q&A open forum
