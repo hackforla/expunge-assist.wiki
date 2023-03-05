@@ -55,6 +55,3 @@ Click the link that applies to you to find a sequence of immediate action steps:
 [Content Designer/UX Writer](https://github.com/hackforla/expunge-assist/wiki/Content-Writer)
 
 [Product Manager/Owner](https://github.com/hackforla/expunge-assist/wiki/Product-Manager-and-Owner)
-
-[Other Volunteer](https://github.com/hackforla/expunge-assist/wiki/Other-Volunteer)
-
