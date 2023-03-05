@@ -1,5 +1,3 @@
-**_Wiki Page Updates in Progress - Please reach out if anything is missing or needs to be updated_**
-
 ### Introduction
 
 Welcome to the Expunge Assist team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
