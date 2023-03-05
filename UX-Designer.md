@@ -49,6 +49,7 @@ To learn more about the responsibilities of each role on the UX Design team, che
 * [Figjam](https://www.figma.com/file/SRsM0BvWhtmFwpg23bKTLB/EA-Internal-Usability-Pilot-Results-(Design%2FContent)?t=8Z24mbj6yVw6c8Go-0)
 * Google Calendar Invites - Please ask Team Leads/PM for invite
 * [Project Team Page on HackForLA](https://www.hackforla.org/projects/expunge-assist.html)
+* [EA Team Resources Wiki Page](https://github.com/hackforla/expunge-assist/wiki/Resources)
 
 ## Additional Reading
 
