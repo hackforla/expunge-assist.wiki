@@ -6,16 +6,17 @@
 | Lexie Ulven | Development PM |
 | Sydney Walcoff | Frontend Developer
 | Arpita | Frontend Developer
-| Davide Molino | Full Stack Developer 
+| Raman Kala | Frontend Developer
+| Ailin C | Frontend Developer
+| Troy Mathis | Frontend Developer
 | Jamie Siu | Design/Content PM 
-| James Shin | PM 
 | Anita Morales | Design Co-Lead |
 | Serena Sanders | Design Co-Lead |
-| David Lee | UX Designer |
 | Phu | UX Designer |
 | Justin Yeh | UX Designer |
 | Samantha Hyler | Content Design Lead & UX Researcher
 | Kyle Whitaker | Content Designer & UX Researcher
+| Alexis Ramos | Content Designer
 | Sheron Virani | Research PM
 | Yumeng Luo | UX Research Lead
 | Kelsey Robbins | UX Research Lead
