@@ -4,7 +4,7 @@
 | Daniel Xiao | Tech Lead |
 | Thomas Demoner | Development PM |
 | Lexie Ulven | Development PM |
-| Sydney Walcoff | Frontend Developer
+| Sydney Walcoff | Dev Lead |
 | Arpita | Frontend Developer
 | Raman Kala | Frontend Developer
 | Ailin C | Frontend Developer
