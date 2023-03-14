@@ -1,7 +1,6 @@
 
 | **Name**   |      **Role**      |
 |------------------|-------------------------------------|
-| Daniel Xiao | Tech Lead |
 | Thomas Demoner | Development PM |
 | Lexie Ulven | Development PM |
 | Sydney Walcoff | Dev Lead |
