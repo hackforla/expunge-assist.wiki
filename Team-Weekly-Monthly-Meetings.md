@@ -4,7 +4,7 @@
 * Content Meeting (Thursday 11am PT / 2pm ET)
 * Content and Design Collaboration Meeting (Friday 9:30am PT / 12:30pm ET)
 * Research Meeting (Friday at 11am PT / 2pm ET)
-* PM Meeting (Monday at 3pm PT / 6pm ET) 
+* PM Meeting (Monday at 4pm PT / 7pm ET) 
 * PM Meeting with Bonnie/HFLA Org (~1st and 3rd Thursday every month at 4pm PT / 7pm ET)
 
 ## Monthly Meetings / Notes
