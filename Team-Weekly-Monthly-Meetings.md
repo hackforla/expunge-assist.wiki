@@ -7,6 +7,8 @@
 * PM Meeting (Monday at 4pm PT / 7pm ET) 
 * PM Meeting with Bonnie/HFLA Org (~1st and 3rd Thursday every month at 4pm PT / 7pm ET)
 
+_Note: Meeting times/schedules will eventually be managed in the [VRMS](https://www.vrms.io/)._
+
 ## Monthly Meetings / Notes
 * Team Planning (first Friday every month at 10:30am PT / 1:30pm ET) - Leads/PM's meet to decide on team goals for month. Please see pinned Slack post in #expunge-assist for schedule
 * Planning Week - During the week of Team Planning, all recurring discipline syncs are cancelled. Leads/PM's will meet ad hoc as needed.
