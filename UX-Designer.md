@@ -28,9 +28,8 @@ The UX Design team works closely with other teams under the Expunge Assist proje
 
 ## Current Design Team
 
-- Jamie Siu (Design PM)
-- Anita Morales (Design Co-Lead)
-- Serena Sanders (Design Co-Lead)
+- Julia Church (Design PM)
+- Anita Morales (Design Lead)
 - Phu (UX Designer)
 - Justin Yeh (UX Designer)
 
