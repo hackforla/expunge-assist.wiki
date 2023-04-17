@@ -17,12 +17,12 @@
 | Samantha Hyler | Content Design Lead & UX Researcher
 | Kyle Whitaker | Content Designer & UX Researcher
 | Alexis Ramos | Content Designer
-| Sheron Virani | Research PM
+| Analicia Mejia Mesinas | Research PM & UX Researcher
 | Yumeng Luo | UX Research Lead
-| Kelsey Robbins | UX Research Lead
-| Ayah Abo-Basha | UX Researcher
-| Thomas Pietruszewski | UX Researcher 
-| Nikita Shah | UX Researcher
-| Caroline Bäckström | UX Researcher 
+| Danielle Meyers | UX Research Lead
+| Sofia Laguna | UX Researcher
+| Carrie Pitzulo | UX Researcher 
+| Kevin Moutoucarpin | UX Researcher
+| Travis Talcott | UX Researcher 
 
 
