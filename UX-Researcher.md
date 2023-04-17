@@ -1,9 +1,9 @@
 ### What is UX Research?
-UX Researchers seek to understand needs, behavior, opinions, motivations, and characteristics of target users through systematically designed research. They often use a mix of qualitative and quantitive methods depending on the research needs questions. UX Researchers will strategize and design end-to-end research and work cross-functionally with other stakeholders on the project. 
+UX Researchers seek to understand needs, behaviors, opinions, motivations, and characteristics of target users through systematically designed research. By understanding their target users, UX Researchers can create the optimal product for them and reduce uncertainty at every stage of the product lifecycle. UX Researchers often use a mix of qualitative and quantitive methods depending on the research needs and questions. They will strategize and design end-to-end research and work cross-functionally with other stakeholders on the project.
 These resources provide more perspectives into what UX Research is: [NNG Cheat sheet](https://www.nngroup.com/articles/ux-research-cheat-sheet/), [Career Foundry](https://careerfoundry.com/en/blog/ux-design/ux-researcher-career-guide/), and [Interaction Design](https://www.interaction-design.org/literature/topics/ux-research).
 
 ### UX Research for Expunge Assist
-UX Research at Expunge Assist (EA) has been primarily qualitative and focused on user testing, discovery research, and desk research. More recently, EA has also used survey methodologies. UXR has a collaborative, team oriented approach and works cross-functionally with other teams like Design and Content to understand product needs and goals and align research tasks. 
+UX Research at Expunge Assist (EA) has been primarily qualitative and focused on user testing, discovery research, and desk research. More recently, EA has also used survey methodologies. UXR at EA seeks to understand two groups of target users - the 'justice-impacted individuals' and legal professionals - in order to create the optimal product for these user groups. UXR has a collaborative, team oriented approach and works cross-functionally with other teams like Design and Content to understand product needs and goals and align research tasks. 
 
 
 ### Joining the Research Team
