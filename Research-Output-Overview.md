@@ -18,7 +18,6 @@ _Note:_ Numbered research plans (Research Plan 1, Research Plan 2, etc.) indicat
 * [Research Plan 2: Terminology Survey](https://github.com/hackforla/expunge-assist/wiki/Research-Plan-2:-Terminology-Survey)
 ### Future Research
 
-
 ---
 ### Related Wiki Pages
 - [Research Home](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Research)
