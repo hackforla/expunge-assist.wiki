@@ -28,6 +28,7 @@ Ongoing
 * Final Report
 
 ## Assets
+
 * [Research Plan](https://docs.google.com/document/d/1HTzlBNJ304NfD9stoEhjfrrVg0KD2Qbm2gkVUJM7KUM/edit?usp=sharing)
 * [Google Drive Folder - RP1](https://drive.google.com/drive/folders/15lFLxUEEQ8JFSFrWwNC4YAkwSO5OYyto)
 
