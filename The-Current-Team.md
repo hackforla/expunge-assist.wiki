@@ -2,7 +2,7 @@
 | **Name**   |      **Role**      |
 |------------------|-------------------------------------|
 | Thomas Demoner | Development PM |
-| Lexie Ulven | Development PM |
+| Lane Mitchell | Development PM |
 | Sydney Walcoff | Dev Lead |
 | Arpita | Frontend Developer |
 | Tom G | Frontend Developer / Advisor |
@@ -11,7 +11,8 @@
 | Troy Mathis | Frontend Developer |
 | Julia Church | Design/Content PM |
 | Anita Morales | Design Co-Lead |
-| Serena Sanders | Design Co-Lead |
+| Elizabeth Brown | UX Designer |
+| Michelle Bui | UX Designer |
 | Phu | UX Designer |
 | Justin Yeh | UX Designer |
 | Samantha Hyler | Content Design Lead & UX Researcher
