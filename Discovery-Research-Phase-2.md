@@ -2,7 +2,7 @@
 
 ## Summary of Research
 
-### Questions
+### Research Questions
 * What is the current, typical process expungement clinic workers go through to help clients fill out their legal declarations?
 * How has the expungement process changed, if at all, from before and after the onset of COVID-19?
 * What are their first impressions of the Expunge Assist (EA) prototype?
