@@ -22,7 +22,6 @@
 | Yumeng Luo | UX Research Lead
 | Danielle Meyers | UX Research Lead
 | Sofia Laguna | UX Researcher
-| Carrie Pitzulo | UX Researcher 
 | Kevin Moutoucarpin | UX Researcher
 | Travis Talcott | UX Researcher 
 
