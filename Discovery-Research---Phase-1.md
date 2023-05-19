@@ -38,7 +38,7 @@ _Stakeholder Interviews:_
 * [Interviews with Participants at Legal Clinics](https://docs.google.com/document/d/1ROOo89beWfjyE_UFcxnovPC03eV-QnyoTAEJ_KS_MVI)
 
 _Personas:_
-* [Record Clearance Event Personas](https://docs.google.com/document/d/1ROOo89beWfjyE_UFcxnovPC03eV-QnyoTAEJ_KS_MVI)
+* [Record Clearance Event Personas](https://drive.google.com/drive/u/0/folders/12-1yK0UMW_XH1Q6sTtlXmq0LjVu7E_Tr)
 * [Legal Clinic Personas](https://docs.google.com/document/d/185mp79LvhY80w7LIctKHiHKO8uCIWRTu)
 
 _Service Map:_
