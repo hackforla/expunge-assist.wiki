@@ -30,6 +30,8 @@ The UX Design team works closely with other teams under the Expunge Assist proje
 
 - Julia Church (Design PM)
 - Anita Morales (Design Lead)
+- Liz Brown (UX Designer)
+- Michelle Bui (UX Designer)
 - Phu (UX Designer)
 - Justin Yeh (UX Designer)
 
