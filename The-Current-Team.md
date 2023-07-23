@@ -4,11 +4,8 @@
 | Thomas Demoner | Development PM |
 | Lane Mitchell | Development PM |
 | Sydney Walcoff | Dev Lead |
-| Arpita | Frontend Developer |
 | Tom G | Frontend Developer / Advisor |
 | Raman Kala | Frontend Developer |
-| Ailin C | Frontend Developer |
-| Troy Mathis | Frontend Developer |
 | Julia Church | Design/Content PM |
 | Anita Morales | Design Co-Lead |
 | Elizabeth Brown | UX Designer |
