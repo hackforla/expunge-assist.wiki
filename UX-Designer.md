@@ -5,9 +5,9 @@ The UX Design team is focused on understanding the needs and values of our users
 
 1. Before getting started as a UX Designer, it is important to know the background of the Expunge Assist project. Review the [Onboarding doc](https://docs.google.com/document/d/1rHijfUGbV8G8Q_7yFriNYs9JbSyEQDkM/edit#heading=h.gjdgxs) and [Wiki Intro page](https://github.com/hackforla/expunge-assist/wiki).
 
-1. Learn about our users and review [Personas](https://drive.google.com/file/d/1TdHOnpQnXE41-N0aCxghk4aBKNo-SHXX/view).
+1. Learn about our users and review [Personas](https://docs.google.com/presentation/d/1Bwl-tzVmd3xIZX5vLFmNKkwjylSExFImo2RMIqvsS0g/edit#slide=id.p).
 
-1. Review previous [Internal Usability test results](https://docs.google.com/spreadsheets/d/1NfqYUQKl7GRz1-r-vWI0kBWa-mgkXagCDAz9wMAa6Bc/edit#gid=0).
+1. Review previous [Internal Usability test results](https://docs.google.com/presentation/d/1PH0c-MvX4HKfiEI9xZHUMM9YJFjGNsplaMNsCNbWqzI/edit#slide=id.geed4b67c62_0_0).
 
 1. Visit the [Expunge Assist website](https://expungeassist.org/#/./) and familiarize yourself with current features.
 
@@ -19,7 +19,7 @@ The UX Design team is focused on understanding the needs and values of our users
 
 ## Weekly Meeting Times
 The UX Design team works closely with other teams under the Expunge Assist project to develop holistic and feasible solutions. One way we promote cross-collaboration is by meeting with our own team and others on a weekly basis. As a UX Designer, we highly encourage you to attend our weekly meetings:
-- **Mondays** from 5pm-6pm PST: Dev + Design Sync
+- **Mondays** from 5:30pm-6:30pm PST: Dev + Design Sync (as needed)
 - **Wednesdays** from 5pm-6pm PST: Design Team Meeting
 - **Fridays** from 9:30am-10:30am PST: Content and Design Sync
 - Additional meeting schedule can be found at the [Team Weekly Monthly Meeting WIki Page](https://github.com/hackforla/expunge-assist/wiki/Team-Weekly-Monthly-Meetings)
@@ -28,12 +28,12 @@ The UX Design team works closely with other teams under the Expunge Assist proje
 
 ## Current Design Team
 
-- Julia Church (Design PM)
-- Anita Morales (Design Lead)
+- Anita Morales (Design Co-lead)
+- Justin Yeh (Design Co-lead)
 - Liz Brown (UX Designer)
 - Michelle Bui (UX Designer)
-- Phu (UX Designer)
-- Justin Yeh (UX Designer)
+- Ugochukwu Onwubu (UX Designer)
+
 
 [Current Expunge Assist Team](https://github.com/hackforla/expunge-assist/wiki/The-Current-Team)
 
