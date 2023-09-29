@@ -11,6 +11,7 @@
 | Michelle Bui | UX Designer |
 | Phu | UX Designer |
 | Justin Yeh | UX Designer |
+| Curtis Barber | Content Design PM |
 | Samantha Hyler | Content Design Lead & UX Researcher
 | Alexis Ramos | Content Designer
 | Audrey Ma | Content Designer
