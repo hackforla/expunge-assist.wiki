@@ -6,7 +6,6 @@
 | Sydney Walcoff | Dev Lead |
 | Tom G | Frontend Developer / Advisor |
 | Raman Kala | Frontend Developer |
-| Julia Church | Design/Content PM |
 | Anita Morales | Design Co-Lead |
 | Elizabeth Brown | UX Designer |
 | Michelle Bui | UX Designer |
@@ -17,10 +16,7 @@
 | Audrey Ma | Content Designer
 | Emma Thrash | Content Designer
 | Analicia Mejia Mesinas | Research PM & UX Researcher
-| Yumeng Luo | UX Research Lead
-| Danielle Meyers | UX Research Lead
 | Sofia Laguna | UX Researcher
-| Kevin Moutoucarpin | UX Researcher
 | Travis Talcott | UX Researcher 
 
 
