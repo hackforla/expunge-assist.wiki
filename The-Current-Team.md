@@ -1,7 +1,6 @@
 
 | **Name**   |      **Role**      |
 |------------------|-------------------------------------|
-| Thomas Demoner | Development PM |
 | Lane Mitchell | Development PM |
 | Sydney Walcoff | Dev Lead |
 | Tom G | Frontend Developer / Advisor |
