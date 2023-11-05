@@ -5,10 +5,7 @@
 
 # Resources
 **Meeting Agenda & Notes**
-
-See [Meetings & Agenda](https://github.com/hackforla/website/wiki/Meetings-and-Agendas) Page
-[Tuesday Dev Meeting](https://github.com/hackforla/website/wiki/Meetings-and-Agendas#website-dev-team-meeting)
-[Sunday All Team Meeting](https://github.com/hackforla/website/wiki/Meetings-and-Agendas#website-team-meeting-all-roles)
+- See [CONTRIBUTING.md](https://github.com/hackforla/expunge-assist/blob/main/CONTRIBUTING.md) for current meeting times
 
 **Project Board**
 
@@ -30,9 +27,8 @@ Issues in Prioritized Backlog Column
 **Guides**
 
 - [CONTRIBUTING.md](https://github.com/hackforla/expunge-assist/blob/main/CONTRIBUTING.md)
-- [](), where you can read about our project management system.
 
-- [Standardized Components](), where you can learn about about how reusable components work on our website. - Does not exist yet
+- [Standardized Components](), where you can learn about how reusable components work on our website. - Does not exist yet
 - [Hack for LA Site Architecture]() - Does not exist yet
 - [How to Review Pull Requests]() - Does not exist yet
 - [How to Create Issues]() - Does not exist yet
