@@ -2,7 +2,6 @@
 
 Name | Role | LinkedIn
 -- | -- | --
-Ailin C | Frontend | linkedin.com/in/ailinluca/
 Alexis Ramos | Content Design/UX Writer | linkedin.com/in/alexisnicoleramos/
 Analicia Mejia Mesinas | UX Research & Product Management | linkedin.com/in/amejiamesinas/
 Anita Morales | UX Design | linkedin.com/in/a-morales
@@ -17,15 +16,12 @@ Hasham Qaiser | Frontend Developer | linkedin.com/in/hasham-qaiser/
 Justin Yeh | UX Design | https://linkedin.com/in/justyeh
 Lane Mitchell | Product Manager | linkedin.com/in/lanemitch/
 Michelle Bui | UX/UI Designer | linkedin.com/in/michellebui--/
-Arpita | Frontend | linkedin.com/in/arpya/
-Tracy N | Frontend | linkedin.com/in/tracy-n/overlay/contact-info/
 Raman Kala | Frontend/Backend | linkedin.com/in/raman-kala-3b1b79213/
 Rong Ann Chou | UX Research | linkedin.com/in/rong-ann-chou/
 Samantha Hyler | Content design lead / Research | linkedin.com/in/samanthahyler
 Sofia Laguna | UX Research | linkedin.com/in/sofialagunaphd/
 Sofia Laguna | UX Research | linkedin.com/in/sofialaguna/
 Sydney Walcoff | Dev Lead | linkedin.com/in/sydneywalcoff
-Tom G | Dev | linkedin.com/in/tomglaz/
 Troy Mathis | Front-End | linkedin.com/in/troy-mathis-dev/
 Ugochukwu Onwubu | UX Designer | linkedin.com/in/ugochukwu-onwubu-a69b1427b/
 Whitney Gould | Frontend Developer | linkedin.com/in/whitney-gould-06062690/
@@ -124,4 +120,7 @@ Yumeng Luo | UX RESEARCH | linkedin.com/in/yumeng-luo-59473b8b/
 Andre Oosthuizen | UX Research | linkedin.com/in/andreuxr/
 Camila Arias | UX Research UX Design | linkedin.com/in/camila-arias/
 Harrison Katz | UX Research | linkedin.com/in/hkatzdev/
-
+Arpita | Frontend | linkedin.com/in/arpya/
+Tracy N | Frontend | linkedin.com/in/tracy-n/overlay/contact-info/
+Tom G | Dev | linkedin.com/in/tomglaz/
+Ailin C | Frontend | linkedin.com/in/ailinluca/
