@@ -21,8 +21,8 @@ Issues in Prioritized Backlog Column
 
 **Tools**
 
-[Figma - Expunge Assist]() - needs to be updated
-[Google Drive - Expunge Assist website team]() - needs to be updated
+- [Figma - Expunge Assist]() - needs to be updated
+- [Google Drive - Expunge Assist team](https://drive.google.com/drive/folders/1qR-5gm7a-3h-Zm6Tu8IxDQ6yL488kf1n?usp=sharing)
 
 **Guides**
 
