@@ -1,5 +1,6 @@
 ## Recurring Weekly Meetings
-* Dev/Design/Product Sync Meeting (Monday at 5pm PT / 8pm ET)
+* Dev/Design/Product Sync Meeting (as needed Monday at 5:30pm PT / 8pm ET)
+* Dev Team Meeting (Thursday at 6pm PT / 9pm ET)
 * UX Design Team meeting (Wednesday at 5pm PT / 8pm ET)
 * Content Meeting (Thursday 11am PT / 2pm ET)
 * Content and Design Collaboration Meeting (Friday 9:30am PT / 12:30pm ET)
