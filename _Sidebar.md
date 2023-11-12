@@ -8,6 +8,8 @@
 
 [Weekly Monthly Team Meetings](Team-Weekly-Monthly-Meetings)
 
+[Web Developer](Web-Developer)
+
 ## Information
 [Resources](Resources)
 
