@@ -42,4 +42,3 @@ Issues in Prioritized Backlog Column
 ### Accessibility
 
 - [W3C Web Accessibility Tutorials](https://www.w3.org/WAI/tutorials/)
-- [WCAG 2.0 Compliance Tools](https://github.com/hackforla/website/wiki/WCAG-2.0-Compliance-Tools)
