@@ -29,7 +29,6 @@ Issues in Prioritized Backlog Column
 - [CONTRIBUTING.md](https://github.com/hackforla/expunge-assist/blob/main/CONTRIBUTING.md)
 
 - [Standardized Components](), where you can learn about how reusable components work on our website. - Does not exist yet
-- [Hack for LA Site Architecture]() - Does not exist yet
 - [How to Review Pull Requests]() - Does not exist yet
 - [How to Create Issues]() - Does not exist yet
 - [How to Read and Interpret Labels]() - Does not exist yet
