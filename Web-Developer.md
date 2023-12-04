@@ -5,7 +5,7 @@
 
 # Resources
 **Meeting Agenda & Notes**
-- See [CONTRIBUTING.md](https://github.com/hackforla/expunge-assist/blob/main/CONTRIBUTING.md) for current meeting times
+- See [CONTRIBUTING.md](https://github.com/hackforla/expunge-assist/blob/main/CONTRIBUTING.md) or [Team Meetings](https://github.com/hackforla/expunge-assist/wiki/Team-Weekly-Monthly-Meetings) for current meeting times
 
 **Project Board**
 
