@@ -38,7 +38,7 @@ Get acquainted with accessibility: https://www.ada.gov/pcatoolkit/chap5toolkit.h
 
 Click the link that applies to you to find a sequence of immediate action steps:
 
-[Frontend Developer](https://github.com/hackforla/expunge-assist/wiki/Frontend-Developer)
+[Web Developer](https://github.com/hackforla/expunge-assist/wiki/Web-Developer)
 
 [UX Designer](https://github.com/hackforla/expunge-assist/wiki/UX-Designer)
 
