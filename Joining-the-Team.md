@@ -16,7 +16,7 @@ Welcome to the Expunge Assist team! This guide will help get you up to speed on 
 1. Review [Team Resources / Bookmark links](https://github.com/hackforla/expunge-assist/wiki/Resources)
 1. Attend [Weekly / Monthly Team Meetings](https://github.com/hackforla/expunge-assist/wiki/Team-Weekly-Monthly-Meetings) according to your discipline. 
 1. Review [Communication & Style Guidelines](https://drive.google.com/drive/u/0/folders/10aUM9OD_CiIav_0pAvH3VVKBF5mwk2yK) for the project 
-1. Review Gudes about using GitHub
+1. Review Guides about using GitHub
     1. [HfLA Guide: Kanban for Successfull Open Source Projects (WIP)](https://docs.google.com/document/d/1n-IS8IWxnzfDtgnfRHa2jufRaDHwLeNOXfMx5qF3s4U/edit)
     1. [HfLA Getting the Most Out of GitHub Issues](https://www.hackforla.org/guide-pages/github-issues.html)
     1. [Basic GitHub HOW-TO GitHub for Expunge Assist Team](https://docs.google.com/document/d/1KuNrH_yKli4gvjdSF7DkPi0GtUArh2axYMJip6LlPFA/edit#)
