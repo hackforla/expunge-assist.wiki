@@ -27,10 +27,10 @@ Issues in Prioritized Backlog Column
 **Guides**
 
 - [CONTRIBUTING.md](https://github.com/hackforla/expunge-assist/blob/main/CONTRIBUTING.md)
+- [How to Create Issues](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Issues)
 
 - [How to Create Pull Requests]() - Does not exist yet
 - [How to Review Pull Requests]() - Does not exist yet
-- [How to Create Issues]() - Does not exist yet
 - [How to Read and Interpret Labels]() - Does not exist yet
 
 - [Project Terminology]() - needs to be updated
