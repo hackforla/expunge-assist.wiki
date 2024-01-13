@@ -1,6 +1,6 @@
 # Introduction
 
-Hey hi hello! This guide is dedicated to the Expunge Assist processes around issues. Issues are a great resource for documenting things like when a bug was found, or a feature was suggested.
+Hey hi hello! This guide is dedicated to the Expunge Assist processes around issues. Issues are a great resource for documenting and tracking things like when a bug was found, or a feature was suggested. 
 
 ## Table of Contents
 * [Introduction](#Introduction) 
@@ -18,9 +18,8 @@ Hey hi hello! This guide is dedicated to the Expunge Assist processes around iss
 ## Types of Issues
 We're reorganizing our issue process to group together related issues into parent and child issues. By breaking up the issues into either smaller actions or team requests and linking them, we are combining the knowledge surrounding that request into a single place.  
 
-* Main Issue - a top-level issue. It may or may not have children issues.
-
-* Child Issue - an issue related to a higher-level issue.
+* Main Issue - a top-level issue. It may or may not have children issues. This issue should cover the umbrella of the request.  
+* Child Issue - an issue related to a higher-level issue. These will often be
 
 For example, if we're implementing a new feature and will need more than one team involved. We'll create a Main Issue describing the feature and listing out the action steps. These will often shake out to be major steps and cross-functional teams' tasks. 
 
@@ -35,15 +34,19 @@ Some questions to ask yourself while writing an overview:
 * How did this issue come up? Is it the child issue?
 * What extra info might be helpful?
 
+User stories are also helpful for putting together an effective overview.
+
+
 ### Action Items
 
-The action items are things to do to complete the issue. When starting an issue, we want to break up an issue into big steps first. This will help determine the scope of the issue. If the action items need more than one person or team to work on them, we'll break the action items into Child Issues.
+The action items are things to do to complete the issue. When starting an issue, we want to break up an issue into big steps first. This will help determine the scope of the issue. If the action items will require more than one person or team to work on them efficiently, we'll break the action items into 'Child Issues'.
 
 ### Resources/Instructions
 
 ### Dependencies
 
 If an issue is _blocked_ by another issue, that issue is given a `dependency` label and placed in the icebox. At the top of the _blocked_ issue, all issues _preventing_ any work on this issue are listed under the `Dependency` title. 
+
 ```
 ### Dependency
 - [ ] #BLOCKING_ISSUE
@@ -70,7 +73,6 @@ Size is an estimate to how much time and how complex an issue may be. We use a p
 You may also see 'good first issue' and 'good second issue' size labels, but these are less common. 
 
 ### Priority
-
 
 ### Role
 
