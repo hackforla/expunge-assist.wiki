@@ -1,17 +1,20 @@
 # Introduction
 
-Hey hi hello! This guide is dedicated to the Expunge Assist processes around issues. Issues are a great resource for documenting and tracking things like when a bug was found, or a feature was suggested. 
+Hey hi hello! This guide is dedicated to the Expunge Assist processes around issues. Issues are a great resource for documenting and tracking events like the status of a request, when a bug was found, or a feature was suggested. 
 
 ## Table of Contents
 * [Introduction](#Introduction) 
 * [About](#About)
    * [Types of Issues](#Types-of-Issues)
+       * [Requests/Tasks](#Requests/Tasks)
+       * [Bug](#Bug)
    * [Anatomy of an Issue](#Anatomy-of-an-Issue)
        * [Overview](#Overview)
        * [Action Items](#Action-Items)
        * [Resources/Instructions](#Resources/Instructions)
        * [Dependencies](#Dependencies)
        * [Labels](#Labels)
+           * 
 * [Process](#Process)
 
 # About
@@ -19,9 +22,23 @@ Hey hi hello! This guide is dedicated to the Expunge Assist processes around iss
 We're reorganizing our issue process to group together related issues into parent and child issues. By breaking up the issues into either smaller actions or team requests and linking them, we are combining the knowledge surrounding that request into a single place.  
 
 * Main Issue - a top-level issue. It may or may not have children issues. This issue should cover the umbrella of the request.  
-* Child Issue - an issue related to a higher-level issue. These will often be
+* Child Issue - an issue related to a larger higher-level issue. Child Issues are action items large enough to require multiple people or teams.
 
-For example, if we're implementing a new feature and will need more than one team involved. We'll create a Main Issue describing the feature and listing out the action steps. These will often shake out to be major steps and cross-functional teams' tasks. 
+For example, if we're implementing a new feature and will need more than one team involved. We'll create a Main Issue describing the feature and listing out the action steps. These will often shake out to be major steps and cross-functional teams' tasks. The Main Task will describe what the feature is, why we're implementing it, and specifications for the request. If the feature requires help from multiple teams, their related issues will be stored as child issues (i.e. Design Glossary Tool Tip, Code Glossary Tool Tip, etc).
+
+### Requests/Tasks
+
+Most issues will fall under this category.
+
+* A content issue to update wording on the website.
+* A development issue to add a github action.
+* A design issue to update the landing page image.
+
+This template will mostly likely need the `Blank Issue` template.
+ 
+### Bug - to be added soon
+
+These issues are for bugs on the website. Did you find a weird glitch on the site? To solve a bug, we need as much information as possible to be able to recreate it. This type of issue will ask lots of questions about your internet browser(chrome, firefox, safari, etc) and your operating system. These are auto-assigned to the Dev lead to review and assign to the team.
 
 ## Anatomy of an Issue
 
@@ -29,19 +46,21 @@ For example, if we're implementing a new feature and will need more than one tea
 The Overview should be a couple sentences describing the issue. This is an important space to put context for the issue, so those assigned to the issue can complete it as efficiently as possible. 
 
 Some questions to ask yourself while writing an overview:
-* What is the issue you're submitting? Is it a bug, a new feature, a content update?
+* What _specifically_ is the issue you're submitting? Is it a bug, a new feature, a content update? Get specific.
 * Why are we doing it?
 * How did this issue come up? Is it the child issue?
-* What extra info might be helpful?
+* What extra info or specifications might be helpful?
 
 User stories are also helpful for putting together an effective overview.
 
 
 ### Action Items
 
-The action items are things to do to complete the issue. When starting an issue, we want to break up an issue into big steps first. This will help determine the scope of the issue. If the action items will require more than one person or team to work on them efficiently, we'll break the action items into 'Child Issues'.
+The action items are steps to complete the issue. When starting an issue, we want to break up an issue into big steps first. This will help determine the scope of the issue. If the action items will require more than one person or team to work on them efficiently, we'll break the action items into 'Child Issues'.
 
 ### Resources/Instructions
+
+This may contain notes and context about how to complete the task. If this task needs a deliverable from another team (like code needing a figma from design), it will be located here.
 
 ### Dependencies
 
@@ -74,11 +93,18 @@ You may also see 'good first issue' and 'good second issue' size labels, but the
 
 ### Priority
 
+Priority is how important an issue is _relevant_ to the other issues. We use a simple system: low, medium, and high.
+
 ### Role
 
-### Feature
+The Role label is to quickly sort the board for relevant tasks to your team. The current team labels are:
+* design
+* development
+* research
+* product management
+* UX content writing 
 
-A feature
+### Feature
 
 ## Milestones
 
