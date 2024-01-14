@@ -14,7 +14,10 @@ Hey hi hello! This guide is dedicated to the Expunge Assist processes around iss
        * [Resources/Instructions](#Resources/Instructions)
        * [Dependencies](#Dependencies)
        * [Labels](#Labels)
-           * 
+           * [Size](#Size)
+           * [Priority](#Priority)
+           * [Role](#Role)
+           * [Feature](#Feature)
 * [Process](#Process)
 
 # About
@@ -106,11 +109,25 @@ The Role label is to quickly sort the board for relevant tasks to your team. The
 
 ### Feature
 
+A feature is a distinctive part of the app that we can reference. 
+
+Feature examples on our app:
+* Letter generator
+* About page
+* FAQ page
+* Landing page
+
+When selecting or creating a feature label, ask yourself
+* is this an enhancement on an existing part of the app? - look through existing labels
+* is this a new addition to the app? - create a new label
+
 ## Milestones
 
 # Process
 
-## Creating Issue
+## Writing an Issue
+
+
 
 
  
