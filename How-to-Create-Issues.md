@@ -18,9 +18,8 @@ Hey hi hello! This guide is dedicated to the Expunge Assist processes around iss
            * [Priority](#Priority)
            * [Role](#Role)
            * [Feature](#Feature)
-* [Process](#Process)
-   * [Creating an Issue](#Creating-an-Issue)
-       * [Choosing a Template](#Choosing-a-Template)
+* [Process of Creating an Issue](#Process-of-Creating-an-Issue)
+   * [Choosing a Template](#Choosing-a-Template)
 
 # About
 ## Types of Issues
@@ -126,13 +125,11 @@ When selecting or creating a feature label, ask yourself
 
 ## Milestones
 
-# Process
+# Process of Creating an Issue
 
-## Creating an Issue
+It all starts here. 
 
-It all starts ~*here*~. 
-
-### Choosing a Template
+## Choosing a Template
 
 
  
