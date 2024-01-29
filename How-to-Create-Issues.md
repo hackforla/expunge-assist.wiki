@@ -19,6 +19,8 @@ Hey hi hello! This guide is dedicated to the Expunge Assist processes around iss
            * [Role](#Role)
            * [Feature](#Feature)
 * [Process](#Process)
+   * [Creating an Issue](#Creating-an-Issue)
+       * [Choosing a Template](#Choosing-a-Template)
 
 # About
 ## Types of Issues
@@ -109,7 +111,7 @@ The Role label is to quickly sort the board for relevant tasks to your team. The
 
 ### Feature
 
-A feature is a distinctive part of the app that we can reference. 
+A feature is a distinctive part of the app that we can reference. HfLA uses an expanded definition organizing other teams' projects into features as well.
 
 Feature examples on our app:
 * Letter generator
@@ -121,13 +123,16 @@ When selecting or creating a feature label, ask yourself
 * is this an enhancement on an existing part of the app? - look through existing labels
 * is this a new addition to the app? - create a new label
 
+
 ## Milestones
 
 # Process
 
-## Writing an Issue
+## Creating an Issue
 
+It all starts ~*here*~. 
 
+### Choosing a Template
 
 
  
