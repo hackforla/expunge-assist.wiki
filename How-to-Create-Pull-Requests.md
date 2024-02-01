@@ -35,7 +35,7 @@ Replace `BRANCHNAME` with the name of your branch.
 - **Open Pull Requests Tab**: Navigate to the 'Pull Requests' tab on your GitHub repository page.
 - **Initiate New Pull Request**: Click the "New pull request" button.
 - **Set Base Branch**: Ensure that the base branch is set to `base:dev`.
-- **Set Compare Branch**: Ensure that the compare branch is set to the local branch you created and are pushing the changes with. 
+- **Set Compare Branch**: Ensure that the compare branch is set to the local branch you created and are pushing the changes with.
 - **Provide PR Details**:
   - **Title**: Create a concise and meaningful title for your PR, use the issue number infront of your title like so: `#411-fix footer` this provides the reviewer with clear insight on what issue this PR is regarding. 
   - **Description**: Add a detailed description of the changes. Explain why these changes are necessary and how they address the issue.
