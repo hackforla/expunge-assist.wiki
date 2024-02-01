@@ -19,7 +19,6 @@ The UX Design team is focused on understanding the needs and values of our users
 
 ## Weekly Meeting Times
 The UX Design team works closely with other teams under the Expunge Assist project to develop holistic and feasible solutions. One way we promote cross-collaboration is by meeting with our own team and others on a weekly basis. As a UX Designer, we highly encourage you to attend our weekly meetings:
-- **Mondays** from 5:30pm-6:30pm PST: Dev + Design Sync (as needed)
 - **Wednesdays** from 5pm-6pm PST: Design Team Meeting
 - **Fridays** from 9:30am-10:30am PST: Content and Design Sync
 - Additional meeting schedule can be found at the [Team Weekly Monthly Meeting WIki Page](https://github.com/hackforla/expunge-assist/wiki/Team-Weekly-Monthly-Meetings)
