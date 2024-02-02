@@ -29,7 +29,7 @@ Issues in Prioritized Backlog Column
 - [CONTRIBUTING.md](https://github.com/hackforla/expunge-assist/blob/main/CONTRIBUTING.md)
 - [How to Create Issues](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Issues)
 
-- [How to Create Pull Requests]() - Does not exist yet
+- [How to Create Pull Requests](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Pull-Requests) 
 - [How to Review Pull Requests]() - Does not exist yet
 - [How to Read and Interpret Labels]() - Does not exist yet
 
