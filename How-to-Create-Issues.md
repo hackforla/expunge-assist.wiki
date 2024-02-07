@@ -25,10 +25,20 @@ Hey hi hello! This guide is dedicated to the Expunge Assist processes around iss
 ## Types of Issues
 We're reorganizing our issue process to group together related issues into parent and child issues. By breaking up the issues into either smaller actions or team requests and linking them, we are combining the knowledge surrounding that request into a single place.  
 
-* Main Issue - a top-level issue. It may or may not have children issues. This issue should cover the umbrella of the request.  
-* Child Issue - an issue related to a larger higher-level issue. Child Issues are action items large enough to require multiple people or teams.
+* Epic Issue - a top-level issue. This type of issue should only be created by PMs and Leads for larger releases.
+* Main Issue - It may or may not have children issues. This issue should cover the umbrella of the request. 
+* Child Issue - an issue related to a larger higher-level issue. Child Issues are action items large enough to require input from multiple people or teams.
 
-For example, if we're implementing a new feature and will need more than one team involved. We'll create a Main Issue describing the feature and listing out the action steps. These will often shake out to be major steps and cross-functional teams' tasks. The Main Task will describe what the feature is, why we're implementing it, and specifications for the request. If the feature requires help from multiple teams, their related issues will be stored as child issues (i.e. Design Glossary Tool Tip, Code Glossary Tool Tip, etc).
+For example, if we're implementing a new feature and will need more than one team involved, we'll create a Main Issue describing the feature and listing out the action steps. These will often shake out to be major steps and cross-functional teams' tasks. The Main Task will describe what the feature is, why we're implementing it, and specifications for the request. If the feature requires help from multiple teams, their related issues will be stored as child issues (i.e. Design Glossary Tool Tip, Code Glossary Tool Tip, etc).
+
+Epics should be used if you have several related Main Issues going on at once. For example if a similar change needs to be made to several pages, we separate the issues because changes from one page do not affect another page. However from a project management standpoint, PMs and Leads need to make sure that all the issues are completed and Epics are a reliable way to do that. TLDR; Epics are a project management tool. 
+
+**Pro tip**
+
+Easily turn action items into child issues by hovering over the action item and clicking the issue icon (circle with center dot).
+
+<img width="502" alt="Screen Shot 2024-02-07 at 3 25 52 PM" src="https://github.com/hackforla/expunge-assist/assets/75542938/c24c6e48-caff-44ef-a3db-f4624ccb4fa8">
+
 
 ### Requests/Tasks
 
@@ -107,16 +117,30 @@ The Role label is to quickly sort the board for relevant tasks to your team. The
 * research
 * product management
 * UX content writing 
+* lead
+
+The `lead` label is added in addition to the other role labels to designate if that teams lead needs to do this task. For example if we had an issue updating github branch securities, it would get a `role: development` label and a `lead` label because only a lead has access to those settings in github. 
+
 
 ### Feature
 
 A feature is a distinctive part of the app that we can reference. HfLA uses an expanded definition organizing other teams' projects into features as well.
 
-Feature examples on our app:
-* Letter generator
+HfLA also differentiates between features and p-features. A p-feature is a literal page or component on the app. A feature may be related to several p-features. For example the Letter Generator is more than just a page or component on the site, so it would be considered a feature, but it's made up of several pages (ex, `/form/introduction`. These pages are all p-features that make up a larger feature, the Letter Generator. 
+
+P-Feature examples on our app:
+* Footer
+* Progress Bar
 * About page
 * FAQ page
 * Landing page
+
+Feature examples
+* Letter Generator
+* Routing (the order of the pages)
+* Any of the flows in the letter generator
+* Design System
+* UX Content Writing
 
 When selecting or creating a feature label, ask yourself
 * is this an enhancement on an existing part of the app? - look through existing labels
@@ -124,6 +148,7 @@ When selecting or creating a feature label, ask yourself
 
 
 ## Milestones
+Milestones are a team-agreed upon goal to which we are trying to get the project. In order to make the status of the project more clear, Team Leads and PMs collaborate to evaluate our current goals to create significant points called 'milestones'. Think of milestones like the steps required to move the project to the next stage. This is increasingly important as we get closer to MVP release. Identifying issues that fall under the current milestone helps determine priority. 
 
 # Process of Creating an Issue
 
