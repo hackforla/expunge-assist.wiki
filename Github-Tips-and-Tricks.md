@@ -1,8 +1,6 @@
-# Github Tips and Tricks
+# Github Hacks
 
-## Tips
-
-## Tricks
+## Hacks
 
 ### Change action items into Child Issues
 
