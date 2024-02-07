@@ -27,7 +27,7 @@ We're reorganizing our issue process to group together related issues into paren
 
 * Epic Issue - a top-level issue. This type of issue should only be created by PMs and Leads for larger releases.
 * Main Issue - It may or may not have children issues. This issue should cover the umbrella of the request. 
-* Child Issue - an issue related to a larger higher-level issue. Child Issues are action items large enough to require input from multiple people or teams.
+* Child Issue - an issue related to a larger higher-level issue. Child Issues are action items large enough require input from multiple people or teams.
 
 For example, if we're implementing a new feature and will need more than one team involved, we'll create a Main Issue describing the feature and listing out the action steps. These will often shake out to be major steps and cross-functional teams' tasks. The Main Task will describe what the feature is, why we're implementing it, and specifications for the request. If the feature requires help from multiple teams, their related issues will be stored as child issues (i.e. Design Glossary Tool Tip, Code Glossary Tool Tip, etc).
 
@@ -35,10 +35,7 @@ Epics should be used if you have several related Main Issues going on at once. F
 
 **Pro tip**
 
-Easily turn action items into child issues by hovering over the action item and clicking the issue icon (circle with center dot).
-
-<img width="502" alt="Screen Shot 2024-02-07 at 3 25 52 PM" src="https://github.com/hackforla/expunge-assist/assets/75542938/c24c6e48-caff-44ef-a3db-f4624ccb4fa8">
-
+Check out [How to Change Action Items into Child Issues](https://github.com/hackforla/expunge-assist/wiki/Github-Tips-and-Tricks#change-action-items-into-child-issues)
 
 ### Requests/Tasks
 
