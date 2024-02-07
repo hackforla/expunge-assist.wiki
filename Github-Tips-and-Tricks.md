@@ -1,5 +1,3 @@
-# Github Hacks
-
 ## Hacks
 
 ### Change action items into Child Issues
