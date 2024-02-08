@@ -28,12 +28,14 @@
 - [DevOps, 8pt](https://github.com/hackforla/expunge-assist/projects/1?card_filter_query=label%3A%22role%3A+development%22+label%3A%22size%3A+8pt%22+label%3A%22devops%22#column-12324237)
 - [DevOps, 13+pt](https://github.com/hackforla/expunge-assist/projects/1?card_filter_query=label%3A%22role%3A+development%22+label%3A%22size%3A+13%2Bpt%22+label%3A%22devops%22#column-12324237)
 
-**Tools**
+## Tools and Guides
+
+### Tools
 
 - [Figma - Expunge Assist]() - needs to be updated
 - [Google Drive - Expunge Assist team](https://drive.google.com/drive/folders/1qR-5gm7a-3h-Zm6Tu8IxDQ6yL488kf1n?usp=sharing)
 
-**Guides**
+### Guides
 
 - [CONTRIBUTING.md](https://github.com/hackforla/expunge-assist/blob/main/CONTRIBUTING.md)
 - [How to Create Issues](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Issues)
@@ -45,8 +47,6 @@
 - [Project Terminology]() - needs to be updated
 - [Design System in Figma](), where you can see reusable components and their classes along with some guidance that might be necessary when you are implementing a feature on the website. - needs to be updated
 
-
-
-### Accessibility
+### Accessibility-specific
 
 - [W3C Web Accessibility Tutorials](https://www.w3.org/WAI/tutorials/)
