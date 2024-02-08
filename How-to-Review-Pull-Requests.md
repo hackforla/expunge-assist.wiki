@@ -128,7 +128,9 @@ Reviewing pull requests (PRs) is a crucial part of maintaining code quality and 
         - Once all feedback has been addressed, the pull request can be assigned to the Dev Lead for final review and merging into the appropriate branch.
         - The Dev Lead ensures that the changes align with the project's goals and standards before merging.
 
-Remember, providing thorough and constructive feedback helps maintain code quality and supports a collaborative development environment. 
+<br>
+
+Providing thorough and constructive feedback helps maintain code quality and supports a collaborative development environment. 
 <br>
 
 Happy reviewing!
