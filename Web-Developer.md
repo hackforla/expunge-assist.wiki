@@ -41,7 +41,7 @@
 - [How to Create Issues](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Issues)
 
 - [How to Create Pull Requests](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Pull-Requests) 
-- [How to Review Pull Requests]() - Does not exist yet
+- [How to Review Pull Requests](https://github.com/hackforla/expunge-assist/wiki/How-to-Review-Pull-Requests)
 - [How to Read and Interpret Labels]() - Does not exist yet
 
 - [Project Terminology]() - needs to be updated
