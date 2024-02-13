@@ -14,9 +14,7 @@ Eizabeth Brown | UX/UI Designer | linkedin.com/in/elizabeth-brown-9390061a
 Genggeng Zhang | UX Research | linkedin.com/in/gzhang5240/
 Hasham Qaiser | Frontend Developer | linkedin.com/in/hasham-qaiser/
 Justin Yeh | UX Design | https://linkedin.com/in/justyeh
-Lane Mitchell | Product Manager | linkedin.com/in/lanemitch/
 Michelle Bui | UX/UI Designer | linkedin.com/in/michellebui--/
-Raman Kala | Frontend/Backend | linkedin.com/in/raman-kala-3b1b79213/
 Rong Ann Chou | UX Research | linkedin.com/in/rong-ann-chou/
 Samantha Hyler | Content design lead / Research | linkedin.com/in/samanthahyler
 Sofia Laguna | UX Research | linkedin.com/in/sofialagunaphd/
@@ -32,6 +30,8 @@ Adam Mitchell | UX Design | linkedin.com/in/adam-mitch3ll/
 
 Name | Role | LinkedIn
 -- | -- | --
+Raman Kala | Frontend/Backend | linkedin.com/in/raman-kala-3b1b79213/
+Lane Mitchell | Product Manager | linkedin.com/in/lanemitch/
 Travis Talcott | UX Research | linkedin.com/in/tntalcott/
 Daniel Xiao | Tech Lead | linkedin.com/in/daniel-xiao-b4928a27/
 Cade Mallett | Frontend |  
