@@ -6,8 +6,9 @@ Hey hi hello! This guide is dedicated to the Expunge Assist processes around iss
 * [Introduction](#Introduction) 
 * [About](#About)
    * [Types of Issues](#Types-of-Issues)
-       * [Requests/Tasks](#Requests/Tasks)
-       * [Bug](#Bug)
+       * [Epics](#Epic-Issue)
+       * [Main Issue](#Main-Issue)
+       * [Request Issue](#Request-Issue)
    * [Anatomy of an Issue](#Anatomy-of-an-Issue)
        * [Overview](#Overview)
        * [Action Items](#Action-Items)
@@ -21,26 +22,30 @@ Hey hi hello! This guide is dedicated to the Expunge Assist processes around iss
 * [Process of Creating an Issue](#Process-of-Creating-an-Issue)
    * [Choosing a Template](#Choosing-a-Template)
    * [Filling Out the Issue](#Filling-Out-The-Issue)
-       * [Noting the Dependencies](#Noting-the-Dependencies)
-       * [Writing the Overview](#Writing-the-Overview)
-       * [Writing the Action Items](#Writing-the-Action-Items)
+       * [Adding The Background](#adding-the-background)
+           * [Noting the Dependencies](#Noting-the-Dependencies)
+           * [Writing the Overview](#Writing-the-Overview)
+           * [Writing the Action Items](#Writing-the-Action-Items)
+       * [Adding the Details](#Adding-the-Details)
+           * [Adding Assignees](#Adding-Assignees)
 
 # About
 ## Types of Issues
-We're reorganizing our issue process to group together related issues into parent and child issues. By breaking up the issues into either smaller actions or team requests and linking them, we are combining the knowledge surrounding that request into a single place.  
+We're reorganizing our issue process to group together related issues into parent and child issues. By breaking up the issues into either smaller actions or team requests and linking them, we are combining the knowledge surrounding that request into a single place.
 
 * Epic Issue - a top-level issue. This type of issue should only be created by PMs and Leads for larger releases. Identified by the label `issue level III: epic`
-* Main Issue - It may or may not have children issues. This issue should cover the umbrella of the request. Identified by the label `issue level III: main`
-* Request Issue - an issue related to a larger higher-level issue. Child Issues are action items large enough require input from multiple people or teams. Identified by the label `issue level III: request`
+* Main Issue - This issue is responsible for tracking the request issue for this feature. Identified by the label `issue level III: main`
+* Request Issue - the smallest type of issue. This issue can be a standalone task or the child issue of a main issue. Identified by the label `issue level III: request`
 
-For example, if we're implementing a new feature and will need more than one team involved, we'll create a Main Issue describing the feature and listing out the action steps. These will often shake out to be major steps and cross-functional teams' tasks. The Main Task will describe what the feature is, why we're implementing it, and specifications for the request. If the feature requires help from multiple teams, their related issues will be stored as child issues (i.e. Design Glossary Tool Tip, Code Glossary Tool Tip, etc).
+### Epic Issue
 
-Epics should be used if you have several related Main Issues going on at once. For example if a similar change needs to be made to several pages, we separate the issues because changes from one page do not affect another page. This allows us to separate the work and get it done quicker. However from a project management standpoint, PMs and Leads need to make sure that all the issues are completed and Epics are a reliable way to do that. TLDR; Epics are a project management tool. 
+Epics should be used if you have several related Main Issues going on at once. For example if a similar change needs to be made to several pages, we separate the issues because changes from one page do not affect another page. This allows us to separate the work and get it done quicker. However from a project management standpoint, PMs and Leads need to make sure that all the issues are completed and Epics are a reliable way to do that. TLDR; Epics are a project management tool managing updates to multiple features.
 
-**Pro tip:** Check out [How to Change Action Items into Child Issues](https://github.com/hackforla/expunge-assist/wiki/Github-Tips-and-Tricks#change-action-items-into-child-issues)
+### Main Issue
 
-### Requests/Tasks
+For example, if we're adding a new feature to the about page and will need more than one team involved, we'll create a Main Issue describing the update and listing out the action steps. These will often shake out to be major steps and cross-functional teams' tasks. The Main Task will describe what the entirety of the update is, why we're implementing it, and specifications for the request. If the feature requires help from multiple teams, their related issues will be stored as separate request issues (i.e. Design Glossary Tool Tip, Code Glossary Tool Tip, etc).
 
+### Request Issue
 Most issues will fall under this category.
 
 * A content issue to update wording on the website.
@@ -48,6 +53,8 @@ Most issues will fall under this category.
 * A design issue to update the landing page image.
 
 This template will mostly likely need the `Blank Issue` template.
+
+**Pro tip:** Check out [How to Change Action Items into Child Issues](https://github.com/hackforla/expunge-assist/wiki/Github-Tips-and-Tricks#change-action-items-into-child-issues)
  
 ### Bug - to be added soon
 
@@ -148,15 +155,19 @@ It all starts here. ✨
 
 We currently only have one, `Blank Issue`, which makes the decision very easy.
 
+You can reach the issues template page [here](https://github.com/hackforla/expunge-assist/issues/new/choose) or through the green `New Issues` button on the [Issues page](https://github.com/hackforla/expunge-assist/issues).
+
 ## Filling out the Issue
 
-### Noting the Dependencies
+### Adding The Background
 
-Add any issues blocking progress on this issue.
+#### Noting the Dependencies
+
+Add any issues blocking progress on this issue. 
 
 For example if there is a request to update an image on the landing page, a design issue (choosing and providing the image) would have to happen before the dev issue can be started. Therefore if we were writing the dev issue, we'd mark the number of the design issue under dependencies.
 
-### Writing the Overview
+#### Writing the Overview
 
 The overview provides all the context and information that someone will need to complete the issue. This is especially important considering our teams are ever-rotating and the person completing the issue is almost definitely not the one who wrote it. 
 
@@ -173,7 +184,7 @@ User stories are also helpful for putting together an effective overview.
 
 It's always better to err on the side of adding too much information, especially on a main issue. A team's lead can always pare down what isn't relevant for the team-specific request issues.
 
-### Writing Action Items
+#### Writing Action Items
 
 This is where a bulk of the decisions about organizing the issue will happen. 
 
@@ -181,23 +192,26 @@ Regardless of issue type, action items are small measurable to-do items required
 
 As you fill out this section, you may notice the action items covering a certain team's domain or just large measurable chunks. A good rule of thumb is that if more than one person is required to complete an issue, it should be broken into smaller issues. When this occurs, you will want to make this a `issue level II: main` issue and [convert the action items into issues](https://github.com/hackforla/expunge-assist/wiki/Github-Tips-and-Tricks#change-action-items-into-child-issues).
 
-### Adding Resources/Notes
+#### Adding Resources/Notes
 
-## Adding the Details
+This space is particularly for any assets needed to complete the issue or notes from the lead. For example as dev lead, I will add files that I think might be relevant for to complete that issue.
+
+### Adding the Details
+
 These are the necessary parts of an issue that exist pretty exclusively for tracking purposes.
 
-### Adding Assignees
+#### Adding Assignees
 
 If there is an obvious team lead you would like to assign this issue to, add them here. 
 
 If not, Leads and PMs will assign this.
 
-### Choosing Labels
+#### Choosing Labels
 
 If you create an issue through the [new issue page on github](https://github.com/hackforla/expunge-assist/issues/new/choose) instead of through [converting an action item to an issue](https://github.com/hackforla/expunge-assist/wiki/Github-Tips-and-Tricks#change-action-items-into-child-issues), the minimum required labels will populate as 'missing'. For ex, `role: missing`. Replace at a minimum the `role` and `feature` labels. If you are unsure about `size` or `priority`, leave for Leads and PMs to add.
 
 
-### Adding the Project
+#### Adding the Project
 
 In order for this issue to show up on our 'Expunge Assist Project Tracking' board and be tracked accordingly, the issue has to be manually added to the board. 
 
@@ -205,6 +219,6 @@ In order for this issue to show up on our 'Expunge Assist Project Tracking' boar
 
 After it's added, it will automatically be routed to the `new issue approval` column. Leave it there. This is notifies PMs and Leads there is a new issue to review and assign priority. 
 
-### Adding the Milestone
+#### Adding the Milestone
 
  If you are aware of the milestone we are currently working toward, add it. Otherwise, team leads and PMs will add it.
