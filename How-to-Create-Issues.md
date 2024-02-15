@@ -20,6 +20,10 @@ Hey hi hello! This guide is dedicated to the Expunge Assist processes around iss
            * [Feature](#Feature)
 * [Process of Creating an Issue](#Process-of-Creating-an-Issue)
    * [Choosing a Template](#Choosing-a-Template)
+   * [Filling Out the Issue](#Filling-Out-The-Issue)
+       * [Noting the Dependencies](#Noting-the-Dependencies)
+       * [Writing the Overview](#Writing-the-Overview)
+       * [Writing the Action Items](#Writing-the-Action-Items)
 
 # About
 ## Types of Issues
@@ -146,7 +150,11 @@ We currently only have one, `Blank Issue`, which makes the decision very easy.
 
 ## Filling out the Issue
 
-### Dependencies
+### Noting the Dependencies
+
+Add any issues blocking progress on this issue.
+
+For example if there is a request to update an image on the landing page, a design issue (choosing and providing the image) would have to happen before the dev issue can be started. Therefore if we were writing the dev issue, we'd mark the number of the design issue under dependencies.
 
 ### Writing the Overview
 
@@ -171,16 +179,32 @@ This is where a bulk of the decisions about organizing the issue will happen.
 
 Regardless of issue type, action items are small measurable to-do items required to complete the issue. 
 
-
 As you fill out this section, you may notice the action items covering a certain team's domain or just large measurable chunks. A good rule of thumb is that if more than one person is required to complete an issue, it should be broken into smaller issues. When this occurs, you will want to make this a `issue level II: main` issue and [convert the action items into issues](https://github.com/hackforla/expunge-assist/wiki/Github-Tips-and-Tricks#change-action-items-into-child-issues).
 
 ### Adding Resources/Notes
 
-## Adding Details
+## Adding the Details
+These are the necessary parts of an issue that exist pretty exclusively for tracking purposes.
 
-### Labels
+### Adding Assignees
 
-### Project
+If there is an obvious team lead you would like to assign this issue to, add them here. 
 
-### Milestone
- 
+If not, Leads and PMs will assign this.
+
+### Choosing Labels
+
+If you create an issue through the [new issue page on github](https://github.com/hackforla/expunge-assist/issues/new/choose) instead of through [converting an action item to an issue](https://github.com/hackforla/expunge-assist/wiki/Github-Tips-and-Tricks#change-action-items-into-child-issues), the minimum required labels will populate as 'missing'. For ex, `role: missing`. Replace at a minimum the `role` and `feature` labels. If you are unsure about `size` or `priority`, leave for Leads and PMs to add.
+
+
+### Adding the Project
+
+In order for this issue to show up on our 'Expunge Assist Project Tracking' board and be tracked accordingly, the issue has to be manually added to the board. 
+
+<img width="335" alt="Screenshot 2024-02-14 at 7 04 33 PM" src="https://github.com/hackforla/expunge-assist/assets/75542938/eba75b69-d187-4cf9-ad47-7a0a0af5547f">
+
+After it's added, it will automatically be routed to the `new issue approval` column. Leave it there. This is notifies PMs and Leads there is a new issue to review and assign priority. 
+
+### Adding the Milestone
+
+ If you are aware of the milestone we are currently working toward, add it. Otherwise, team leads and PMs will add it.
