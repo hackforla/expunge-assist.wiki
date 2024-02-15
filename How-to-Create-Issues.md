@@ -25,13 +25,13 @@ Hey hi hello! This guide is dedicated to the Expunge Assist processes around iss
 ## Types of Issues
 We're reorganizing our issue process to group together related issues into parent and child issues. By breaking up the issues into either smaller actions or team requests and linking them, we are combining the knowledge surrounding that request into a single place.  
 
-* Epic Issue - a top-level issue. This type of issue should only be created by PMs and Leads for larger releases.
-* Main Issue - It may or may not have children issues. This issue should cover the umbrella of the request. 
-* Child Issue - an issue related to a larger higher-level issue. Child Issues are action items large enough require input from multiple people or teams.
+* Epic Issue - a top-level issue. This type of issue should only be created by PMs and Leads for larger releases. Identified by the label `issue level III: epic`
+* Main Issue - It may or may not have children issues. This issue should cover the umbrella of the request. Identified by the label `issue level III: main`
+* Request Issue - an issue related to a larger higher-level issue. Child Issues are action items large enough require input from multiple people or teams. Identified by the label `issue level III: request`
 
 For example, if we're implementing a new feature and will need more than one team involved, we'll create a Main Issue describing the feature and listing out the action steps. These will often shake out to be major steps and cross-functional teams' tasks. The Main Task will describe what the feature is, why we're implementing it, and specifications for the request. If the feature requires help from multiple teams, their related issues will be stored as child issues (i.e. Design Glossary Tool Tip, Code Glossary Tool Tip, etc).
 
-Epics should be used if you have several related Main Issues going on at once. For example if a similar change needs to be made to several pages, we separate the issues because changes from one page do not affect another page. However from a project management standpoint, PMs and Leads need to make sure that all the issues are completed and Epics are a reliable way to do that. TLDR; Epics are a project management tool. 
+Epics should be used if you have several related Main Issues going on at once. For example if a similar change needs to be made to several pages, we separate the issues because changes from one page do not affect another page. This allows us to separate the work and get it done quicker. However from a project management standpoint, PMs and Leads need to make sure that all the issues are completed and Epics are a reliable way to do that. TLDR; Epics are a project management tool. 
 
 **Pro tip:** Check out [How to Change Action Items into Child Issues](https://github.com/hackforla/expunge-assist/wiki/Github-Tips-and-Tricks#change-action-items-into-child-issues)
 
@@ -52,16 +52,7 @@ These issues are for bugs on the website. Did you find a weird glitch on the sit
 ## Anatomy of an Issue
 
 ### Overview
-The Overview should be a couple sentences describing the issue. This is an important space to put context for the issue, so those assigned to the issue can complete it as efficiently as possible. 
-
-Some questions to ask yourself while writing an overview:
-* What _specifically_ is the issue you're submitting? Is it a bug, a new feature, a content update? Get specific.
-* Why are we doing it?
-* How did this issue come up? Is it the child issue?
-* What extra info or specifications might be helpful?
-
-User stories are also helpful for putting together an effective overview.
-
+The Overview should be a couple sentences describing the issue. This is an important space to put context for the issue, so those assigned to the issue can complete it as efficiently as possible. Err on the side of adding too much information rather than too little. 
 
 ### Action Items
 
@@ -143,13 +134,53 @@ When selecting or creating a feature label, ask yourself
 
 
 ## Milestones
-Milestones are a team-agreed upon goal to which we are trying to get the project. In order to make the status of the project more clear, Team Leads and PMs collaborate to evaluate our current goals to create significant points called 'milestones'. Think of milestones like the steps required to move the project to the next stage. This is increasingly important as we get closer to MVP release. Identifying issues that fall under the current milestone helps determine priority. 
+Milestones are a team-agreed upon goal to which we are trying to get the project. In order to make the status of the project more clear, Team Leads and PMs collaborate to evaluate our current goals to create significant points called 'milestones'. Think of milestones like the steps required to move the project to the next stage. This is increasingly important as we get closer to MVP release. Identifying issues that fall under the current milestone helps determine priority. These will be set by Team Leads and PMs.
 
 # Process of Creating an Issue
 
-It all starts here. 
+It all starts here. ✨ 
 
 ## Choosing a Template
 
+We currently only have one, `Blank Issue`, which makes the decision very easy.
 
+## Filling out the Issue
+
+### Dependencies
+
+### Writing the Overview
+
+The overview provides all the context and information that someone will need to complete the issue. This is especially important considering our teams are ever-rotating and the person completing the issue is almost definitely not the one who wrote it. 
+
+Some questions to ask yourself while writing an overview:
+* What _specifically_ is the issue you're submitting? Is it a bug, a new feature, a content update? Get specific.
+* Why are we doing it?
+* How did this issue come up? Is it the related to another issue?
+* What extra info or specifications might be helpful?
+
+User stories are also helpful for putting together an effective overview.
+* What kind of user would want this feature?
+* As a user, why is it useful?
+* If it's a UX improvement, how would a user encounter that situation?
+
+It's always better to err on the side of adding too much information, especially on a main issue. A team's lead can always pare down what isn't relevant for the team-specific request issues.
+
+### Writing Action Items
+
+This is where a bulk of the decisions about organizing the issue will happen. 
+
+Regardless of issue type, action items are small measurable to-do items required to complete the issue. 
+
+
+As you fill out this section, you may notice the action items covering a certain team's domain or just large measurable chunks. A good rule of thumb is that if more than one person is required to complete an issue, it should be broken into smaller issues. When this occurs, you will want to make this a `issue level II: main` issue and [convert the action items into issues](https://github.com/hackforla/expunge-assist/wiki/Github-Tips-and-Tricks#change-action-items-into-child-issues).
+
+### Adding Resources/Notes
+
+## Adding Details
+
+### Labels
+
+### Project
+
+### Milestone
  
