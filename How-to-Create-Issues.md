@@ -12,7 +12,7 @@ Hey hi hello! This guide is dedicated to the Expunge Assist processes around iss
    * [Anatomy of an Issue](#Anatomy-of-an-Issue)
        * [Overview](#Overview)
        * [Action Items](#Action-Items)
-       * [Resources/Instructions](#Resources/Instructions)
+       * [Resources/Instructions](#ResourcesInstructions)
        * [Dependencies](#Dependencies)
        * [Labels](#Labels)
            * [Size](#Size)
@@ -25,9 +25,12 @@ Hey hi hello! This guide is dedicated to the Expunge Assist processes around iss
        * [Adding The Background](#adding-the-background)
            * [Noting the Dependencies](#Noting-the-Dependencies)
            * [Writing the Overview](#Writing-the-Overview)
-           * [Writing the Action Items](#Writing-the-Action-Items)
+           * [Writing Action Items](#Writing-Action-Items)
        * [Adding the Details](#Adding-the-Details)
            * [Adding Assignees](#Adding-Assignees)
+           * [Choosing Labels](#Choosing-Labels)
+           * [Adding the Project](#Adding-the-Project)
+           * [Adding the Milestone](#Adding-the-Milestone)
 
 # About
 ## Types of Issues
