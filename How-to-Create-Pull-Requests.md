@@ -1,37 +1,32 @@
-## How to Create a New Pull Request 
+# Introduction
 
-Creating a Pull Request (PR) is an essential step in the development process, allowing you to propose your changes and collaborate effectively with your team. Here's a simplified and cohesive guide to creating a new PR in our repository:
+Creating a Pull Request (PR) is an essential step in the development process, allowing you to propose your changes and collaborate effectively with your team. Here's a simplified and cohesive guide to creating a new PR in our repository
 
-### 1. Prepare Your Changes:
-- **Make Your Changes**: Implement your changes or fixes in your local development environment.
-- **Stage Your Changes**:
-    - Add the changes to the staging area using the `git add` command. You can add individual files or all changes at once:
-        - For specific files, use: 
-          ```
-          git add <filename>
-          ```
-        - For all changes, use:
-          ```
-          git add .
-          ```
-- **Commit Your Changes**: 
-    - After staging your changes, commit them to your local branch with a meaningful commit message using:
-      ```
-      git commit -m "Your meaningful commit message"
-      ```
-    - Ensure that your commit message clearly describes the changes you have made.
-- **Run Reformatter and Linter**: Before pushing your changes, ensure code quality by running our predefined reformatter and linter. Use the command:
-`npm run lint:fix`
+## Table of Contents
+- [Introduction](#Introduction)
+   - [What is a Pull Request](#What-is-a-Pull-Request)
+   - [What makes a good Pull Request](#What-makes-a-good-Pull-Request)
+- [Creating a Pull Request](#Creating-a-Pull-Request)
 
-### 2. Push Changes to GitHub:
-- **Commit Your Changes**: After making changes, commit them to your local branch.
-- **Push to GitHub**: Push your committed changes to the remote repository on GitHub using:
-git push origin BRANCHNAME
+## What is a Pull Request
 
+Because we don't want to allow just any code into our application, the Pull Request is where the developer will explain what changes were made and why they were made. A Pull Request, often just called a PR, is a _request_ to _pull_ your code changes into the larger code base. When a developer is working on code, they are working on a copy that exists only on their computer and _doesn't_ affect the live site. That code is kept up to date so we are able to seamlessly integrate new code. 
 
-Replace `BRANCHNAME` with the name of your branch.
+PRs are also a great place for developers to share knowledge and learn from one another. Since it is impossible to know everything, a new set of eyes may be able to improve the proposed solution. 
 
-### 3. Create Pull Request on GitHub:
+## What makes a good Pull Request
+
+An effective PR will explain to a reviewer:
+- what the original issue was on the site
+- what the actual issue was in the code
+- what changes the developer
+- why they made those changes
+
+PRs help us track and understand the thought process and the context of the app at the time the PR was made.
+
+# Creating a New Pull Request 
+
+## Create Pull Request on GitHub:
 - **Open Pull Requests Tab**: Navigate to the 'Pull Requests' tab on your GitHub repository page.
 - **Initiate New Pull Request**: Click the "New pull request" button.
 - **Set Base Branch**: Ensure that the base branch is set to `base:dev`.
