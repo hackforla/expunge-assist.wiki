@@ -14,7 +14,6 @@ Creating a Pull Request (PR) is an essential step in the development process, al
    - [The Details](#The-Details)
       - [Confirm Branches](#Confirm-Branches)
       - [Adding the Title and Description](#Adding-the-Title-and-Description)
-      - []()
    - [Before Submitting](#Before-Submitting)
       - [Check the Code](#Check-the-Code)
 
