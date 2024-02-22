@@ -1,7 +1,10 @@
 # Getting Started
+
 1. Join the Hack for LA organization. (There are no fees to join.) To join, follow the steps on our [Getting Started page](https://www.hackforla.org/getting-started).
 
-2. Read [CONTRIBUTING.md](https://github.com/hackforla/expunge-assist/blob/main/CONTRIBUTING.md) to learn about how to contribute to Expunge Assist.
+2. Introduce yourself in the #expunge-assist-dev channel on slack and reach out to the Dev Lead and/or PM to get onboarded to the team.
+
+3. Read [CONTRIBUTING.md](https://github.com/hackforla/expunge-assist/blob/main/CONTRIBUTING.md) to learn about how to contribute to Expunge Assist.
 
 # Resources
 **Meeting Agenda & Notes**
