@@ -5,12 +5,14 @@ Creating a Pull Request (PR) is an essential step in the development process, al
 ## Table of Contents
 - [Introduction](#Introduction)
    - [What is a Pull Request](#What-is-a-Pull-Request)
-   - [What makes a good Pull Request](#What-makes-a-good-Pull-Request)
-- [Creating a Pull Request](#Creating-a-Pull-Request)
+   - [What Makes a good Pull Request](#What-makes-a-good-Pull-Request)
+- [Creating a New Pull Request](#Creating-a-New-Pull-Request)
 
 ## What is a Pull Request
 
-Because we don't want to allow just any code into our application, the Pull Request is where the developer will explain what changes were made and why they were made. A Pull Request, often just called a PR, is a _request_ to _pull_ your code changes into the larger code base. When a developer is working on code, they are working on a copy that exists only on their computer and _doesn't_ affect the live site. That code is kept up to date so we are able to seamlessly integrate new code. 
+A Pull Request, often just called a PR, is a _request_ to _pull_ a developer's code changes into the larger code base.
+
+Because we don't want to allow just any code into our application, the Pull Request is where the developer will explain what changes were made and why they were made. When a developer is working on code, they are working on a copy that exists only on their computer and _doesn't_ affect the live site. That code is kept up to date so we are able to seamlessly integrate new code. 
 
 PRs are also a great place for developers to share knowledge and learn from one another. Since it is impossible to know everything, a new set of eyes may be able to improve the proposed solution. 
 
