@@ -7,7 +7,6 @@ Alexis Ramos | Content Design/UX Writer | linkedin.com/in/alexisnicoleramos
 Amanda Castro-Caballero | UX Dessign | https://www.linkedin.com/in/amanda-castro-caballero/
 Analicia Mejia Mesinas | UX Research & Product Management | linkedin.com/in/amejiamesinas
 Anita Morales | UX Design | linkedin.com/in/a-morales
-Anthony Wells | Developer | linkedin.com/in/awells91
 Britney Veal | UX Research | linkedin.com/in/britney-veal-5b641516b
 Curtis Barber | Product Manager | linkedin.com/in/curtisbarber
 David Wiese | Frontend/Backend | linkedin.com/in/davidwiesedev
@@ -40,6 +39,7 @@ Ana Maria Lobos | UX Researcher | linkedin.com/in/ana-maria-lobos-ph-d-25766a14
 Andan Eddy | Legal | linkedin.com/in/andaneddy
 Andre Oosthuizen | UX Research | linkedin.com/in/andreuxr
 Angela Molina |   | linkedin.com/in/angela-r-molina
+Anthony Wells | Developer | linkedin.com/in/awells91
 Apurva Barve | UX RESEARCH, Product Manager | linkedin.com/in/apurva-b-39744016
 Arpita | Frontend | linkedin.com/in/arpya
 Audrey Ma | Content Design/UX Writer | linkedin.com/in/audm
