@@ -32,7 +32,7 @@ Hey hi hello! This guide is dedicated to the Expunge Assist processes around iss
            * [Adding the Project](#Adding-the-Project)
            * [Adding the Milestone](#Adding-the-Milestone)
 * [Resources](#Resources)
-   * [Example Issue](#Example-Issue)
+   * [Example Issues](#Example-Issues)
    * [Issue Hierarchy](#Issue-Hierarchy)
 
 
