@@ -31,6 +31,10 @@ Hey hi hello! This guide is dedicated to the Expunge Assist processes around iss
            * [Choosing Labels](#Choosing-Labels)
            * [Adding the Project](#Adding-the-Project)
            * [Adding the Milestone](#Adding-the-Milestone)
+* [Resources](#Resources)
+   * [Example Issue](#Example-Issue)
+   * [Issue Hierarchy](#Issue-Hierarchy)
+
 
 # About
 ## Types of Issues
@@ -150,6 +154,10 @@ When selecting or creating a feature label, ask yourself
 ## Milestones
 Milestones are a team-agreed upon goal to which we are trying to get the project. In order to make the status of the project more clear, Team Leads and PMs collaborate to evaluate our current goals to create significant points called 'milestones'. Think of milestones like the steps required to move the project to the next stage. This is increasingly important as we get closer to MVP release. Identifying issues that fall under the current milestone helps determine priority. These will be set by Team Leads and PMs.
 
+For any team related processes, use the `Team Workflow` milestone.
+
+As of Mar 1, 2024, our primary milestone is currently `Launch Prep`.
+
 # Process of Creating an Issue
 
 It all starts here. ✨ 
@@ -225,3 +233,25 @@ After it's added, it will automatically be routed to the `new issue approval` co
 #### Adding the Milestone
 
  If you are aware of the milestone we are currently working toward, add it. Otherwise, team leads and PMs will add it.
+
+
+# Resources 
+
+## Example Issues
+
+Epic: [#1135](https://github.com/hackforla/expunge-assist/issues/1135)
+- MAIN TASK: [#1152](https://github.com/hackforla/expunge-assist/issues/1152)
+   - [#1140](https://github.com/hackforla/expunge-assist/issues/1140)
+   - [#1153](https://github.com/hackforla/expunge-assist/issues/1153)
+- MAIN TASK:[#1153](https://github.com/hackforla/expunge-assist/issues/1153)
+   - [#1153](https://github.com/hackforla/expunge-assist/issues/1154)
+   - [#1141](https://github.com/hackforla/expunge-assist/issues/1141)
+   - [#1142](https://github.com/hackforla/expunge-assist/issues/1142)
+
+
+## Issue Hierarchy 
+
+<img width="1105" alt="Screenshot 2024-03-01 at 10 16 36 AM" src="https://github.com/hackforla/expunge-assist/assets/75542938/37f7bc22-b5e8-487d-909a-adb95016cd5a">
+
+Grey lines show the hierarchical relationship between issues. The purple lines show dependencies.
+
