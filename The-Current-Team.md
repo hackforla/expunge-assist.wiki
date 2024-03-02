@@ -4,13 +4,13 @@ Name | Role | LinkedIn
 -- | -- | --
 Adam Mitchell | UX Design | linkedin.com/in/adam-mitch3ll
 Alexis Ramos | Content Design/UX Writer | linkedin.com/in/alexisnicoleramos
-Amanda Castro-Caballero | UX Design | https://www.linkedin.com/in/amanda-castro-caballero/
+Amanda Castro-Caballero | UX Design | linkedin.com/in/amanda-castro-caballero/
 Analicia Mejia Mesinas | UX Research & Product Management | linkedin.com/in/amejiamesinas
 Anita Morales | UX Design | linkedin.com/in/a-morales
 Britney Veal | UX Research | linkedin.com/in/britney-veal-5b641516b
 Curtis Barber | Product Manager | linkedin.com/in/curtisbarber
 David Wiese | Frontend/Backend | linkedin.com/in/davidwiesedev
-Emma Thrash | Content Co-Lead | https://www.linkedin.com/in/emma-thrash/
+Emma Thrash | Content Co-Lead | linkedin.com/in/emma-thrash/
 Eizabeth Brown | UX/UI Designer | linkedin.com/in/elizabeth-brown-9390061a
 Hasham Qaiser | Frontend Developer | linkedin.com/in/hasham-qaiser
 Justin Yeh | UX Design | linkedin.com/in/justyeh
@@ -24,9 +24,9 @@ Whitney Gould | Frontend Developer | linkedin.com/in/whitney-gould-06062690
 Yasmin Kleinbart | UX Writer/Content Designer | linkedin.com/in/yasminkleinbart
 Sara I. Castro | UX Research | linkedin.com/in/saraicastro
 Mireya Aviles | PM Design | linkedin.com/mireyavane
-Cheryl Cline | UX Writer/Content Designer | https://linkedin.com/in/clinecheryl
-Sylvia Nam | UX Research Lead | https://linkedin.com/in/sylvianam
-Melissa Renau Cano | UX Research | https://www.linkedin.com/in/melissa-renau-cano/
+Cheryl Cline | UX Writer/Content Designer | linkedin.com/in/clinecheryl
+Sylvia Nam | UX Research Lead | linkedin.com/in/sylvianam
+Melissa Renau Cano | UX Research | linkedin.com/in/melissa-renau-cano/
 
 ### Former Team Members 
 Name | Role | LinkedIn
