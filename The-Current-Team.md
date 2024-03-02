@@ -4,7 +4,7 @@ Name | Role | LinkedIn
 -- | -- | --
 Adam Mitchell | UX Design | linkedin.com/in/adam-mitch3ll
 Alexis Ramos | Content Design/UX Writer | linkedin.com/in/alexisnicoleramos
-Amanda Castro-Caballero | UX Dessign | https://www.linkedin.com/in/amanda-castro-caballero/
+Amanda Castro-Caballero | UX Design | https://www.linkedin.com/in/amanda-castro-caballero/
 Analicia Mejia Mesinas | UX Research & Product Management | linkedin.com/in/amejiamesinas
 Anita Morales | UX Design | linkedin.com/in/a-morales
 Britney Veal | UX Research | linkedin.com/in/britney-veal-5b641516b
@@ -16,16 +16,16 @@ Hasham Qaiser | Frontend Developer | linkedin.com/in/hasham-qaiser
 Justin Yeh | UX Design | linkedin.com/in/justyeh
 Michelle Bui | UX/UI Designer | linkedin.com/in/michelleuyenbui
 Rong Ann Chou | UX Research | linkedin.com/in/rong-ann-chou
-Samantha Hyler | Content design lead / Research | linkedin.com/in/samanthahyler
+Samantha Hyler | Content Design Lead / Research | linkedin.com/in/samanthahyler
 Sydney Walcoff | Dev Lead | linkedin.com/in/sydneywalcoff
 Troy Mathis | Front-End | linkedin.com/in/troy-mathis-dev
 Ugochukwu Onwubu | UX Designer | linkedin.com/in/ugochukwu-onwubu-a69b1427b
 Whitney Gould | Frontend Developer | linkedin.com/in/whitney-gould-06062690
 Yasmin Kleinbart | UX Writer/Content Designer | linkedin.com/in/yasminkleinbart
-Sara I. Castro Font | UX Research | linkedin.com/in/saraicastro
+Sara I. Castro | UX Research | linkedin.com/in/saraicastro
 Mireya Aviles | PM Design | linkedin.com/mireyavane
 Cheryl Cline | UX Writer/Content Designer | https://linkedin.com/in/clinecheryl
-Sylvia Nam | UX Research | https://linkedin.com/in/sylvianam
+Sylvia Nam | UX Research Lead | https://linkedin.com/in/sylvianam
 Melissa Renau Cano | UX Research | https://www.linkedin.com/in/melissa-renau-cano/
 
 ### Former Team Members 
