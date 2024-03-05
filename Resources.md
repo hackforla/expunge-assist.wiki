@@ -2,7 +2,7 @@
 
 More resources to be added as project progresses:
 
-1. [Product One Sheet](https://docs.google.com/document/d/1JFZGKxeEBWVak_GATgIt0Knyr9_gJ15CBirynebb4tg/edit)
+1. [Product One Sheet](https://docs.google.com/document/d/1MHFyOfcM06GEbUxEKPSKgiSSGlJjlVTqffexs-QQcGA/edit?usp=drive_link)
 1. [#expunge-assist Slack Channel](https://hackforla.slack.com/archives/CN8NXTPK5)
 1. [Expunge Assist Google Drive](https://drive.google.com/drive/folders/1hBhOeNyjjEaHcWAKSu9eW--FF9HnKNqe?usp=sharing)
 1. [Expunge Assist Product Website](https://expungeassist.org/#/)
