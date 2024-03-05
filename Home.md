@@ -13,4 +13,4 @@ Expunge Assist (formerly known as The Record Clearance Project) initially was cr
 Clearing your record can help remove barriers to getting a job, housing, and educational opportunities. Most misdemeanors and felonies are now eligible for expungement. Our goal is to make that process easier.
 
 ## Project One Sheet
-You can access our [project one sheet here](https://docs.google.com/document/d/1MHFyOfcM06GEbUxEKPSKgiSSGlJjlVTqffexs-QQcGA/edit?usp=drive_link).
+You can access our [project one sheet here].
