@@ -41,8 +41,8 @@ Hey hi hello! This guide is dedicated to the Expunge Assist processes around iss
 We're reorganizing our issue process to group together related issues into parent and child issues. By breaking up the issues into either smaller actions or team requests and linking them, we are combining the knowledge surrounding that request into a single place.
 
 * Epic Issue - a top-level issue. This type of issue should only be created by PMs and Leads for larger releases. Identified by the label `issue level III: epic`
-* Main Issue - This issue is responsible for tracking the request issue for this feature. Identified by the label `issue level III: main`
-* Request Issue - the smallest type of issue. This issue can be a standalone task or the child issue of a main issue. Identified by the label `issue level III: request`
+* Main Issue - This issue is responsible for tracking the request issue for this feature. Identified by the label `issue level II: main`
+* Request Issue - the smallest type of issue. This issue can be a standalone task or the child issue of a main issue. Identified by the label `issue level I: request`
 
 ### Epic Issue
 
