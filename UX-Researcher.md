@@ -3,7 +3,9 @@ UX Researchers seek to understand needs, behaviors, opinions, motivations, and c
 These resources provide more perspectives into what UX Research is: [NNG Cheat sheet](https://www.nngroup.com/articles/ux-research-cheat-sheet/), [Career Foundry](https://careerfoundry.com/en/blog/ux-design/ux-researcher-career-guide/), and [Interaction Design](https://www.interaction-design.org/literature/topics/ux-research).
 
 ### UX Research for Expunge Assist
-UX Research at Expunge Assist (EA) has been primarily qualitative and focused on user testing, discovery research, and desk research. More recently, EA has also used survey methodologies. UXR at EA seeks to understand two groups of target users - the 'justice-impacted individuals' and legal professionals - in order to create the optimal product for these user groups. UXR has a collaborative, team oriented approach and works cross-functionally with other teams like Design and Content to understand product needs and goals and align research tasks. 
+UX Research at Expunge Assist (EA) has been primarily qualitative and focused on user testing, discovery research, and desk research. More recently, EA has also used survey methodologies. UXR at EA seeks to understand two groups of target users - those seeking expungement and legal professionals - in order to create the optimal product for these user groups. 
+
+UXR has a collaborative, team-oriented approach and works cross-functionally with other teams like Design and Content to understand product needs and goals and align research tasks. 
 
 
 ### Joining the Research Team
