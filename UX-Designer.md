@@ -29,9 +29,9 @@ The UX Design team works closely with other teams under the Expunge Assist proje
 
 - Anita Morales (Design Co-lead)
 - Justin Yeh (Design Co-lead)
-- Liz Brown (UX Designer)
-- Michelle Bui (UX Designer)
 - Ugochukwu Onwubu (UX Designer)
+- Ellynna Ruan (UX Designer)
+- Christina Campbell (UX Designer)
 
 
 [Current Expunge Assist Team](https://github.com/hackforla/expunge-assist/wiki/The-Current-Team)
