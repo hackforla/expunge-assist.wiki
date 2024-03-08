@@ -35,7 +35,7 @@
 
 ### Tools
 
-- [Figma - Expunge Assist]() - needs to be updated
+- [Figma - Expunge Assist](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?type=design&node-id=2-21&mode=design&t=gp9ORTk5A0xuk3TF-0)
 - [Google Drive - Expunge Assist team](https://drive.google.com/drive/folders/1qR-5gm7a-3h-Zm6Tu8IxDQ6yL488kf1n?usp=sharing)
 
 ### Guides
