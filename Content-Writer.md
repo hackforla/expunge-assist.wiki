@@ -24,7 +24,7 @@ Get in touch with an active PM or the current Content Lead [from the Team Roster
 
 Development created a guideline for [updating content on the website using code](https://github.com/hackforla/expunge-assist/wiki/Updating-Content).
 
-[Basic Github how-to for EA](https://docs.google.com/document/d/1KuNrH_yKli4gvjdSF7DkPi0GtUArh2axYMJip6LlPFA/edit)
+How to create GitHub issues[here](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Issues)
 
 [EA Github video tutorial](https://drive.google.com/file/d/1yuuu0eYnIM1hnVHgfC-2Kyo8_KGC5xSn/view)
 
