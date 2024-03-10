@@ -10,8 +10,9 @@ Anita Morales | UX Design | linkedin.com/in/a-morales
 Britney Veal | UX Research | linkedin.com/in/britney-veal-5b641516b
 Curtis Barber | Product Manager | linkedin.com/in/curtisbarber
 David Wiese | Frontend/Backend | linkedin.com/in/davidwiesedev
+Eileen Burdekin | Frontend Developer | https://www.linkedin.com/in/eburdekin/
+Elizabeth Brown | UX/UI Designer | linkedin.com/in/elizabeth-brown-9390061a
 Emma Thrash | Content Co-Lead | linkedin.com/in/emma-thrash/
-Eizabeth Brown | UX/UI Designer | linkedin.com/in/elizabeth-brown-9390061a
 Hasham Qaiser | Frontend Developer | linkedin.com/in/hasham-qaiser
 Justin Yeh | UX Design | linkedin.com/in/justyeh
 Michelle Bui | UX/UI Designer | linkedin.com/in/michelleuyenbui
