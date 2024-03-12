@@ -29,7 +29,6 @@ Whitney Gould | Frontend Developer | https://linkedin.com/in/whitney-gould-06062
 Yasmin Kleinbart | UX Writer/Content Designer | https://linkedin.com/in/yasminkleinbart
  
 ### Former Team Members
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 Name | Role | LinkedIn
 -- | -- | --
 Adam Mitchell | UX Designer | https://linkedin.com/in/adam-mitch3ll
