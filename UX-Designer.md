@@ -36,10 +36,10 @@ The UX Design team works closely with other teams under the Expunge Assist proje
 To learn more about the responsibilities of each role on the UX Design team, check out our [Roles and Responsibilities sheet](https://docs.google.com/spreadsheets/d/1v4AZC_1jF0bbYCQevZT5AdymupBQHTX5KDFWcuv7cFk/edit?usp=sharing). 
 
 ## Major team initiatives 
-- Preparing for Launch 
-- Improving the Design System 
+- [Preparing for Launch ](https://github.com/hackforla/expunge-assist/milestone/39)
+- [Improving the Design System ](https://github.com/hackforla/expunge-assist/issues?q=is:open+is:issue+label:%22feature:+design+system%22)
 - Building our brand book 
-- Improving our Figma Workspace
+- [Improving our Figma Workspace](https://github.com/hackforla/expunge-assist/issues/1174)
 
 ## Design principles we follow
 *COMING SOON*
