@@ -1,21 +1,23 @@
+## Interested in joining?
+
+1. Join the Hack for LA organization. (There are no fees to join.) To join, follow the steps on our [Getting Started page](https://www.hackforla.org/getting-started).
+
+2. Introduce yourself in the #expunge-assist-design-and-content channel on Slack and reach out to the Design Lead and/or PM to get onboarded to the team.
+
+## UX Design Team Goals
 The UX Design team is focused on understanding the needs and values of our users to create a usable, meaningful, and accessible product. We are responsible for all aspects of the Expunge Assist website's development, including usability, visual design, and accessibility. Our work touches on all points of the end-to-end user journey and user interactions, thus we value cross-collaboration with teams to better improve our work. 
 
+## Current Status of Expunge Asisst website
+The Expunge Assist website is on the verge of a significant milestone, as we prepare to launch the beta version. Our primary focus is on refining the letter generator feature to ensure a seamless and beneficial user experience for our target audience. This entails meticulous attention to detail to guarantee usability and effectiveness. Our overarching goal is to provide a website that not only assists users in generating expungement letters but also offers a user-friendly platform for accessing crucial information and resources.
 
-## Starting Checklist
+## Future Direction 
+After the website launches, we will partner with our UX Research team to assess areas of improvement. 
 
-1. Before getting started as a UX Designer, it is important to know the background of the Expunge Assist project. Review the [Onboarding doc](https://docs.google.com/document/d/1rHijfUGbV8G8Q_7yFriNYs9JbSyEQDkM/edit#heading=h.gjdgxs) and [Wiki Intro page](https://github.com/hackforla/expunge-assist/wiki).
 
-1. Learn about our users and review [Personas](https://docs.google.com/presentation/d/1Bwl-tzVmd3xIZX5vLFmNKkwjylSExFImo2RMIqvsS0g/edit#slide=id.p).
+## Design principles we follow
+*Coming soon*
 
-1. Review previous [Internal Usability test results](https://docs.google.com/presentation/d/1PH0c-MvX4HKfiEI9xZHUMM9YJFjGNsplaMNsCNbWqzI/edit#slide=id.geed4b67c62_0_0).
 
-1. Visit the [Expunge Assist website](https://expungeassist.org/#/./) and familiarize yourself with current features.
-
-1. View and learn our current [Design System](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?node-id=2630%3A24725&t=8MeJ4mboU2z1v85C-4).
-
-1. Review the UI/UX issues on the [EA Project Tracking Board](https://github.com/hackforla/expunge-assist/projects/1?card_filter_query=label%3A%22role%3A+design%22) and identify an actionable backlog item.
-
-1. Communicate with PM your interest in being assigned a task.
 
 ## Weekly Meeting Times
 The UX Design team works closely with other teams under the Expunge Assist project to develop holistic and feasible solutions. One way we promote cross-collaboration is by meeting with our own team and others on a weekly basis. As a UX Designer, we highly encourage you to attend our weekly meetings:
