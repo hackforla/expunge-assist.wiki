@@ -13,13 +13,13 @@ Curtis Barber | PM Content Design | https://linkedin.com/in/curtisbarber
 David Wiese | Frontend/Backend | https://linkedin.com/in/davidwiesedev
 Eileen Burdekin | Frontend Developer | https://www.https://linkedin.com/in/eburdekin/
 Ellynna Ruan | UI/UX Designer | https://www.https://linkedin.com/in/eruan/
-Emma Thrash | Content Co-Lead | https://www.https://linkedin.com/in/emma-thrash/
+Emma Thrash | Content Design Co-Lead | https://www.https://linkedin.com/in/emma-thrash/
 Hasham Qaiser | Frontend Developer | https://linkedin.com/in/hasham-qaiser
 Justin Yeh | UX Design Co-Lead | https://linkedin.com/in/justyeh
 Melissa Renau Cano | UX Researcher | https://www.https://linkedin.com/in/melissa-renau-cano/
 Mireya Aviles | PM Design | https://linkedin.com/mireyavane
 Rong Ann Chou | UX Researcher | https://linkedin.com/in/rong-ann-chou
-Samantha Hyler | Lead Content Designer / UX Researcher | https://linkedin.com/in/samanthahyler
+Samantha Hyler | Content Design Co-Lead / UX Researcher | https://linkedin.com/in/samanthahyler
 Sara I. Castro | UX Researcher | https://linkedin.com/in/saraicastro
 Sydney Walcoff | Developer Lead | https://linkedin.com/in/sydneywalcoff
 Sylvia Nam | Research Lead / UX Researcher | https://https://linkedin.com/in/sylvianam
