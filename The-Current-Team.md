@@ -9,7 +9,7 @@ Britney Veal | UX Researcher | https://https://linkedin.com/in/britney-veal-5b64
 Cheryl Cline | UX Writer/Content Designer | https://https://linkedin.com/in/clinecheryl
 Christina Campbell | UX/UI Designer | https://www.https://linkedin.com/in/christinaecampbell/
 Claudia Jankowski | UX Writer/Content Designer | https://www.https://linkedin.com/in/claudjankowski/
-Curtis Barber | Product Manager | https://linkedin.com/in/curtisbarber
+Curtis Barber | PM Content Design | https://linkedin.com/in/curtisbarber
 David Wiese | Frontend/Backend | https://linkedin.com/in/davidwiesedev
 Eileen Burdekin | Frontend Developer | https://www.https://linkedin.com/in/eburdekin/
 Ellynna Ruan | UI/UX Designer | https://www.https://linkedin.com/in/eruan/
