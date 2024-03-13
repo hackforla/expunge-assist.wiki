@@ -2,12 +2,12 @@
 
 
 ## Project Definition
-Expunge Assist aims to help people in California with arrest and conviction histories clean their criminal record. 
+Expunge Assist aims to help people in California with arrest and conviction histories clean their criminal records. 
 
 ## Introduction to the Project
 
 ### What is Expunge Assist?
-Expunge Assist (formerly known as The Record Clearance Project) was initially created to respond to criminal justice reform, specifically clean slate legislation, such as Prop 47 and Prop 64. Clean slate laws have opened up pathways for clearing non-violent and non-serious convictions known as expungement.  
+Expunge Assist (formerly known as The Record Clearance Project) was initially created to respond to criminal justice reform, specifically clean slate legislation, such as Prop 47 and Prop 64. Clean slate laws have opened up pathways for clearing non-violent and non-serious convictions through a process known as expungement.  
 
 Expunge Assist builds digital tools to facilitate expungement, addressing government and non-profit partner needs in a changing legal and criminal justice landscape.
 
