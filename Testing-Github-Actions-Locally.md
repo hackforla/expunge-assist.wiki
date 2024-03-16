@@ -1,7 +1,19 @@
-# Act Implementation
-Act is a CLI tool that will allow us to test our Github Actions(GHAs) locally without having to create a duplicate project board.
+# About
+We're implementing a tool called Act. Act is a CLI tool that will allow us to test our Github Actions(GHAs) locally without having to create a duplicate project board.
 
-## Getting Started
+## Table of Contents
+- [Setup](#Setup)
+   - [Docker](#Docker)
+   - [Act](#Act)
+- [Usage](#Usage)
+   - [Getting Started](#Getting-Started)
+   - [By Event](#By-Event)
+   - [By Workflow file](#By-Workflow-File)
+   - [Github Token](#Github-Token)
+- [Notes](#Notes)
+- [Resources](#Resources)
+
+## Setup
 ### Docker
 Act uses Docker to create a container for our GHAs to run without affecting our project board.
 
