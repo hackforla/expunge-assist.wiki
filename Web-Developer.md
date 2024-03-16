@@ -45,6 +45,7 @@
 - [Completing a Dev Issue](https://github.com/hackforla/expunge-assist/wiki/Completing-a-Dev-Issue)
 - [How to Create Pull Requests](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Pull-Requests) 
 - [How to Review Pull Requests](https://github.com/hackforla/expunge-assist/wiki/How-to-Review-Pull-Requests)
+- [Testing Github Actions Locally](https://github.com/hackforla/expunge-assist/wiki/Testing-Github-Actions-Locally)
 - [How to Read and Interpret Labels]() - Does not exist yet
 
 - [Project Terminology]() - needs to be updated
