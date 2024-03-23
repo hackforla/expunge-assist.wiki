@@ -7,7 +7,9 @@ Expunge Assist builds digital tools that help people in California clear their p
 ## Introduction to the Project
 
 ### What is Expunge Assist?
-Expunge Assist (formerly known as The Record Clearance Project) was initially created as a response to criminal justice reform, specifically clean slate legislation such as Props 64 and 47 and AB 1067. Clean slate laws have opened up new opportunities for clearing non-violent, non-sexual, and non-serious convictions through a process known as expungement. Millions of records have been automatically expunged by the courts. For other records, a person must individually file a petition to request expungement.
+Expunge Assist (formerly known as The Record Clearance Project) was initially created as a response to criminal justice reform, specifically clean slate legislation, such as Props 64 and 47 and AB 1067. 
+
+Clean slate laws have opened up new opportunities for clearing non-violent, non-sexual, and non-serious convictions through a process known as expungement. Expungement is the most common method of record clearance (other methods of record clearance, such as a pardon from the governor, are less common). There are two methods of expungement: 1) automatic expungement which is done directly by the courts and 2) petitions, which puts the burden of responsibility of clearing the record on the individual. Whereas millions of records have been automatically expunged by the courts, for all other records, a person must individually file a petition to request expungement.
 
 Expunge Assist offers free technological solutions to facilitate expungement, addressing government and non-profit partner needs in a changing legal and criminal justice landscape.
 
