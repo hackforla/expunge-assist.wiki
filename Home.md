@@ -19,4 +19,4 @@ Expunge Assist addresses this barrier by providing pro bono technological soluti
 Old records can show up on commercial background checks, even when a person has paid fees, completed probation or served time. Expunging past arrests or convictions can help remove discriminatory barriers to getting a job, housing, and educational opportunities. According to the most recent clean slate laws in California, most misdemeanors and felonies are now eligible for expungement. However the petition process can be daunting. Our goal is to make that process for Californians easier.
 
 ## Project One Sheet
-You can access our Project One Sheet [here](https://docs.google.com/document/d/12rxk1YiZswfqMxj_8tnSHH73Sg1ZrzJrG1OreDpT1cw/edit).
+You can access our Project One Sheet [here](https://docs.google.com/document/d/1Xwbyumj7zm5jluCh2MWHUs2mXwU4xXNoUxgUuWTzGaE/edit).
