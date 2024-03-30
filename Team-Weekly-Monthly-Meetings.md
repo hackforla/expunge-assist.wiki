@@ -1,7 +1,7 @@
 ## Recurring Weekly Meetings
 * Dev Team Meeting (Thursday at 6pm PT / 9pm ET)
 * UX Design Team meeting (Wednesday at 5pm PT / 8pm ET)
-* Content Meeting (Thursday 11am PT / 2pm ET)
+* Content Meeting (Thursday 4pm PT / 7pm ET)
 * Content and Design Collaboration Meeting (Friday 9:30am PT / 12:30pm ET)
 * Research Meeting (Friday at 11am PT / 2pm ET)
 * PM Meeting (Monday at 4pm PT / 7pm ET) 
