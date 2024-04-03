@@ -2,7 +2,7 @@
 
 
 ## Project Definition
-Expunge Assist is a free digital tool specifically designed to aid Californians with arrest and conviction histories in clearing their criminal records. As a letter generator, it helps petitioners in writing personal statements to the court, which is the most important proof of rehabilitation filed with a petition to request expungement. It does not rely on AI, protects personal privacy, and does not store sensitive information.
+Expunge Assist is a free digital tool specifically designed to aid Californians with arrest and conviction histories in clearing their criminal records. As a letter generator, it helps petitioners in writing personal statements to the court, which is the most important proof of rehabilitation filed with an expungement petition. The tool _does not_ rely on AI, protects personal privacy, and does not store sensitive information.
 
 ## Introduction to the Project
 
