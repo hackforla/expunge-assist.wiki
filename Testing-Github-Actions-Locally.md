@@ -39,9 +39,11 @@ Otherwise, calling the `act` command without an event will call the push event b
 ### By Event
 Easiest but least specific way to trigger the workflows is by event. This works for now, but as we expand our actions, it will start to take a long time and have unrelated logs to sort through.
 
-`act EVENT`
+`act EVENT [--var VARNAME=val] [-s GITHUB_TOKEN]`
 
 By default, the `act` command without a specific event will run the push event. List of [events that trigger workflows](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows). 
+
+Values within the square brackets are only required if necessary for that github action. 
 
 ### By Workflow file
 More specific is to run by workflow file. 
