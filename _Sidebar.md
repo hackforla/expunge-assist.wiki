@@ -4,7 +4,7 @@
 ## Our Team
 [Joining the Team](Joining-the-Team)
 
-[The Team](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Team)]
+[The Team](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Team)
 
 [Weekly Monthly Team Meetings](Team-Weekly-Monthly-Meetings)
 
