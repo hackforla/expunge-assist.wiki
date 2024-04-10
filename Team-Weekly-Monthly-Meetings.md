@@ -26,4 +26,4 @@ Our team observes the major federal holidays (meetings are cancelled and discipl
 * Veteran's Day
 * Thanksgiving
 * Black Friday
-* _Special note for Month of December_ - During December, typically the HackForLA org takes a break for the month. Many project teams also observe this in whole or part, working at a reduced capacity. 
+* _Special note for Month of December_ - During December, typically the Hack for LA org takes a break for the month. Many project teams also observe this in whole or part, working at a reduced capacity. 
