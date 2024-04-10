@@ -12,7 +12,7 @@ UXR uses a collaborative, team-oriented approach, working cross-functionally wit
 
 
 ### Joining the Research Team
-Get in touch with an active PM or a current Research Lead [from the Team Roster](https://github.com/hackforla/expunge-assist/wiki/The-Current-Team) for the Expunge Assist project. They can help you with onboarding and any additional resources/reading necessary. 
+Get in touch with an active PM or a current Research Lead from the Team Roster for the Expunge Assist project. They can help you with onboarding and any additional resources/reading necessary. 
 
 ### Resources
 Below are a few resources to get you started. 
