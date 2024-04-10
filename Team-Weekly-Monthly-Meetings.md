@@ -4,14 +4,14 @@
 * Content Meeting (Thursday 4pm PT / 7pm ET)
 * Content and Design Collaboration Meeting (Friday 9:30am PT / 12:30pm ET)
 * Research Meeting (Friday at 11am PT / 2pm ET)
-* PM Meeting (Monday at 4pm PT / 7pm ET) 
+* PM and Leads Meeting (Monday at 5pm PT / 8pm ET) 
 * PM Meeting with Bonnie/HFLA Org (~1st and 3rd Thursday every month at 4pm PT / 7pm ET)
 
 _Note: Meeting times/schedules will eventually be managed in the [VRMS](https://www.vrms.io/)._
 
 ## Monthly Meetings / Notes
-* Team Planning (first Friday every month at 10:30am PT / 1:30pm ET) - Leads/PM's meet to decide on team goals for month. Please see pinned Slack post in #expunge-assist for schedule
-* Planning Week - During the week of Team Planning, all recurring discipline syncs are cancelled. Leads/PM's will meet ad hoc as needed.
+* Team Planning (first Friday every month at 10:30am PT / 1:30pm ET) - Leads/PMs meet to decide on team goals for month. Please see pinned Slack post in #expunge-assist for schedule
+* Planning Week - During the week of Team Planning, all recurring discipline syncs are cancelled. Leads/PMs will meet ad hoc as needed.
 * All-Team Meeting (Tuesday following Planning week at 5pm PT / 8pm ET) - Entire team / all disciplines meet together. Team monthly goals are shared, new team members are introduced, recognition of team changes and transitions, open forum for Q&A.
 
 ## Holidays
