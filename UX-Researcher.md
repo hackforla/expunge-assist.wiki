@@ -8,7 +8,7 @@ Hack for LA, a civic tech group, aligns UX research with public-facing and citiz
 ### UX Research for Expunge Assist
 At Expunge Assist, UX research has been primarily qualitative in the criminal justice and legal realm. In addition to foundational research, common UX methods like usability testing, user personas, journey mapping have also been deployed through different stages of the project. UXR at Expunge Assist seeks to understand two user groups: individuals directly seeking expungement and the legal professionals (especially legal aid) who help them.
 
-UXR uses a collaborative, team-oriented approach, working cross-functionally with other teams like Design and Content to understand product needs, goals and align research tasks. Because we are fully remote, communication occurs asynchronously and synchronously across various different mediums.
+UXR uses a collaborative, team-oriented approach, working cross-functionally with other teams like Design and Content to understand product needs, goals and align research tasks. Because we are fully remote, communication occurs asynchronously and synchronously across various mediums and tools (Slack, GitHub, Figma/FigJam, Miro, Google Drive).
 
 
 ### Joining the Research Team
