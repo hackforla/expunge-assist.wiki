@@ -8,7 +8,7 @@ Content designers work within the design team and focus specifically on iteratin
 For the Expunge Assist project, Content was established as its own team in June 2021 when two writers joined the project - Lori and Sam. Content was built from the ground up by creating the voice, tone, and style for the product, and establishing work flows and processes with other teams(for example, for handing off work to Development and how to collaborate with Design and Research). All previous Content/Writing on the product was done by unknown persons -- most likely by the Design team directly in Figma.
 
 # Joining the team
-Get in touch with an active PM or the current Content Lead [from the Team Roster](https://github.com/hackforla/expunge-assist/wiki/The-Current-Team) for the Expunge Assist project. They can help you with onboarding and any additional resources/reading necessary. 
+Get in touch with an active PM or the current Content Lead from the [Team Roster](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Team) for the Expunge Assist project. They can help you with onboarding and any additional resources/reading necessary. 
 
 ### Resources:
 [EA Github board filtered by UX Writing tasks](https://github.com/hackforla/expunge-assist/projects/1?card_filter_query=label%3A%22role%3A+ux+content+writing%22#card-84520286)
