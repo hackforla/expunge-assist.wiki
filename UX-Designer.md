@@ -30,8 +30,7 @@ The UX Design team works closely with other teams under the Expunge Assist proje
 - Ellynna Ruan (UX Designer)
 - Christina Campbell (UX Designer)
 
-
-[Current Expunge Assist Team](https://github.com/hackforla/expunge-assist/wiki/The-Current-Team)
+[Current Expunge Assist Team](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Team)
 
 To learn more about the responsibilities of each role on the UX Design team, check out our [Roles and Responsibilities sheet](https://docs.google.com/spreadsheets/d/1v4AZC_1jF0bbYCQevZT5AdymupBQHTX5KDFWcuv7cFk/edit?usp=sharing). 
 
