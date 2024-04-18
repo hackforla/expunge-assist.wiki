@@ -11,9 +11,12 @@ Reviewing pull requests (PRs) is a crucial part of maintaining code quality and 
    * [Assign yourself as a reviewer](#Assign-yourself-as-a-reviewer)
    * [Understand the Requested Changes](#Understand-the-requested-changes)
    * [Review the Changes Locally](#Review-the-changes-locally)
+       * [Frontend Issues](#frontend-issues)
+          * [Responsiveness](#responsiveness)
+          * [Accessibility](#accessibility)
+          * [Accuracy to Design](#accuracy-to-design)
    * [Request Changes or Approve](#Request-changes-or-approve)
    * [Collaborate with the Author](#Collaborate-with-the-Author)
-   * [Final Approval and Merge](#Final-approval-and-merge)
 
 
 # Process
@@ -95,7 +98,33 @@ Checkout the branch listed in the PR with `git checkout <remote_branch_name>` an
     2. Does it adhere to Expunge Assist's existing coding conventions?
     3. Should it be refactored?
 
-<br>
+### Frontend Issues
+If the issue linked to the PR has a `frontend` label, it's front-end focused and likely contains a design. As a result, most reviews will need to contain _screenshots_ to communicate design needs specifically.
+
+When reviewing a frontend issue, we want to consider a few things: 
+
+    1. Responsiveness
+    2. Accessibility
+    3. Accuracy to Design
+
+
+#### Responsiveness
+Even if Design doesn't provide figma design mockups for every breakpoint, we are responsible for making sure the website is _responsive_ at all breakpoints. 
+
+Test for Responsiveness using manual testing using the browser devtools or tools like the chrome extension, [Responsive Viewer](https://chromewebstore.google.com/detail/responsive-viewer/inmopeiepgfljkpkidclfgbgbmfcennb). 
+
+If you find any oversights, take a screenshot or screen recording and add it to your PR review. Be specific about the breakpoints where the bug is present.
+
+
+#### Accessibility
+After a large [accessibility audit](https://github.com/hackforla/expunge-assist/issues/1060), our site is accessible 🎉 and we'd like to keep it that way. 
+
+When building new components or pages from scratch, it's important to keep in mind how it will translate to screen readers and keyboard navigation. 
+
+#### Accuracy to Design
+Many frontend issues come down to implementing Design's vision to the website. This means that as developers we need to aim for accuracy when translating the Figma designs to the website.
+
+Compare the review branch to the Figma and call out any differences between the two in your review. 
 
 ## Request Changes or Approve
 
@@ -130,8 +159,7 @@ Start a formal review on the pull request.
 ## Final Approval and Merge
 
 - **Dev Lead Review:**
-   - Once all feedback has been addressed, the pull request can be assigned to the Dev Lead for final review and merging into the appropriate branch.
-- The Dev Lead ensures that the changes align with the project's goals and standards before merging.
+   - Peer reviews are not required, but they do move things along faster. 
 
 Providing thorough and constructive feedback helps maintain code quality and supports a collaborative development environment. 
 
