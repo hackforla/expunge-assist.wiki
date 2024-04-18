@@ -6,24 +6,29 @@ Reviewing pull requests (PRs) is a crucial part of maintaining code quality and 
 
 * [Introduction](#Introduction)
 * [Process](#Process)
-   * [Access the Pull Request List](#Access-the-pull-request-list)
-   * [Select a Pull Request to review](#Select-a-Pull-Request-to-review)
-   * [Assign yourself as a reviewer](#Assign-yourself-as-a-reviewer)
-   * [Understand the Requested Changes](#Understand-the-requested-changes)
-   * [Review the Changes Locally](#Review-the-changes-locally)
-       * [Frontend Issues](#frontend-issues)
-          * [Responsiveness](#responsiveness)
-          * [Accessibility](#accessibility)
-          * [Accuracy to Design](#accuracy-to-design)
-   * [Request Changes or Approve](#Request-changes-or-approve)
-   * [Collaborate with the Author](#Collaborate-with-the-Author)
+   * [Getting Started](#getting-started)
+       * [Access the Pull Request List](#Access-the-pull-request-list)
+       * [Select a Pull Request to review](#Select-a-Pull-Request-to-review)
+       * [Assign yourself as a reviewer](#Assign-yourself-as-a-reviewer)
+   * [The Review](#the-review)
+       * [Understand the Requested Changes](#Understand-the-requested-changes)
+       * [Review the Changes Locally](#Review-the-changes-locally)
+          * [Frontend Issues](#frontend-issues)
+             * [Responsiveness](#responsiveness)
+             * [Accessibility](#accessibility)
+             * [Accuracy to Design](#accuracy-to-design)
+       * [Request Changes or Approve](#Request-changes-or-approve)
+       * [Collaborate with the Author](#Collaborate-with-the-Author)
+       * [Finishing Up](#Finishing-Up)
 
 
 # Process
 
 Here's a comprehensive guide on effectively reviewing pull requests in our repository:
 
-## Access the Pull Request List
+## Getting Started
+
+### Access the Pull Request List
 
 Navigate to the Pull Requests tab on the GitHub repository page.
 
@@ -36,7 +41,7 @@ Navigate to the Pull Requests tab on the GitHub repository page.
 
 <br>
 
-## Select a Pull Request to review
+### Select a Pull Request to review
 
 <details>
 <summary>Make sure the filters `is:pr` and `is:open` are active.</summary>
@@ -58,7 +63,7 @@ Navigate to the Pull Requests tab on the GitHub repository page.
 
 <br>
 
-## Assign yourself as a reviewer
+### Assign yourself as a reviewer
 
 <details>
 <summary>Click here to assign yourself.</summary>
@@ -71,7 +76,9 @@ Navigate to the Pull Requests tab on the GitHub repository page.
 
 <br>
 
-## Understand the Requested Changes
+## The Review
+
+### Understand the Requested Changes
 
 <details>
 <summary>Navigate to the linked issue that the Pull Request fixes to understand the requested changes.</summary>
@@ -90,7 +97,7 @@ Navigate to the Pull Requests tab on the GitHub repository page.
 
 <br>
 
-## Review the Changes Locally
+### Review the Changes Locally
 
 Checkout the branch listed in the PR with `git checkout <remote_branch_name>` and run the app locally with `npm run start` to see the changes. Ask yourself these questions:
 
@@ -98,7 +105,7 @@ Checkout the branch listed in the PR with `git checkout <remote_branch_name>` an
     2. Does it adhere to Expunge Assist's existing coding conventions?
     3. Should it be refactored?
 
-### Frontend Issues
+#### Frontend Issues
 If the issue linked to the PR has a `frontend` label, it's front-end focused and likely contains a design. As a result, most reviews will need to contain _screenshots_ to communicate design needs specifically.
 
 When reviewing a frontend issue, we want to consider a few things: 
@@ -108,7 +115,7 @@ When reviewing a frontend issue, we want to consider a few things:
     3. Accuracy to Design
 
 
-#### Responsiveness
+##### Responsiveness
 Even if Design doesn't provide figma design mockups for every breakpoint, we are responsible for making sure the website is _responsive_ at all breakpoints. 
 
 Test for Responsiveness using manual testing using the browser devtools or tools like the chrome extension, [Responsive Viewer](https://chromewebstore.google.com/detail/responsive-viewer/inmopeiepgfljkpkidclfgbgbmfcennb). 
@@ -116,17 +123,17 @@ Test for Responsiveness using manual testing using the browser devtools or tools
 If you find any oversights, take a screenshot or screen recording and add it to your PR review. Be specific about the breakpoints where the bug is present.
 
 
-#### Accessibility
+##### Accessibility
 After a large [accessibility audit](https://github.com/hackforla/expunge-assist/issues/1060), our site is accessible 🎉 and we'd like to keep it that way. 
 
 When building new components or pages from scratch, it's important to keep in mind how it will translate to screen readers and keyboard navigation. 
 
-#### Accuracy to Design
+##### Accuracy to Design
 Many frontend issues come down to implementing Design's vision to the website. This means that as developers we need to aim for accuracy when translating the Figma designs to the website.
 
 Compare the review branch to the Figma and call out any differences between the two in your review. 
 
-## Request Changes or Approve
+### Request Changes or Approve
 
 Start a formal review on the pull request.
 
@@ -148,7 +155,7 @@ Start a formal review on the pull request.
 
 <br>
 
-## Collaborate with the Author
+### Collaborate with the Author
 
 - **Discussion:**
    - Engage in a constructive dialogue with the author to clarify any feedback or questions.
@@ -156,10 +163,8 @@ Start a formal review on the pull request.
 
 <br>
 
-## Final Approval and Merge
-
-- **Dev Lead Review:**
-   - Peer reviews are not required, but they do move things along faster. 
+### Finishing Up
+Once you've approved the PR, you're all done 🎉 
 
 Providing thorough and constructive feedback helps maintain code quality and supports a collaborative development environment. 
 
