@@ -2,7 +2,7 @@
 * Dev Team Meeting (Thursday at 6pm PT / 9pm ET)
 * UX Design Team meeting (Wednesday at 5pm PT / 8pm ET)
 * Content Meeting (Thursday 4pm PT / 7pm ET)
-* Content and Design Collaboration Meeting (Friday 9:30am PT / 12:30pm ET)
+* Open Sync Meeting (Friday 9:30am PT / 12:30pm ET)
 * Research Meeting (Friday at 11am PT / 2pm ET)
 * PM and Leads Meeting (Monday at 5pm PT / 8pm ET) 
 * PM Meeting with Bonnie/HFLA Org (~1st and 3rd Thursday every month at 4pm PT / 7pm ET)
