@@ -11,7 +11,7 @@ Expunge Assist, formerly known as The Record Clearance Project, was created in r
 
 Clean slate laws provide opportunities for clearing non-violent, non-sexual, and non-serious convictions through expungement. This process, which is the primary method to clear criminal records (alongside less common methods like a pardon from the governor), gives a person a second chance to seek job, housing, and education opportunities without the burden of earlier mistakes. 
 
-There are two methods of expungement: 1) automatic expungement done directly by the courts and 2) petitions. The courts have automatically expunged millions of records. For all other records, a person must individually file a petition to the court to clear a record. The petition process places the burden of responsibility on the individual seeking this important legal remedy. 
+There are two methods of expungement: 1) automatic expungement, which is done directly by the courts and 2) petitions. The courts have already automatically expunged millions of records over the last few years. For all other records, a person must individually file a petition to the court to clear a record. The petition process places the burden of responsibility on the individual seeking this important legal remedy. 
 
 Expunge Assist offers pro bono technological solutions to simplify the expungement process. Its broader aim is to support the vital work of government agencies and legal aid organizations in the record clearance field.
 
