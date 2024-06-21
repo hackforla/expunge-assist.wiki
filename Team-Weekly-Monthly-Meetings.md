@@ -4,8 +4,8 @@
 * Content Meeting (Thursday 4pm PT / 7pm ET)
 * Open Sync Meeting (Friday 9:30am PT / 12:30pm ET)
 * Research Meeting (Friday at 11am PT / 2pm ET)
-* PM and Leads Meeting (Monday at 5pm PT / 8pm ET) 
-* PM Meeting with Bonnie/HFLA Org (~1st and 3rd Thursday every month at 4pm PT / 7pm ET)
+* PM and Leads Meeting (Monday at 6pm PT / 9pm ET) 
+* PM Meeting with Bonnie/HFLA Org (~1st Friday every month at 1pm PT / 4pm ET)
 
 _Note: Meeting times/schedules will eventually be managed in the [VRMS](https://www.vrms.io/)._
 
