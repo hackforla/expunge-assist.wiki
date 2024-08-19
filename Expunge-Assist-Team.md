@@ -8,7 +8,6 @@ Anita Morales | UX Design Co-Lead | https://linkedin.com/in/a-morales
 Cheryl Cline | UX Writer/Content Designer | https://linkedin.com/in/clinecheryl
 Christina Campbell | UX/UI Designer | https://linkedin.com/in/christinaecampbell/
 Claudia Jankowski | UX Writer/Content Designer | https://linkedin.com/in/claudjankowski/
-David Wiese | Frontend/Backend | https://linkedin.com/in/davidwiesedev
 Eileen Burdekin | Frontend Developer | https://linkedin.com/in/eburdekin/
 Ellynna Ruan | UI/UX Designer | https://linkedin.com/in/eruan/
 Emma Thrash | Content Design Co-Lead | https://linkedin.com/in/emma-thrash/
@@ -65,6 +64,7 @@ Daniel Xiao | Dev Lead | https://linkedin.com/in/daniel-xiao-b4928a27
 Danielle Rubio | UI Designer | https://linkedin.com/in/daniellemrubio
 Dave Greenwold | Frontend | https://linkedin.com/in/davidgreenwold
 David Lee | UX Designer | https://linkedin.com/in/davidklee86
+David Wiese | Frontend/Backend | https://linkedin.com/in/davidwiesedev
 Davide Molino | Frontend Developer | https://linkedin.com/in/davide-molino
 Elijiah A. Davis | Frontend Developer | https://linkedin.com/in/elijiahadavis
 Elizabeth Brown | UX/UI Designer | https://linkedin.com/in/elizabeth-brown-9390061a
