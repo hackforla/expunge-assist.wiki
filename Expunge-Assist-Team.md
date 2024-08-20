@@ -3,7 +3,6 @@
 Name | Role | LinkedIn
 -- | -- | --
 Amanda Castro-Caballero | Brand Designer | https://linkedin.com/in/amanda-castro-caballero/
-Analicia Mejia Mesinas | UX Research & Product Management | https://linkedin.com/in/amejiamesinas
 Anita Morales | UX Design Co-Lead | https://linkedin.com/in/a-morales
 Cheryl Cline | UX Writer/Content Designer | https://linkedin.com/in/clinecheryl
 Christina Campbell | UX/UI Designer | https://linkedin.com/in/christinaecampbell/
@@ -36,6 +35,7 @@ Alex Choi | Frontend | https://linkedin.com/in/alex-k-choi
 Alexis Ramos | Content Design/UX Writer | https://linkedin.com/in/alexisnicoleramos
 Alyssa Atain | Product Manager | https://linkedin.com/in/alyssa-atain
 Ana Maria Lobos | UX Researcher | https://linkedin.com/in/ana-maria-lobos-ph-d-25766a14
+Analicia Mejia Mesinas | UX Research & Product Management | https://linkedin.com/in/amejiamesinas
 Andan Eddy | Legal | https://linkedin.com/in/andaneddy
 Andre Oosthuizen | UX Researcher | https://linkedin.com/in/andreuxr
 Angela Molina | Product Manager | https://linkedin.com/in/angela-r-molina
