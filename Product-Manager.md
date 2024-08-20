@@ -1,11 +1,25 @@
-These resources will evolve and adapt as the team and team needs change. Feel free to open an issue with a link to whichever resource needs improvement and a description of the suggested change. 
+# Resources
+**Meeting Agenda & Notes**
+- See [Team Meetings](https://github.com/hackforla/expunge-assist/wiki/Team-Weekly-Monthly-Meetings) for current meeting times
 
-1. Learn how we setup our [GitHub Kanban boards](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit?usp=sharing) and please comment if there is anything in the document that is unclear.
+## Project Board
 
-3. This [Software Development Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing) is a sample of what the process is generally like at Hack for LA and each project is different. 
+- [Project Board](https://github.com/orgs/hackforla/projects/77/views/1)
 
-4. Communicate with other product team members and leadership to discuss project priorities and strategic direction.
 
-5. Review the [Project Board](https://github.com/hackforla/expunge-assist/projects/1) and the [Product Management issues available on that board](https://github.com/hackforla/expunge-assist/projects/1?card_filter_query=label%3A%22role%3A+product+management%22) to identify an actionable backlog item.
+## Tools and Guides
 
-6. Review Hack for LA [Product Management Templates](https://github.com/hackforla/product-managment/projects/2).
+### Tools
+
+- [Figma - Expunge Assist](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?type=design&node-id=2-21&mode=design&t=gp9ORTk5A0xuk3TF-0)
+- [Google Drive - Expunge Assist team](https://drive.google.com/drive/folders/1qR-5gm7a-3h-Zm6Tu8IxDQ6yL488kf1n?usp=sharing)
+
+### Guides
+
+- [How to Create Issues](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Issues)
+- [How to Read and Interpret Labels]() - Does not exist yet
+- [Project Terminology]() - needs to be updated
+- [Design System in Figma](), where you can see reusable components and their classes along with some guidance that might be necessary when you are implementing a feature on the website. - needs to be updated
+
+
+#### Processes
