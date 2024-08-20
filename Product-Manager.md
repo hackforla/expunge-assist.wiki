@@ -19,7 +19,6 @@
 - [How to Create Issues](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Issues)
 - [How to Read and Interpret Labels]() - Does not exist yet
 - [Project Terminology]() - needs to be updated
-- [Design System in Figma](), where you can see reusable components and their classes along with some guidance that might be necessary when you are implementing a feature on the website. - needs to be updated
 
 
 #### Processes
