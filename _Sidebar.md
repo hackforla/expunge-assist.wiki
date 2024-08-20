@@ -9,6 +9,7 @@
 [Weekly Monthly Team Meetings](Team-Weekly-Monthly-Meetings)
 
 [Web Developer](Web-Developer)
+
 [Product Manager](Product-Manager)
 
 ## Information
