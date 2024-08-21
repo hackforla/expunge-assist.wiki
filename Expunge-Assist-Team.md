@@ -13,7 +13,6 @@ Emma Thrash | Content Design Co-Lead | https://linkedin.com/in/emma-thrash/
 Hasham Qaiser | Frontend Developer | https://linkedin.com/in/hasham-qaiser
 Justin Yeh | UX Design Co-Lead | https://linkedin.com/in/justyeh
 Maria Weissman | Project Manager | https://linkedin.com/in/mariaweissman
-Melissa Renau Cano | UX Researcher | https://linkedin.com/in/melissa-renau-cano/
 Mireya Aviles | PM Design | https://linkedin.com/mireyavane
 Samantha Hyler | Content Design Co-Lead / UX Researcher | https://linkedin.com/in/samanthahyler
 Sara I. Castro | UX Researcher | https://linkedin.com/in/saraicastro
@@ -96,6 +95,7 @@ Lori Westphal | UX Researcher/UX Writer | https://linkedin.com/in/lori-l-westpha
 Lucie "Lu" Wu | UX Designer/Researcher |  
 Mahmoud A. | Designer Product Manager | https://linkedin.com/in/mahmoud-danladi-miller-a8837711a
 Marco Barrera | Frontend Developer |  
+Melissa Renau Cano | UX Researcher | https://linkedin.com/in/melissa-renau-cano/
 Michael Aguilar | UX Researcher | https://linkedin.com/in/mjaguilar
 Michelle Bui | UX/UI Designer | https://linkedin.com/in/michelleuyenbui
 Mike Goode | Frontend Developer |  
