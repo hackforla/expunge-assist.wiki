@@ -5,7 +5,6 @@ Name | Role | LinkedIn
 Amanda Castro-Caballero | Brand Designer | https://linkedin.com/in/amanda-castro-caballero/
 Anita Morales | UX Design Co-Lead | https://linkedin.com/in/a-morales
 Cheryl Cline | UX Writer/Content Designer | https://linkedin.com/in/clinecheryl
-Christina Campbell | UX/UI Designer | https://linkedin.com/in/christinaecampbell/
 Claudia Jankowski | UX Writer/Content Designer | https://linkedin.com/in/claudjankowski/
 Eileen Burdekin | Frontend Developer | https://linkedin.com/in/eburdekin/
 Ellynna Ruan | UI/UX Designer | https://linkedin.com/in/eruan/
@@ -17,14 +16,12 @@ Mireya Aviles | PM Design | https://linkedin.com/mireyavane
 Samantha Hyler | Content Design Co-Lead / UX Researcher | https://linkedin.com/in/samanthahyler
 Sara I. Castro | UX Researcher | https://linkedin.com/in/saraicastro
 Sydney Walcoff | Developer Lead | https://linkedin.com/in/sydneywalcoff
-Sylvia Nam | Research Lead / UX Researcher | https://linkedin.com/in/sylvianam
+Sylvia Nam | UX Research Lead | https://linkedin.com/in/sylvianam
 Troy Mathis | Frontend Developer | https://linkedin.com/in/troy-mathis-dev
-Ugochukwu Onwubu | UX Designer | https://linkedin.com/in/ugochukwu-onwubu-a69b1427b
 Whitney Gould | Frontend Developer | https://linkedin.com/in/whitney-gould-06062690
 Yasmin Kleinbart | UX Writer/Content Designer | https://linkedin.com/in/yasminkleinbart
 
 ### Former Team Members
-
 Name | Role | LinkedIn
 -- | -- | --
 Adam Mitchell | UX Designer | https://linkedin.com/in/adam-mitch3ll
@@ -53,6 +50,7 @@ Cade Mallett | Frontend |  
 Camila Arias | UX Researcher/UX Designer | https://linkedin.com/in/camila-arias
 Charlotte Soestini | UI/UX Designer |  
 Cherry Yiu | UX Design & Research | https://linkedin.com/in/cherry-yiu
+Christina Campbell | UX/UI Designer | https://linkedin.com/in/christinaecampbell/
 Christine Song | Marketing/Communications Consult | https://linkedin.com/in/christineysong
 Christine Ving | UX Designer | https://linkedin.com/in/christineving
 Codi Yost | Full Stack Developer | https://linkedin.com/in/codi-yost
@@ -120,7 +118,6 @@ Sarah Park | Full stack developer | https://linkedin.com/in/sarahyaepark
 Serena Sanders | UX Designer & Research | https://linkedin.com/in/serenasanders
 Sheron Virani | Product Manager | https://linkedin.com/in/sheronvirani
 Snigdha Behara | UX Designer | https://linkedin.com/in/snigbehara
-Snigdha Behara | UX Designer/Researcher | https://linkedin.com/in/sniuxd
 Sofia Laguna | UX Researcher | https://linkedin.com/in/sofialaguna
 Thea Tapp | UX Writer and Content |  
 Thomas Demoner | Product Management | https://linkedin.com/in/demoner
@@ -131,8 +128,10 @@ Tina Moh | UX Designer/Researcher | https://linkedin.com/in/tina-moh
 Tom G | Frontend Developer | https://linkedin.com/in/tomglaz
 Tracy N | Frontend Developer | https://linkedin.com/in/tracy-n/
 Travis Talcott | UX Researcher | https://linkedin.com/in/tntalcott
+Ugochukwu Onwubu | UX Designer | https://linkedin.com/in/ugochukwu-onwubu-a69b1427b
 Utkarsh Saboo | Full stack developer | https://linkedin.com/in/utkarshsaboo
 Valeriya Metla | UX Researcher | https://linkedin.com/in/valeriyametla
 Vyshiali Sundararajan | UX Researcher | https://linkedin.com/in/vyshiali-sundararajan-156531a5
 Wesley Rowe | Hack Night Host, initial project lead | https://linkedin.com/in/wesleyrowe
 Yumeng Luo | UX Researcher | https://linkedin.com/in/yumeng-luo-59473b8b
+  
