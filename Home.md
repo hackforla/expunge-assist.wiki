@@ -2,7 +2,11 @@
 
 
 ## Project Definition
-Expunge Assist is a free digital tool designed to help Californians clear past arrest and conviction records. A personal letter, or declaration, is crucial proof when requesting a record be expunged. Expunge Assist's letter generator helps with crafting this letter. The letter generator _does not_ rely on AI, protects personal privacy, and will not store sensitive information.
+Expunge Assist is a free digital tool designed to help Californians clear past arrest and conviction records. 
+
+A personal letter, or declaration, is crucial proof when requesting a record be expunged. 
+
+Expunge Assist's letter generator helps with crafting this letter. The letter generator _does not_ rely on AI, protects personal privacy, and will not store sensitive information.
 
 ## Introduction to the Project
 
@@ -18,7 +22,9 @@ Expunge Assist offers pro bono technological solutions to simplify the expungeme
 For more on the scope, the expungement process, and key terms, see this May 2024 [slide deck](https://docs.google.com/presentation/d/1J2nbunn8YVZRIlx2Etehadz188KKUrvEsq3SrbYWi2I/edit#slide=id.p). 
 
 ### Why do it?
-Old records can show up on commercial background checks, even after a person has paid fees, completed probation, or served time. Expunging past arrests or convictions removes barriers to job, housing, and educational opportunities. Recent California clean slate laws make most misdemeanors and felonies eligible for expungement, but the petition process can be daunting. Our goal is to simplify that process for Californians.
+Old records can show up on commercial background checks, even after a person has paid fees, completed probation, or served time. Expunging past arrests or convictions removes barriers to job, housing, and educational opportunities. 
+
+Recent California clean slate laws, namely AB 1076 and SB 731, make most misdemeanors and felonies eligible for expungement. But the petition process can be daunting. Our goal is to simplify that process for Californians.
 
 ## Project One Sheet
 You can access our Project One Sheet [here](https://docs.google.com/document/d/1Xwbyumj7zm5jluCh2MWHUs2mXwU4xXNoUxgUuWTzGaE/edit).
