@@ -22,8 +22,6 @@ Get in touch with an active PM or the current Content Lead from the [Team Roster
 
 [Content Timeline](https://docs.google.com/document/d/1W2zFZxBvFfzLaPlv51LEzQx3J_0fCiy_XlBYjN59IUA/edit#heading=h.ass02svzyll7). Please read the timeline once you are onboarded to get a sense of what has happened previously. The Content Lead need to update this document every quarter for documentation purposes.
 
-Development created a guideline for [updating content on the website using code](https://github.com/hackforla/expunge-assist/wiki/Updating-Content).
-
 How to create GitHub issues [here](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Issues)
 
 [EA Github video tutorial](https://drive.google.com/file/d/1yuuu0eYnIM1hnVHgfC-2Kyo8_KGC5xSn/view)
