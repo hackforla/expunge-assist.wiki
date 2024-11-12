@@ -80,8 +80,9 @@ Read our project's [One Page](https://docs.google.com/document/d/1SVgk4vH02oH7kU
 
 ## Content specific resources
 
-[Content Guidelines, on Figma (with intro and resources for new writers)](https://www.figma.com/design/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?node-id=2-19).  
-*For historical reference, the Content Guidelines were originally drafted (in 2021) in Google docs as a quick start into setting up Content ops [Writing/Content Guidelines](https://docs.google.com/document/d/1w8iHLEjgBlkwi6jm7XgLoI0RE3JtmUnJtCq3psks1nI/edit) (includes style, voice, tone, and best practices for anyone writing on the team). The current and most up to date version of the guidelines are housed in Figma. Figma was chosen as it is the workspace of both Content and Designers and allows for easier and more transparent access to the information across both teams. 
+[Content Guidelines, on Figma (with intro and resources for new writers)](https://www.figma.com/design/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?node-id=2-19).  Official Content Guidelines. 
+
+*For historical reference, the Content Guidelines were originally drafted (in 2021) in Google docs as a quick start into setting up Content Ops [Writing/Content Guidelines](https://docs.google.com/document/d/1w8iHLEjgBlkwi6jm7XgLoI0RE3JtmUnJtCq3psks1nI/edit) (includes style, voice, tone, and best practices for anyone writing on the team). Do Not Use The Version in Drive! The current and most up to date version of the guidelines are housed in Figma. Figma was chosen as it is the workspace of both Content and Designers and allows for easier and more transparent access to the information across both teams. 
 
 General [Wiki](https://github.com/hackforla/expunge-assist/wiki) pages and specifically the resources under [this wiki page](https://github.com/hackforla/expunge-assist/wiki/Content-Writer)
 
