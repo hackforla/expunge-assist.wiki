@@ -2,7 +2,7 @@
 
 UX Writing and Content Design are two terms for similar roles. While we don't differentiate the roles at Expunge Assist, the term "Content" is often used to refer to this role and team. 
 
-Content designers work closely with the design team and focus specifically on iterating solutions for the content of websites and apps by designing the words and working with information architecture, hierarchy, and structure and maintaining Content Guidelines and Content Ops. Content designers can also work with strategy, a higher level process focused on content decisions in relation to the other teams. Here is another definition of [Content Design](https://www.uxdesigninstitute.com/blog/what-is-content-design/).
+Content designers work closely with the design team and focus specifically on iterating solutions for the content of websites and apps by designing the words and working with information architecture, hierarchy, and structure and maintaining Content Guidelines and Content Ops. Content designers also work with strategy, a higher level process focused on content decisions in relation to the other teams. Here is another definition of [Content Design](https://www.uxdesigninstitute.com/blog/what-is-content-design/).
 
 # Overview
 For the Expunge Assist project, Content was established as its own team in June 2021 when two writers joined the project - Lori and Sam. Content was built from the ground up by creating the voice, tone, and style for the product, and establishing work flows and processes with other teams(for example, for handing off work to Development and how to collaborate with Design and Research). All previous Content/Writing on the product was done by unknown persons -- most likely by the Design team directly in Figma.
