@@ -6,6 +6,8 @@
 
 [The Team](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Team)
 
+[Team Charter](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Team-Charter)
+
 [Weekly Monthly Team Meetings](Team-Weekly-Monthly-Meetings)
 
 [Web Developer](Web-Developer)
