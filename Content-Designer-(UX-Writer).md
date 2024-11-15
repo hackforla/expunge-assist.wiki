@@ -9,6 +9,7 @@ For the Expunge Assist project, Content was established as its own team in June 
 
 # Joining the team
 Get in touch with an active PM or the current Content Lead from the [Team Roster](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Team) for the Expunge Assist project. They can help you with onboarding and any additional resources/reading necessary. 
+
 [Team charter](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Team-Charter)
 
 # Slack
