@@ -16,7 +16,7 @@ Rachel Ichniowski | Product Manager | linkedin.com/in/rachel-ichniowski
 Rick Peng | Product Manager | linkedin.com/in/richardpeng
 Rosalyn Broddie | UX Dessigner | linkedin.com/in/rosalyn-broddie
 Runsheng Liu | Product Manager | linkedin.com/in/runsheng-sarina-liu-098304223
-Samantha Hyler | Content Design Co-Lead, UXR (until Jan 2024) | linkedin.com/in/samanthahyler
+Samantha Hyler | Content Design Co-Lead, UX Researcher (until Jan 2024) | linkedin.com/in/samanthahyler
 Sara I. Castro | UX Researcher | linkedin.com/in/saraicastro
 Sydney Walcoff | Developer Lead | linkedin.com/in/sydneywalcoff
 Sylvia Nam | UX Research Lead | linkedin.com/in/sylvianam
