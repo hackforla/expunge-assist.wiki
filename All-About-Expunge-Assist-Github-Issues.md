@@ -2,6 +2,12 @@
 
 Hey hi hello! This guide is dedicated to the Expunge Assist processes around issues. Issues are a great resource for documenting and tracking events like the status of a request, when a bug was found, or a feature was suggested. 
 
+Hack for LA uses github a little differently than usual. We have been asked to use github issues also as a log of team meetings and decisions. In addition the the types of situations issues might document above, issues and the comment history on them are also used for:
+1. Recording meeting notes - meeting notes are taken as comments to agenda issues [such as this one](https://github.com/hackforla/expunge-assist/issues/432)
+2. Track administrative tasks that do not affect the codebase [such as this](https://github.com/hackforla/expunge-assist/issues/1065)
+
+The information below applies to standard items that affect the Expunge Assist app.
+
 ## Table of Contents
 * [Introduction](#Introduction) 
 * [About](#About)
@@ -154,9 +160,16 @@ When selecting or creating a feature label, ask yourself
 ## Milestones
 Milestones are a team-agreed upon goal to which we are trying to get the project. In order to make the status of the project more clear, Team Leads and PMs collaborate to evaluate our current goals to create significant points called 'milestones'. Think of milestones like the steps required to move the project to the next stage. This is increasingly important as we get closer to MVP release. Identifying issues that fall under the current milestone helps determine priority. These will be set by Team Leads and PMs.
 
-For any team related processes, use the `Team Workflow` milestone.
+Milestones may also be used by organization administrators to bucket groups of tasks/issues and see how the project is doing in these areas. not all milestones follow a sequential order of release targets.
 
-As of Mar 1, 2024, our primary milestone is currently `Launch Prep`.
+To avoid confusion, please consult your team's product manager on what is our current priority. (Currently our only priority and true milestone is 00. Stakeholder Review)
+
+### Explanation of current milestones
+A list of our milestones [can be found here](https://github.com/hackforla/expunge-assist/milestones) 
+
+#### 00. Stakeholder Review 2.0
+As of Jan 1, 2025, our primary milestone is currently `[00. Stakeholder Review 2.0](https://github.com/hackforla/expunge-assist/milestone/40)`.
+
 
 # Process of Creating an Issue
 
