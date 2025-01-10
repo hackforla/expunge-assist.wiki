@@ -25,6 +25,7 @@ The information below applies to standard items that affect the Expunge Assist a
            * [Priority](#Priority)
            * [Role](#Role)
            * [Feature](#Feature)
+       * [Milestones](#Milestones)
 * [Process of Creating an Issue](#Process-of-Creating-an-Issue)
    * [Choosing a Template](#Choosing-a-Template)
    * [Filling Out the Issue](#Filling-Out-The-Issue)
