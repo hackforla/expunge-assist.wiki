@@ -169,7 +169,7 @@ To avoid confusion, please consult your team's product manager on what is our cu
 A list of our milestones [can be found here](https://github.com/hackforla/expunge-assist/milestones) 
 
 #### 00. Stakeholder Review 2.0
-As of Jan 1, 2025, our primary milestone is currently `[00. Stakeholder Review 2.0](https://github.com/hackforla/expunge-assist/milestone/40)`.
+As of Jan 1, 2025, our primary milestone is currently [00. Stakeholder Review 2.0](https://github.com/hackforla/expunge-assist/milestone/40).
 
 
 # Process of Creating an Issue
