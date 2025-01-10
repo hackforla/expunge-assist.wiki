@@ -6,6 +6,8 @@
 
 - [Project Board](https://github.com/orgs/hackforla/projects/77/views/1)
 
+## Goals and Releases
+Q1 2025 - Stakeholder 2.0
 
 ## Tools and Guides
 
@@ -20,5 +22,4 @@
 - [How to Read and Interpret Labels]() - Does not exist yet
 - [Project Terminology]() - needs to be updated
 
-
-#### Processes
+### Processes
