@@ -6,8 +6,8 @@
 
 - [Project Board](https://github.com/orgs/hackforla/projects/77/views/1)
 
-## Goals and Releases
-Q1 2025 - Stakeholder 2.0
+## Goals
+[Q1 2025 - Stakeholder 2.0 Milestone](https://github.com/hackforla/expunge-assist/wiki/Q1-2025-%E2%80%90-Stakeholder-2.0-Milestone)
 
 ## Tools and Guides
 
@@ -19,7 +19,7 @@ Q1 2025 - Stakeholder 2.0
 ### Guides
 
 - [How to Create Issues](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Issues)
-- [How to Read and Interpret Labels]() - Does not exist yet
+- [How to Read and Interpret Labels](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Issues)
 - [Project Terminology]() - needs to be updated
 
 ### Processes
