@@ -5,7 +5,6 @@ Name | Role | LinkedIn
 Anita Morales | UX Design Co-Lead | linkedin.com/in/a-morales
 Bonnie Wolfe | Product Manager | linkedin.com/in/bonnieawolfe
 Cheryl Cline | UX Writer/Content Designer | linkedin.com/in/clinecheryl
-Claudia Jankowski | UX Writer/Content Designer | linkedin.com/in/claudjankowski
 Eileen Burdekin | Frontend Developer | linkedin.com/in/eburdekin/
 Ellynna Ruan | UI/UX Designer | linkedin.com/in/eruan
 Hasham Qaiser | Frontend Developer | linkedin.com/in/hasham-qaiser
@@ -22,7 +21,7 @@ Sydney Walcoff | Developer Lead | linkedin.com/in/sydneywalcoff
 Sylvia Nam | UX Research Lead | linkedin.com/in/sylvianam
 Troy Mathis | Frontend Developer | linkedin.com/in/troy-mathis-dev
 Whitney Gould | Frontend Developer | linkedin.com/in/whitney-gould-06062690
-Elle Thomas | Ux designer | LinkedIn.com/in/timellethomasux
+Elle Thomas | UX Designer | LinkedIn.com/in/timellethomasux
 
 ### Former Team Members
 Name | Role | LinkedIn
@@ -59,6 +58,7 @@ Cherry Yiu | UX Design & Research | linkedin.com/in/cherry-yiu
 Christina Campbell | UX/UI Designer | linkedin.com/in/christinaecampbell
 Christine Song | Marketing/Communications Consult | linkedin.com/in/christineysong
 Christine Ving | UX Designer | linkedin.com/in/christineving
+Claudia Jankowski | UX Writer/Content Designer | linkedin.com/in/claudjankowski
 Codi Yost | Full Stack Developer | linkedin.com/in/codi-yost
 Curtis Barber | PM Content Design | linkedin.com/in/curtisbarber
 Daisy Yiu | UX Designer/Researcher | linkedin.com/in/daisyckyiu
