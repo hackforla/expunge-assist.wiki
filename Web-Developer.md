@@ -42,6 +42,7 @@
 
 - [CONTRIBUTING.md](https://github.com/hackforla/expunge-assist/blob/main/CONTRIBUTING.md)
 - [How to Create Issues](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Issues)
+- [How to Autofill the Form](https://github.com/hackforla/expunge-assist/wiki/How-to-Autofill-the-Form)
 - [Completing a Dev Issue](https://github.com/hackforla/expunge-assist/wiki/Completing-a-Dev-Issue)
 - [How to Create Pull Requests](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Pull-Requests) 
 - [How to Review Pull Requests](https://github.com/hackforla/expunge-assist/wiki/How-to-Review-Pull-Requests)
