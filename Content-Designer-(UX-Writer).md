@@ -96,6 +96,8 @@ Content copy doc and [Source of truth document](https://docs.google.com/spreadsh
 
 Google Drive [Content Folder](https://drive.google.com/drive/u/1/folders/1gBWIqDBDvNxKaqQo39ebpQeWu54ddDYR). This folder is mostly unused and the majority of Content work happens on Figma and FigJam. 
 
+[Archived Expunge Assist Drive](https://drive.google.com/drive/folders/1hBhOeNyjjEaHcWAKSu9eW--FF9HnKNqe). Context: This drive was used up until 2021/2022. Each person who created a file needed to copy it over due to the parameters of that Drive. Not all previous members were able to move the files, and so some files are on this drive still. For example, some past research and other context. 
+
 
 ## Meetings
 
