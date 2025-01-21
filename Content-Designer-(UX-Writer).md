@@ -7,61 +7,17 @@ Content designers work closely with the design team and focus specifically on it
 # Overview
 For the Expunge Assist project, Content was established as its own team in June 2021 when two writers joined the project - Lori and Sam. Content was built from the ground up by creating the voice, tone, and style for the product, and establishing work flows and processes with other teams(for example, for handing off work to Development and how to collaborate with Design and Research). All previous Content/Writing on the product was done by unknown persons -- most likely by the Design team directly in Figma.
 
-# Joining the team
-Get in touch with an active PM or the current Content Lead from the [Team Roster](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Team) for the Expunge Assist project. They can help you with onboarding and any additional resources/reading necessary. 
-
-[Team charter](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Team-Charter)
 
 # Slack
 
-Expunge Assist Slack Channels
-
-[#expunge-assist](https://hackforla.slack.com/archives/CN8NXTPK5)
+Content specific channel: 
 
 [#expunge-assist-design-content](https://hackforla.slack.com/archives/C02T3EB0N77)
 
-[#expunge-assist-research-team](https://hackforla.slack.com/archives/C02M2CV2J9E)
-
-[#expunge-assist-dev](https://hackforla.slack.com/archives/C04EG4A284F)
+Other slack channels, see [Joining the team](https://github.com/hackforla/expunge-assist/wiki/Joining-the-Team)
 
 
 # Project Resources
-
-## Our website
-
-Expunge Assist [website](https://expungeassist.org/#/). Visit the website, look at all the pages (there are not that many). Go through the tool, enter in anything to observe how the tool behaves.
-
-## Your workspaces
-
-[Github project board](https://github.com/orgs/hackforla/projects/77) Ongoing Github issues (sometimes called "tickets") and project overview across all teams
-
-[Figjam board](<https://www.figma.com/file/SRsM0BvWhtmFwpg23bKTLB/EA-Collaboration-(Design%2FContent)?type=whiteboard&node-id=4041-9898&t=Bhtt87T8WaELjpwj-4>) for collaboration between Content and Design. There is also a Figjam board for UXR, and one for PMs/planning.
-
-EA has access to 3 collaborative Figjam boards, the main Figma, Slack, and Google Drive. We don't use Miro, Notion, or other tools because we do not have Hack for LA specific access. Please use these boards only (and not your personal boards, for example), so that all work is saved for future EA volunteers! If we need additional resources, raise it at a meeting and with the leads/PMs so that it can be discussed and created through EA resources if deemed a necessary new tool.
-
-[Figma](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?type=design&node-id=0-1&mode=design)
-
-[Main Figma - Expunge Assist product](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?node-id=0%3A1)
-
-
-## Specific Figma pages of note
-
-["Start Here"](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?type=design&node-id=2%3A21&mode=design&t=g8j5PA8CesPhD7N5-1) page on Figma. Read the Team Workflow "Practical steps to getting the work done" on the Start Here page. This is a general guide to how we collaborate between cross-functional teams and take an issue through to completion.
-
-Figma final designs in the [master pages](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?type=design&node-id=2-37&mode=design) under "desktop" and "mobile" we are working in responsive web, no app. These are the source of truth sections along with the copy doc source of truth (listed further below)
-
-Figma iteration space: [Work in Progress](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?type=design&node-id=2349-24717&mode=design) pages. This is where we work and collaborate between Design and Content.
-
-Handing over Designs and Content in the [Design hand off space to Dev](https://www.figma.com/file/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?type=design&node-id=2-38&mode=design), this happens at the end of an issue
-
-Work from before 2023 is in the [Figma Archive](https://www.figma.com/file/jaYLRw4dCTYhGYOI9aMehr/Expunge-Assist---Figma-Archive?type=design&node-id=4875-45387&mode=design) with work prior to 2024. This is because the free version ran out of storage space. This is a resource to see previous design decisions and trajectory.
-
-
-## How-to Github
-
-["How to Create Github Issues"](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Issues) Github is our project management tool, everyone on the team should know how to use it
-
-[EA Github video tutorial](https://drive.google.com/file/d/1yuuu0eYnIM1hnVHgfC-2Kyo8_KGC5xSn/view) from 2023, there have been many updates, some information about how to set up a basic issue will still apply
 
 
 ## Research resources (see also [UXR Wiki space](https://github.com/hackforla/expunge-assist/wiki/UX-Researcher))
