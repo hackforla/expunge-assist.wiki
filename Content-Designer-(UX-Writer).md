@@ -16,6 +16,10 @@ Content specific channel:
 
 Other slack channels, see [Joining the team](https://github.com/hackforla/expunge-assist/wiki/Joining-the-Team)
 
+# Github
+
+Content Github issues on the [EA Project Board](https://github.com/orgs/hackforla/projects/77/views/6)
+
 
 # Project Resources
 
