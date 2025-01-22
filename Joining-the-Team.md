@@ -105,4 +105,4 @@ Click the link that applies to you to find a sequence of immediate action steps:
 [Product Manager/Owner](https://github.com/hackforla/expunge-assist/wiki/Product-Manager-and-Owner)
 
 ### Still have questions?
-Get your questions answered (add link to Github issue with same name)
+[Get your questions answered](https://github.com/hackforla/expunge-assist/issues/1660)
