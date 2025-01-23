@@ -16,7 +16,7 @@ The **autofill tool** is a useful way to quickly fill out all the form steps wit
 1. Set up your .env file
     - If you don’t already have the file, grab the example file here: [.env.example](https://github.com/hackforla/expunge-assist/blob/main/products/statement-generator/.env.example)
     - Make sure your `.env` file is in the same directory as `package.json` (it should be located in `products/statement-generator/`).
-    - Rename `.env.example` to just `.env` so the app can access the environment variables.
+    - Duplicate the `.env.example` file and rename it `.env` so the app can access the environment variables.
 2. Run the website locally. 
     - Start up your development server like usual!
 3. **Press the backtick key (`):**
