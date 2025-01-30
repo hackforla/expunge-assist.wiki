@@ -8,7 +8,7 @@ Cheryl Cline | UX Writer/Content Designer | linkedin.com/in/clinecheryl
 Eileen Burdekin | Frontend Developer | linkedin.com/in/eburdekin/
 Elle Thomas | Ux designer | LinkedIn.com/in/timellethomasux
 Ellynna Ruan | UI/UX Designer | linkedin.com/in/eruan
-Giselle Dizon | UX Writer/Content Co-lead | linkedin.com/in/giselle-dizon 
+Giselle Dizon | UX Writer/Content Design Co-lead | linkedin.com/in/giselle-dizon 
 Hasham Qaiser | Frontend Developer | linkedin.com/in/hasham-qaiser
 Justin Yeh | UX Design Co-Lead | linkedin.com/in/justyeh
 Maria Weissman | Project Manager, Product Manager | linkedin.com/in/mariaweissman
