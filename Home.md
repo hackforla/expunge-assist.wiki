@@ -31,6 +31,7 @@ You can access our Project One Sheet [here](https://docs.google.com/document/d/1
 
 ## Project Accomplishment Timeline
 **History**
+
 _In 2019, Hack for LA (HfLA) participated in a National Day of Civic Hacking (NDoCH) on the themes: justice, equity, and record clearance. Along with 80+ other volunteer civic tech organizations from around the country, HfLA identified local ways to use tech in the domain of record clearance, launching a project now called Expunge Assist. The project’s aim is to facilitate expungement for Californians with criminal records._
 
 
