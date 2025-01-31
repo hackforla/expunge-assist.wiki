@@ -28,3 +28,43 @@ Recent California clean slate laws, namely AB 1076 and SB 731, make most misdeme
 
 ## Project One Sheet
 You can access our Project One Sheet [here](https://docs.google.com/document/d/1Xwbyumj7zm5jluCh2MWHUs2mXwU4xXNoUxgUuWTzGaE/edit).
+
+## Project Accomplishment Timeline
+**History**
+_In 2019, Hack for LA (HfLA) participated in a National Day of Civic Hacking (NDoCH) on the themes: justice, equity, and record clearance. Along with 80+ other volunteer civic tech organizations from around the country, HfLA identified local ways to use tech in the domain of record clearance, launching a project now called Expunge Assist. The project’s aim is to facilitate expungement for Californians with criminal records._
+
+
+### 2020
+* Conducted participant observation at [NDICA’s expungement clinic](https://www.thendica.org/) and conducted interviews with organizers, public defenders and pro se applicants to map user journeys - [2021 Project One Sheet](https://docs.google.com/document/d/1JFZGKxeEBWVak_GATgIt0Knyr9_gJ15CBirynebb4tg/edit?usp=sharing)
+* Met with industry experts and researchers to document the expungement process in CA - [2021 Project One Sheet](https://docs.google.com/document/d/1JFZGKxeEBWVak_GATgIt0Knyr9_gJ15CBirynebb4tg/edit?usp=sharing)
+* 11/2020 Created first Project One Sheet summarizing the work Expunge Assist (then called The Record Clearance project) had done to showcase what we’re working on actively. [#56](https://github.com/hackforla/expunge-assist/issues/56)
+* 11/2020 Reached out to public libraries and community orgs to learn how to protect user information on public computers [#62](https://github.com/hackforla/expunge-assist/issues/62)
+* 12/2020 Reached out to nonprofits and clinics that might be a good fit as partners[#68](https://github.com/hackforla/expunge-assist/issues/68)
+* 12/2020 Began working with a lawyer to comb through the personal statement generator designs and copy #98 [#98](https://github.com/hackforla/expunge-assist/issues/98)
+
+
+### 2021
+* 3/2021 Began discovery research on potential partner organizations. Used the information collected through online searches to inform our outreach strategy. [#186](https://github.com/hackforla/expunge-assist/issues/186)
+* 4/2021 Revised One Sheet [#204](https://github.com/hackforla/expunge-assist/issues/204)
+* 5/2021 Created an Expunge Assist Communication Style Guide[#167](https://github.com/hackforla/expunge-assist/issues/167)
+* 5/2021 Launched expungeassist.org [#220](https://github.com/hackforla/expunge-assist/issues/220)
+* 5/2021 Mapped out research goals and instruments with UCLA law students [#246](https://github.com/hackforla/expunge-assist/issues/246)
+* 5/2021 First introductory stakeholder meeting with UFCW expungement clinics [#271](https://github.com/hackforla/expunge-assist/issues/271)
+* 8/2021 Created a Pitch Deck for a 15 minute presentation about our personal statement generator that we can share with potential partners, investors, and new volunteers [#215](https://github.com/hackforla/expunge-assist/issues/215)
+
+### 2022
+* 1/2022 Conducted a comparative analysis to compare to other products in the same category [#166](https://github.com/hackforla/expunge-assist/issues/166)
+* 1/2022 Developed an outreach plan in order to partner with organizations that work in the related areas [#56187(https://github.com/hackforla/expunge-assist/issues/187) [#190](https://github.com/hackforla/expunge-assist/issues/190)
+* 6/2022 Created an Internal Testing Final Report [#562](https://github.com/hackforla/expunge-assist/issues/562)
+* 8/2022 Created a Site Map of EA Website [#584](https://github.com/hackforla/expunge-assist/issues/584)
+
+### 2023
+* 11/2023 Expunge Assist Terminology Survey for Legal Professionals posted to LinkedIn [#860](https://github.com/hackforla/expunge-assist/issues/860)
+
+### 2024
+* 3/2024 Updated Expunge Assist Project One Sheet [#868](https://github.com/hackforla/expunge-assist/issues/868) 
+* 5/2024 Completed Accessibility Testing Epic [#1060](https://github.com/hackforla/expunge-assist/issues/1060)
+* 8/2024 Created and implemented an internal survey to identify best practices and pinpoint opportunities for process improvements, leading to enhanced efficiency and collaboration across teams [#1361](https://github.com/hackforla/expunge-assist/issues/1361)
+* 7/2024 Stakeholder review of the Expunge Assist Site and Letter Generator, gathering valuable feedback and aligning expectations for future development [#1442](https://github.com/hackforla/expunge-assist/issues/1442)
+* 11/2024 Developed and secured team-wide agreement on a Team Charter for the Expunge Assist project, clearly defining project objectives, measurable goals, and ensuring alignment and buy-in from all team members [#1404](https://github.com/hackforla/expunge-assist/issues/1404)
+
