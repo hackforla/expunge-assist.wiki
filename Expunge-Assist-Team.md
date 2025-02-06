@@ -1,5 +1,4 @@
 ### Current Team
-
 Name | Role | LinkedIn
 -- | -- | --
 Anita Morales | UX Design Co-Lead | linkedin.com/in/a-morales
@@ -8,7 +7,7 @@ Cheryl Cline | UX Writer/Content Designer | linkedin.com/in/clinecheryl
 Eileen Burdekin | Frontend Developer | linkedin.com/in/eburdekin/
 Elle Thomas | Ux designer | LinkedIn.com/in/timellethomasux
 Ellynna Ruan | UI/UX Designer | linkedin.com/in/eruan
-Giselle Dizon | UX Writer/Content Design Co-lead | linkedin.com/in/giselle-dizon 
+Giselle Dizon | UX Writer/Content Co-Lead | https://www.linkedin.com/in/giselle-dizon
 Hasham Qaiser | Frontend Developer | linkedin.com/in/hasham-qaiser
 Justin Yeh | UX Design Co-Lead | linkedin.com/in/justyeh
 Maria Weissman | Project Manager, Product Manager | linkedin.com/in/mariaweissman
@@ -25,6 +24,7 @@ Whitney Gould | Frontend Developer | linkedin.com/in/whitney-gould-06062690
 Yasmin Kleinbart | UX Writer/Content Designer | linkedin.com/in/yasminkleinbart
 
 ### Former Team Members
+<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 Name | Role | LinkedIn
 -- | -- | --
 Amanda Castro-Caballero | Brand Designer | linkedin.com/in/amanda-castro-caballero
