@@ -70,9 +70,11 @@ Google Drive [Content Folder](https://drive.google.com/drive/u/1/folders/1gBWIqD
 
 # For Content (Co-)Leads
 
-Update this documentation every 6 months, remember to fill in the sections at the top as well as updating the timeline [Github issue](https://github.com/hackforla/expunge-assist/issues/1075) and [Content Timeline](https://docs.google.com/document/d/1W2zFZxBvFfzLaPlv51LEzQx3J_0fCiy_XlBYjN59IUA/edit?pli=1&tab=t.0#heading=h.pnf9fi7gvgab) 
+[Onboarding Guide: Content Leads and PMs](https://docs.google.com/document/d/1ovSiyr-CbQ-sb1m813QAsJiVV8Li0cUIrMVX2XHzycs/edit?pli=1&tab=t.0) outlines general areas of responsibilities for new Content Leads and PMs
 
-Self-onboarding for new Writers happens by creating a new issue with the "pre-work Content" template. Ask the new writer to create a new issue using this template and follow the instructions in it. 
+Leads: update this documentation every 6 months, remember to fill in the sections at the top as well as updating the timeline [Github issue](https://github.com/hackforla/expunge-assist/issues/1075) and [Content Timeline](https://docs.google.com/document/d/1W2zFZxBvFfzLaPlv51LEzQx3J_0fCiy_XlBYjN59IUA/edit?pli=1&tab=t.0#heading=h.pnf9fi7gvgab) 
+
+Self-onboarding for new Writers happens by creating a new Github issue with the "pre-work Content" template. Ask the new writer to create a this new issue using the template and follow the instructions in it. 
 
 Recruit new Content team members by adding a Github issue under the appropriate heading on the [HfLA Open Roles board](https://github.com/orgs/hackforla/projects/67), assign the Content Lead or PM 
 
