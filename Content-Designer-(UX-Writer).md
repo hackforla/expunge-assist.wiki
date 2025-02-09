@@ -2,7 +2,7 @@
 
 UX Writing and Content Design are two terms for similar roles. While we don't differentiate the roles at Expunge Assist, the term "Content" is often used to refer to this role and team. 
 
-Designs and maintains clear, concise, and useful content across the website that supports the user’s goals. Creates, audits, and maintains guidelines for content, voice and tone, information architecture, terminology, and copy/text.
+The Content team designs and maintains clear, concise, and useful content across the website that supports the user’s goals. Creates, audits, and maintains guidelines for content, voice and tone, information architecture, terminology, and copy/text.
 
 Content designers work closely with the design team and focus specifically on iterating solutions for the content of website by designing the words and working with information architecture, hierarchy, and structure and maintaining Content Guidelines and Content Ops. Content designers also work with strategy, a higher level process focused on content decisions in relation to the other teams. Here is another definition of [Content Design](https://www.uxdesigninstitute.com/blog/what-is-content-design/).
 
