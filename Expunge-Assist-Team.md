@@ -25,20 +25,16 @@ Whitney Gould | Frontend Developer | linkedin.com/in/whitney-gould-06062690
 Yasmin Kleinbart | UX Writer/Content Designer | linkedin.com/in/yasminkleinbart
 
 ### Former Team Members
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
 Name | Role | LinkedIn
 -- | -- | --
-Amanda Castro-Caballero | Brand Designer | linkedin.com/in/amanda-castro-caballero
-Myranda Pierce | Project Management, Research | linkedin.com/in/myrandapierce
-Claudia Jankowski | UX Writer/Content Designer | linkedin.com/in/claudjankowski
-Mireya V. Aviles | PM Design | linkedin.com/in/mireyavanessa
-Runsheng Liu | Product Manager | linkedin.com/in/runsheng-sarina-liu-098304223
 Adam Mitchell | UX Designer | linkedin.com/in/adam-mitch3ll
 Ailin C | Frontend | linkedin.com/in/ailinluca
 Alba Garcia | UX Researcher | linkedin.com/in/alba-garcia-alonso
 Alex Choi | Frontend | linkedin.com/in/alex-k-choi
 Alexis Ramos | Content Design/UX Writer | linkedin.com/in/alexisnicoleramos
 Alyssa Atain | Product Manager | linkedin.com/in/alyssa-atain
+Amanda Castro-Caballero | Brand Designer | linkedin.com/in/amanda-castro-caballero
 Ana Maria Lobos | UX Researcher | linkedin.com/in/anamarialobos
 Analicia Mejia Mesinas | UX Research & Product Management | linkedin.com/in/amejiamesinas
 Andan Eddy | Legal | linkedin.com/in/andaneddy
@@ -62,6 +58,7 @@ Cherry Yiu | UX Design & Research | linkedin.com/in/cherry-yiu
 Christina Campbell | UX/UI Designer | linkedin.com/in/christinaecampbell
 Christine Song | Marketing/Communications Consult | linkedin.com/in/christineysong
 Christine Ving | UX Designer | linkedin.com/in/christineving
+Claudia Jankowski | UX Writer/Content Designer | linkedin.com/in/claudjankowski
 Codi Yost | Full Stack Developer | linkedin.com/in/codi-yost
 Curtis Barber | PM Content Design | linkedin.com/in/curtisbarber
 Daisy Yiu | UX Designer/Researcher | linkedin.com/in/daisyckyiu
@@ -108,6 +105,8 @@ Michael Aguilar | UX Researcher | linkedin.com/in/mjaguilar
 Michelle Bui | UX/UI Designer | linkedin.com/in/michelleuyenbui
 Mike Goode | Frontend Developer |  
 Minqi Chai | UX Research / Lead | linkedin.com/in/minqi-chai-ph-d-25981a94
+Mireya V. Aviles | PM Design | linkedin.com/in/mireyavanessa
+Myranda Pierce | Project Management, Research | linkedin.com/in/myrandapierce
 Nana Yaa Ansah | UX/UI Designer | linkedin.com/in/nanayaa
 Nick Doyle | UX Researcher / Lead | linkedin.com/in/nicolasdoyle1
 Nikita Shah | UX Researcher | linkedin.com/in/nikita-shah-266119127
@@ -118,6 +117,7 @@ Raman Kala | Frontend/Backend Developer | linkedin.com/in/raman-kala-3b1b79213
 Rhianna Bennett | UX Researcher | linkedin.com/in/rhiannabennett
 Rong Ann Chou | UX Researcher | linkedin.com/in/rong-ann-chou
 Royal Bai | Frontend Developer | linkedin.com/in/royal-bai
+Runsheng Liu | Product Manager | linkedin.com/in/runsheng-sarina-liu-098304223
 Ryan Curtis | UX Designer | linkedin.com/in/ryan-curtis
 Sahiba Guleria | UX Researcher | linkedin.com/in/sahibaguleria
 Sam Miyamoto | UX Researcher | linkedin.com/in/e-samantha-miyamoto
