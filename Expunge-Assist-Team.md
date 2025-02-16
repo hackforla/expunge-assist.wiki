@@ -11,7 +11,7 @@ Giselle Dizon | UX Writer/Content Co-Lead | https://www.linkedin.com/in/giselle-
 Hasham Qaiser | Frontend Developer | linkedin.com/in/hasham-qaiser
 Justin Yeh | UX Design Co-Lead | linkedin.com/in/justyeh
 Maria Weissman | Project Manager, Product Manager | linkedin.com/in/mariaweissman
-Melissa Ligertwood | UX Writer | linkedin.com/in/melissaligertwood
+Melissa Ligertwood | Content Co-Lead, UX Writer | linkedin.com/in/melissaligertwood
 Rachel Ichniowski | Product Manager | linkedin.com/in/rachel-ichniowski
 Rick Peng | Product Manager | linkedin.com/in/richardpeng
 Rosalyn Broddie | UX Dessigner | linkedin.com/in/rosalyn-broddie
