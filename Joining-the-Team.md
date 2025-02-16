@@ -71,7 +71,7 @@ Handing over Designs and Content in the [Design hand off space to Dev](https://w
 
 Work from before 2023 is in the [Figma Archive](https://www.figma.com/file/jaYLRw4dCTYhGYOI9aMehr/Expunge-Assist---Figma-Archive?type=design&node-id=4875-45387&mode=design) with work prior to 2024. This is because the free version ran out of storage space. This is a resource to see previous design decisions and trajectory.
 
-Work before 2021 is in this archived Figma: https://www.figma.com/design/t1lW4Tm0Lp3jFdeOCd98b1/Expunge-Assist?node-id=214-33&p=f&t=kcA0jmpoPX0z0Cao-0
+Work before 2021 is in this archived [Figma file](https://www.figma.com/design/t1lW4Tm0Lp3jFdeOCd98b1/Expunge-Assist?node-id=214-33&p=f&t=kcA0jmpoPX0z0Cao-0)
 
 
 ## How-to Github
