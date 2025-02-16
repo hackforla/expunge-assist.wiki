@@ -15,7 +15,6 @@ Melissa Ligertwood | UX Writer | linkedin.com/in/melissaligertwood
 Rachel Ichniowski | Product Manager | linkedin.com/in/rachel-ichniowski
 Rick Peng | Product Manager | linkedin.com/in/richardpeng
 Rosalyn Broddie | UX Dessigner | linkedin.com/in/rosalyn-broddie
-Samantha Hyler | Content Design Co-Lead, UXR | linkedin.com/in/samanthahyler
 Sara I. Castro | UX Researcher | linkedin.com/in/saraicastro
 Sydney Walcoff | Developer Lead | linkedin.com/in/sydneywalcoff
 Sylvia Nam | UX Research Lead | linkedin.com/in/sylvianam
@@ -122,6 +121,7 @@ Ryan Curtis | UX Designer | linkedin.com/in/ryan-curtis
 Sahiba Guleria | UX Researcher | linkedin.com/in/sahibaguleria
 Sam Miyamoto | UX Researcher | linkedin.com/in/e-samantha-miyamoto
 Samantha Crook | UX Designer | linkedin.com/in/samanthacrook
+Samantha Hyler | Content Design Co-Lead, UX Research | linkedin.com/in/samanthahyler
 Sarah Ahmed | UX Designer | linkedin.com/in/sarahahmed31415
 Sarah Park | Full stack developer | linkedin.com/in/sarahyaepark
 Serena Sanders | UX Designer & Research | linkedin.com/in/serenasanders
