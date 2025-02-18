@@ -18,7 +18,7 @@ Rosalyn Broddie | UX Dessigner | linkedin.com/in/rosalyn-broddie
 Sara I. Castro | UX Researcher | linkedin.com/in/saraicastro
 Sydney Walcoff | Developer Lead | linkedin.com/in/sydneywalcoff
 Sylvia Nam | UX Research Lead | linkedin.com/in/sylvianam
-Taylor King | UX Writer/Content Designer | 
+Taylor King | UX Writer/Content Designer | linkedin.com/in/taylor-king-78315a219
 Troy Mathis | Frontend Developer | linkedin.com/in/troy-mathis-dev
 Whitney Gould | Frontend Developer | linkedin.com/in/whitney-gould-06062690
 Yasmin Kleinbart | UX Writer/Content Designer | linkedin.com/in/yasminkleinbart
