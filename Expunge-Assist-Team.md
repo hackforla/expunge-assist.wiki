@@ -12,19 +12,18 @@ Hasham Qaiser | Frontend Developer | linkedin.com/in/hasham-qaiser
 Justin Yeh | UX Design Co-Lead | linkedin.com/in/justyeh
 Maria Weissman | Project Manager, Product Manager | linkedin.com/in/mariaweissman
 Melissa Ligertwood | UX Writer | linkedin.com/in/melissaligertwood
+Nikita Adhikari | UX Research | https://www.linkedin.com/in/nikita-adhikari-5467031ab/
 Rachel Ichniowski | Product Manager | linkedin.com/in/rachel-ichniowski
 Rick Peng | Product Manager | linkedin.com/in/richardpeng
 Rosalyn Broddie | UX Dessigner | linkedin.com/in/rosalyn-broddie
+Prakriti Dumaru | UX Researcher | https://www.linkedin.com/in/prakriti-dumaru/
 Sara I. Castro | UX Researcher | linkedin.com/in/saraicastro
 Sydney Walcoff | Developer Lead | linkedin.com/in/sydneywalcoff
 Sylvia Nam | UX Research Lead | linkedin.com/in/sylvianam
+Taylor King | UX Writer | https://www.linkedin.com/in/taylor-king-78315a219/
 Troy Mathis | Frontend Developer | linkedin.com/in/troy-mathis-dev
-Prakriti Dumaru | UX Researcher | https://www.linkedin.com/in/prakriti-dumaru/
 Whitney Gould | Frontend Developer | linkedin.com/in/whitney-gould-06062690
 Yasmin Kleinbart | UX Writer/Content Designer | linkedin.com/in/yasminkleinbart
-Taylor King | UX Writer | https://www.linkedin.com/in/taylor-king-78315a219/
-Nikita Adhikari | UX Research | https://www.linkedin.com/in/nikita-adhikari-5467031ab/
-
 
 ### Former Team Members
 Name | Role | LinkedIn
