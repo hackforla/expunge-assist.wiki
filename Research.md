@@ -1,7 +1,13 @@
-* [About UX Research for Expunge Assist](https://github.com/hackforla/expunge-assist/wiki/UX-Researcher)
-* [Research Output Overview](https://github.com/hackforla/expunge-assist/wiki/Research-Output-Overview)
-* [Project Google Drive: Research folder](https://drive.google.com/drive/folders/19_poQEFMDggXKmbfkEqF8FwLuCu8d-Qn)
-* GitHub Project Board:
-  * [Filtered by UX research label](https://github.com/hackforla/expunge-assist/projects/1?card_filter_query=label%3A%22role%3A+research%22)
+### Research Plans
+* [Research Output Overview](https://github.com/hackforla/expunge-assist/wiki/Research-Output-Overview) 
 * [Research Plans and Goals](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Research-Plans-and-Goals)
 
+### Research Assets
+* [About UX Research for Expunge Assist](https://github.com/hackforla/expunge-assist/wiki/UX-Researcher)
+* [Project Google Drive: Research folder](https://drive.google.com/drive/folders/19_poQEFMDggXKmbfkEqF8FwLuCu8d-Qn)
+* [UXR Glossary](https://docs.google.com/document/d/1D19tbPqQkFzHYF2GemsZDDdMjbUM6jh6E6ArYWS-WIo/edit?tab=t.0#heading=h.n5tb1h4qmf0f)
+* [CA Expungement Laws](https://docs.google.com/document/d/115orZ8PqqO2RPkOXqEc-zBs4VGPtL34nmB3KWTgxm3k/edit?tab=t.0)
+
+### Research GitHub issues
+* GitHub Project Board:
+  * [Filtered by UX research label](https://github.com/hackforla/expunge-assist/projects/1?card_filter_query=label%3A%22role%3A+research%22)
