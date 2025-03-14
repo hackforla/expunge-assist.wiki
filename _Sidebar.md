@@ -10,9 +10,16 @@
 
 [Weekly Monthly Team Meetings](Team-Weekly-Monthly-Meetings)
 
-[Web Developer](Web-Developer)
-
+## Roles
 [Product Manager](Product-Manager)
+
+[UX Researcher](https://github.com/hackforla/expunge-assist/wiki/UX-Researcher)
+
+[Content Designer/UX Writer](https://github.com/hackforla/expunge-assist/wiki/Content-Designer-(UX-Writer))
+
+[UX Designer](https://github.com/hackforla/expunge-assist/wiki/UX-Designer)
+
+[Web Developer](Web-Developer)
 
 ## Information
 [Resources](Resources)
