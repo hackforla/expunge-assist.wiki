@@ -24,4 +24,4 @@ Below are a few resources to get you started.
 
 ---
 ### Related Wiki Pages
-- [Research Home](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Research)
+- [Research Home](https://github.com/hackforla/expunge-assist/wiki/Research)
