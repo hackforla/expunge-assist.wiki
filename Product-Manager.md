@@ -19,7 +19,5 @@
 ### Guides
 
 - [How to Create Issues](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Issues)
-- [How to Read and Interpret Labels](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Issues)
-- [Project Terminology]() - needs to be updated
 
 ### Processes
