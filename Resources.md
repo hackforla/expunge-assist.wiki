@@ -1,6 +1,6 @@
 ## Resources
 
-More resources to be added as project progresses:
+Current resources:
 
 1. [Project One Sheet](https://docs.google.com/document/d/1Xwbyumj7zm5jluCh2MWHUs2mXwU4xXNoUxgUuWTzGaE/edit) (2024 version)
 2. [#expunge-assist Slack Channel](https://hackforla.slack.com/archives/CN8NXTPK5)
@@ -11,5 +11,5 @@ More resources to be added as project progresses:
 7. [Github Tips and Tricks](https://github.com/hackforla/expunge-assist/wiki/Github-Tips-and-Tricks)
 
 Outdated resources:
-8. [Expunge Assist Team Planning Miro board](https://miro.com/app/board/uXjVOgYceoQ=/)
-9. [Expunge Assist All-Team Meeting board](https://miro.com/app/board/uXjVPz3cods=/)
+1. [Expunge Assist Team Planning Miro board](https://miro.com/app/board/uXjVOgYceoQ=/)
+1. [Expunge Assist All-Team Meeting board](https://miro.com/app/board/uXjVPz3cods=/)
