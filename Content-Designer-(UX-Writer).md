@@ -23,25 +23,7 @@ Other slack channels, see [Joining the team](https://github.com/hackforla/expung
 Content Github issues on the [EA Project Board](https://github.com/orgs/hackforla/projects/77/views/6)
 
 
-# Project Resources
-
-
-## Research resources (see also [UXR Wiki space](https://github.com/hackforla/expunge-assist/wiki/UX-Researcher))
-
-Research resources are for reference for our writing tasks
-
-[Understanding Expungement in CA](https://docs.google.com/presentation/d/1MGeAWeTl3C_Eg6rsrmzdzsc_vX2aY3YX-ODdVlDe21o/edit#slide=id.p) a presentation about the nuances and key terms of expungement processes in CA.
-
-[Internal Usability Testing 1 ](https://docs.google.com/document/d/1N0u7c1RwbxglQpLk_lIgbhDnAenMhCwNPazcNHI9aJI/edit?tab=t.0#heading=h.gpri51glck6b)
-
-[Internal Usability Testing 2 ](https://docs.google.com/presentation/d/1PH0c-MvX4HKfiEI9xZHUMM9YJFjGNsplaMNsCNbWqzI/edit#slide=id.geed4b67c62_0_0)
-
-[Personas/Target audience demographics](https://docs.google.com/presentation/d/1Bwl-tzVmd3xIZX5vLFmNKkwjylSExFImo2RMIqvsS0g/edit#slide=id.p)
-
-Read our project's [One Page](https://docs.google.com/document/d/1SVgk4vH02oH7kUVbphKebrWMQNOMtzkIkpcksnHAULo/edit)
-
-
-## Content specific resources
+# Content Resources
 
 [Content Guidelines, on Figma (with intro and resources for new writers)](https://www.figma.com/design/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?node-id=2-19).  Official Content Guidelines. 
 
@@ -52,7 +34,6 @@ General [Wiki](https://github.com/hackforla/expunge-assist/wiki) pages and speci
 [Content Timeline](https://docs.google.com/document/d/1W2zFZxBvFfzLaPlv51LEzQx3J_0fCiy_XlBYjN59IUA/edit#heading=h.pnf9fi7gvgab) doc, which documents all major highlights since the Content Design/UX Writing team was started (2021)
 
 [Content Timeline and Documentation](https://docs.google.com/document/d/1W2zFZxBvFfzLaPlv51LEzQx3J_0fCiy_XlBYjN59IUA/edit#heading=h.ass02svzyll7). Documents all major highlights from when the Content Design / UX Writing team was established in June 2021. Please read the timeline once you are onboarded to get a sense of what has happened previously. The Content Co-/Lead(s) update this document every 6 months for documentation purposes.
-
 
 Content copy doc and [Source of truth document](https://docs.google.com/spreadsheets/d/1c_Kv_T1yER-hHckNl5zkGrlGaLNCE_AeZE6Jjmn8IK0/edit#gid=368137937), tracks all current content on the site (careful not to edit anything here!). This and the master pages on Figma (listed above) are the ONLY sources of truth. 
 
@@ -68,7 +49,7 @@ Google Drive [Content Folder](https://drive.google.com/drive/u/1/folders/1gBWIqD
 [Content Agenda](https://github.com/hackforla/expunge-assist/issues/550)
 
 
-# For Content (Co-)Leads
+# For Content Leads
 
 [Onboarding Guide: Content Leads and PMs](https://docs.google.com/document/d/1ovSiyr-CbQ-sb1m813QAsJiVV8Li0cUIrMVX2XHzycs/edit?pli=1&tab=t.0) outlines general areas of responsibilities for new Content Leads and PMs
 
