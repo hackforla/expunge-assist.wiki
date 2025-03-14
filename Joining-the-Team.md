@@ -104,7 +104,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Content Designer/UX Writer](https://github.com/hackforla/expunge-assist/wiki/Content-Designer-(UX-Writer))
 
-[Product Manager/Owner](https://github.com/hackforla/expunge-assist/wiki/Product-Manager-and-Owner)
+[Product Manager](https://github.com/hackforla/expunge-assist/wiki/Product-Manager-and-Owner)
 
 ### Still have questions?
 [Get your questions answered](https://github.com/hackforla/expunge-assist/issues/1660)
