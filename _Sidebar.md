@@ -24,6 +24,4 @@
 ## Information
 [Resources](Resources)
 
-[Glossary](Glossary)
-
-[Updating Content](Updating-Content)
+[WIP Glossary](Glossary)
