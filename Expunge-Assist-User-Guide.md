@@ -15,11 +15,3 @@ This guide is outdated as of March 17. Please refer to the figma, the codebase, 
 * [FAQ](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-User-Guide:-FAQ)
 * [Start Now - Pre Steps](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-User-Guide:-Start-Now)
 * [Form - the actual letter generator](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-User-Guide:-Letter-Generator-Flow)
-
-## Start Now
-### About this page
-URL: expungeassist.org
-This page introduces the team behind Expunge Assist and Hack for LA. 
-### Technical details
-This is a static page
-### Screenshot
