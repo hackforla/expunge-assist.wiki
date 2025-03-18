@@ -10,34 +10,11 @@ Individuals seeking expungement need to write a letter to a judge that shows the
 Below is a list of primary links available from the main homepage expungeassist.org
 This guide is outdated as of March 17. Please refer to the figma, the codebase, or expungeassist.org for more up-to-date on what is in production.
 
-## Home
-### About this page
-URL: expungeassist.org
-This is the homepage for expunge assist. All endpoints that don't exist are redirected back to the home page.
-### Technical details
-This is a static page
-### Screenshot
-![expungeassist org_](https://github.com/user-attachments/assets/7839384e-7a19-42b1-b93f-7397f54a5ae1)
-
-## About Us
-### About this page
-URL: expungeassist.org
-This page introduces the team behind Expunge Assist and Hack for LA. 
-### Technical details
-This is a static page
-### Screenshot
-![expungeassist org_ (1)](https://github.com/user-attachments/assets/b50ea0ec-675d-422b-8c6d-2161bf758362)
-
-
-## FAQ
-### About this page
-URL: expungeassist.org
-The FAQ includes information about expungements and declaration letters with a specific focus on California. It also includes additional information about Expunge Assist the project.
-
-Sections collapse and can be expanded
-### Technical details
-This is a static page
-### Screenshot
+* [Home](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-User-Guide:-Home)
+* [About Us](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-User-Guide:-About-Us)
+* [FAQ](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-User-Guide:-FAQ)
+* [Start Now - Pre Steps](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-User-Guide:-Start-Now)
+* [Form - the actual letter generator](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-User-Guide:-Letter-Generator-Flow)
 
 ## Start Now
 ### About this page
