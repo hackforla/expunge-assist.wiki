@@ -23,4 +23,4 @@
 
 ## Processes
 - [How to Change a Meeting Time](https://github.com/hackforla/expunge-assist/wiki/Changing-a-Meeting-Time)
-
+- [Weekly Label Check](https://github.com/hackforla/expunge-assist/wiki/Weekly-Label-Check)
