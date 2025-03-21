@@ -25,3 +25,5 @@ The next set of checks is for all issues that have a specific "Missing" label.
 * [Icebox Issues with assignees](https://github.com/orgs/hackforla/projects/77/views/1?filterQuery=status%3AIcebox+-no%3Aassignee): The query status:Icebox -no:assignee filters for issues or pull requests that are in the "Icebox" status and do not have an assignee.
 
 
+After checking for all of this, [copy this audit report format to a comment in the Issue](https://github.com/hackforla/expunge-assist/issues/1543).
+
