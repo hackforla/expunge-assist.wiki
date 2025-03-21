@@ -19,5 +19,8 @@
 ### Guides
 
 - [How to Create Issues](https://github.com/hackforla/expunge-assist/wiki/How-to-Create-Issues)
+- [How to Change a Meeting Time](https://github.com/hackforla/expunge-assist/wiki/Changing-a-Meeting-Time)
+
+
 
 ### Processes
