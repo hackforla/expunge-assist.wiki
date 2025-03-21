@@ -9,3 +9,12 @@ HackforLA requires Product Managers to do a Weekly Label Check to keep the board
    - "p-feature" labels that pertain to specific pages, sections, or components of the project like "landing page," "FAQ page," "progress bar," "footer," "contact form," and more.
 
     It helps identify issues that are missing a feature label, ensuring all issues are correctly categorized by feature for efficient task tracking and management.
+
+* [Milestone](https://github.com/hackforla/expunge-assist/issues?q=is%3Aopen%20is%3Aissue%20no%3Amilestone%20-label%3A%22milestone%3A%20missing%22%20): This GitHub query filters open issues that are not assigned to any milestone and do not have the "milestone: missing" label. It helps identify issues that are missing a milestone assignment, ensuring that all issues are correctly organized within specific milestones for better tracking and project management.
+
+* [Issues that Have Not Been Added to Project Board](https://github.com/hackforla/expunge-assist/issues?q=is%3Aissue+is%3Aopen+no%3Aproject): This GitHub query filters open issues that are not associated with any project. It helps identify issues that haven't been added to a project board, ensuring that all issues are properly linked to the relevant project for better organization and tracking.
+
+
+
+
+
