@@ -1,16 +1,14 @@
-# Zoom Setup Guide for Product Managers
+# Changing a Meeting Time for Product Managers
 
 As a **Product Manager**, you have access to the shared Google Sheets document:  
 **[Zoom Setup](https://docs.google.com/spreadsheets/d/15P3MYyNQ7Xn0pqdrTynDDipjrLl5LCN9xHVLhk9SWa8/edit?usp=sharing)**
 
-Tab 1 **[Instructions](https://docs.google.com/spreadsheets/d/15P3MYyNQ7Xn0pqdrTynDDipjrLl5LCN9xHVLhk9SWa8/edit?usp=sharing)** outlines how to set up and organize Zoom Meetings.
+* Tab 1 **[Instructions](https://docs.google.com/spreadsheets/d/15P3MYyNQ7Xn0pqdrTynDDipjrLl5LCN9xHVLhk9SWa8/edit?usp=sharing)** outlines how to set up and organize Zoom Meetings.
 
 ---
 
 ## Part 1: Changing the Meeting Time In Spreadsheet
 💻 [Watch Loom Video Tutorial Part 1 of 3 here](https://www.loom.com/share/504ad5c3057b4f41a2e61a03185abc07?sid=52e3153f-69b0-4830-9097-6dc9cde04018)
-
-Resources needed: [Zoom setup spreadsheet](https://docs.google.com/spreadsheets/d/15P3MYyNQ7Xn0pqdrTynDDipjrLl5LCN9xHVLhk9SWa8/edit?usp=sharing), Zoom login (via OnePassword)
 
 ### 1. Go to the Spreadsheet Tab Marked "Schedule"
 - Navigate to the **Schedule** tab in the shared Google Sheets document.
