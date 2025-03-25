@@ -8,6 +8,8 @@ Tab 1 **[Instructions](https://docs.google.com/spreadsheets/d/15P3MYyNQ7Xn0pqdrT
 ---
 
 ## Part 1: Changing the Meeting Time In Spreadsheet
+💻 [Watch Loom Video Tutorial Part 1 of 3 here](https://www.loom.com/share/504ad5c3057b4f41a2e61a03185abc07?sid=52e3153f-69b0-4830-9097-6dc9cde04018)
+
 Resources needed: [Zoom setup spreadsheet](https://docs.google.com/spreadsheets/d/15P3MYyNQ7Xn0pqdrTynDDipjrLl5LCN9xHVLhk9SWa8/edit?usp=sharing), Zoom login (via OnePassword)
 
 ### 1. Go to the Spreadsheet Tab Marked "Schedule"
