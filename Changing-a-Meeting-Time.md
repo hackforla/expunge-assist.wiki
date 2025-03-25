@@ -50,6 +50,9 @@ Resources needed: [Zoom setup spreadsheet](https://docs.google.com/spreadsheets/
 ### 1. VRMS
 - Go to the [VRMS website here](https://www.vrms.io/), click "Admin" in the top righthand corner, and enter your email address. You will then be emailed a login link. This is how the [Hack for LA Expunge Assist website](https://www.hackforla.org/projects/expunge-assist) is updated.
 
+### 2. Other Areas
+- This could include, but is not limited to, a Slack channel details, an Open Role posting, etc.
+
 ---
 
 ## 💡 Helpful Tip: Accessing Shared Documents
