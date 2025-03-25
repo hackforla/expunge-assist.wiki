@@ -7,7 +7,7 @@ Tab 1 **[Instructions](https://docs.google.com/spreadsheets/d/15P3MYyNQ7Xn0pqdrT
 
 ---
 
-## Part 1: Changing the Meeting Time Itself
+## Part 1: Changing the Meeting Time In Spreadsheet
 Resources needed: [Zoom setup spreadsheet](https://docs.google.com/spreadsheets/d/15P3MYyNQ7Xn0pqdrTynDDipjrLl5LCN9xHVLhk9SWa8/edit?usp=sharing), Zoom login (via OnePassword)
 
 ### 1. Go to the Spreadsheet Tab Marked "Schedule"
@@ -23,6 +23,7 @@ Resources needed: [Zoom setup spreadsheet](https://docs.google.com/spreadsheets/
 - If another team’s meeting ends right before yours, it’s recommended to select **another Zoom account** to avoid overlap. Ideally, there should be a buffer in case the previous meeting runs late.
 - The same applies to meetings that occur after yours. If your team meeting is at **6:00 PM on Thursday**, avoid using the Zoom account of a team meeting at **5:00 PM** or **7:00 PM**.
 
+## Part 2: Changing the Meeting Time in Zoom & Google Calendar 
 ### 4. Log into Zoom and Schedule a Recurring Meeting
 - Once you've figured out which Zoom account to use, log into that account. The credentials can be found in **1Password**.
 - Schedule a **recurring meeting**.
@@ -46,11 +47,12 @@ Resources needed: [Zoom setup spreadsheet](https://docs.google.com/spreadsheets/
 - Click the **Modify event** checkbox. This will allow you to invite others and add text to the body of the event without having to log into the project team email account.
 
 
-## Part 2: Update Websites That List Meeting Times
-### 1. VRMS
+
+## Part 3: Update Other Websites/ Issues That List Meeting Times
+### 10. VRMS
 - Go to the [VRMS website here](https://www.vrms.io/), click "Admin" in the top righthand corner, and enter your email address. You will then be emailed a login link. This is how the [Hack for LA Expunge Assist website](https://www.hackforla.org/projects/expunge-assist) is updated.
 
-### 2. Other Areas
+### 11. Other Areas
 - This could include, but is not limited to, a Slack channel details, an Open Role posting, etc.
 
 ---
