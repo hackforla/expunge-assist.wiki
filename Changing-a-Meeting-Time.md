@@ -48,7 +48,7 @@ Resources needed: [Zoom setup spreadsheet](https://docs.google.com/spreadsheets/
 
 ## Part 2: Update Websites That List Meeting Times
 ### 1. VRMS
-- Go to the [VRMS website here](https://www.vrms.io/), click "Admin" in the top righthand corner, and enter your email address. You will then be emailed a login link.
+- Go to the [VRMS website here](https://www.vrms.io/), click "Admin" in the top righthand corner, and enter your email address. You will then be emailed a login link. This is how the [Hack for LA Expunge Assist website](https://www.hackforla.org/projects/expunge-assist) is updated.
 
 ---
 
