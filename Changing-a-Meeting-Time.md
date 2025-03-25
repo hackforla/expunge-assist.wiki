@@ -7,7 +7,8 @@ Tab 1 **[Instructions](https://docs.google.com/spreadsheets/d/15P3MYyNQ7Xn0pqdrT
 
 ---
 
-## Step-by-Step Instructions
+## Part 1: Changing the Meeting Time Itself
+Resources needed: [Zoom setup spreadsheet](https://docs.google.com/spreadsheets/d/15P3MYyNQ7Xn0pqdrTynDDipjrLl5LCN9xHVLhk9SWa8/edit?usp=sharing), Zoom login (via OnePassword)
 
 ### 1. Go to the Spreadsheet Tab Marked "Schedule"
 - Navigate to the **Schedule** tab in the shared Google Sheets document.
@@ -43,6 +44,11 @@ Tab 1 **[Instructions](https://docs.google.com/spreadsheets/d/15P3MYyNQ7Xn0pqdrT
 
 ### 9. Modify the Event
 - Click the **Modify event** checkbox. This will allow you to invite others and add text to the body of the event without having to log into the project team email account.
+
+
+## Part 2: Update Websites That List Meeting Times
+### 1. VRMS
+- Go to the [VRMS website here](https://www.vrms.io/), click "Admin" in the top righthand corner, and enter your email address. You will then be emailed a login link.
 
 ---
 
