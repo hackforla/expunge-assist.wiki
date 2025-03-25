@@ -2,6 +2,8 @@
 
 HackforLA requires Product Managers to perform a **[Weekly Label Check](https://github.com/hackforla/expunge-assist/issues/1543)** to keep the board organized and ensure labels are accurate for efficient task management and workflow.
 
+💻 [Loom Video Tutorial](https://www.loom.com/share/5dc33cf810ba4fb1bd33f53efefce17f?sid=5e21dbdf-acd9-4003-b63f-8c02d3567685)
+
 ### 1. **Role Check**
    - **Query**: [Role](https://github.com/hackforla/expunge-assist/issues?q=is%3Aopen+is%3Aissue+-label%3A%22role%3A+UX+content+writing%22+-label%3A%22role%3A+research%22+-label%3A%22role%3A+product+management%22+-label%3A%22role%3A+development%22+-label%3A%22role%3A+design%22+-label%3A%22role%3A+communications%22+-label%3A%22role%3A+missing%22)
    - **Purpose**: Identifies issues missing any of the following role labels: UX content writing, research, product management, development, design, communications, or missing roles.
