@@ -26,6 +26,8 @@ Resources needed: [Zoom setup spreadsheet](https://docs.google.com/spreadsheets/
 - The same applies to meetings that occur after yours. If your team meeting is at **6:00 PM on Thursday**, avoid using the Zoom account of a team meeting at **5:00 PM** or **7:00 PM**.
 
 ## Part 2: Changing the Meeting Time in Zoom & Google Calendar 
+💻 [Watch Loom Video Tutorial Part 2 of 3 here](https://www.loom.com/share/15ff643f29384c2e814a4a693af6dc15?sid=01d6269f-046a-4060-aca0-7082683de2e7)
+
 ### 4. Log into Zoom and Schedule a Recurring Meeting
 - Once you've figured out which Zoom account to use, log into that account. The credentials can be found in **1Password**.
 - Schedule a **recurring meeting**.
@@ -51,6 +53,8 @@ Resources needed: [Zoom setup spreadsheet](https://docs.google.com/spreadsheets/
 
 
 ## Part 3: Update Other Websites/ Issues That List Meeting Times
+💻 [Watch Loom Video Tutorial Part 3 of 3 here](https://www.loom.com/share/3141767d3d954dac800bb800b100f030?sid=daa54933-5083-4e7c-a29a-37e8ad36652c)
+
 ### 10. VRMS
 - Go to the [VRMS website here](https://www.vrms.io/), click "Admin" in the top righthand corner, and enter your email address. You will then be emailed a login link. This is how the [Hack for LA Expunge Assist website](https://www.hackforla.org/projects/expunge-assist) is updated.
 
