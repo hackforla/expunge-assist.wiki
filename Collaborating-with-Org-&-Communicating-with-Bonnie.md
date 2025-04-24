@@ -8,5 +8,5 @@ Expunge Assist has a monthly recurring meeting with the Org (HackforLA) aka Bonn
 
 * **To schedule a new meeting with Bonnie**:
 > * [Here is the Link to request a General Meeting with Bonnie](https://docs.google.com/forms/d/e/1FAIpQLSedtewZ75lHmwAcCOnpL9AJZIF6d-Gv84i8tl_yF4lzHGQj5g/viewform)
-> *  She also has a Scheduling link available directly for her calendar. Please reach out to [the #Admin channel](https://hackforla.slack.com/archives/C01Q24YF56J) to ask for it.
+> *  She also has a Scheduling link available to book directly on her calendar. Please reach out to [the #Admin channel](https://hackforla.slack.com/archives/C01Q24YF56J) to ask for it.
 
