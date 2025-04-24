@@ -1,5 +1,4 @@
-Expunge Assist has a monthly recurring meeting with the Org (HackforLA) aka Bonnie. 
-* To change an Org meeting:
+Expunge Assist has a monthly recurring meeting with the Org (HackforLA) aka Bonnie. This meeting is used for Product Managers to update her on our Project progress, ask any team questions, and receive guidance on any blockers.
 
 * **To cancel an Org meeting**:
 > 1. Go to the expungeassist@hackforla.org Google Calendar
