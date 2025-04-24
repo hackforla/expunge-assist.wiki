@@ -5,7 +5,7 @@ Anita Morales | UX Design Co-Lead | linkedin.com/in/a-morales
 Bonnie Wolfe | Product Manager | linkedin.com/in/bonnieawolfe
 Cheryl Cline | UX Writer/Content Designer | linkedin.com/in/clinecheryl
 Eileen Burdekin | Frontend Developer | linkedin.com/in/eburdekin/
-Elle Thomas | Ux designer | LinkedIn.com/in/timellethomasux
+Elle Thomas | UX designer | LinkedIn.com/in/timellethomasux
 Ellynna Ruan | UI/UX Designer | linkedin.com/in/eruan
 Giselle Dizon | UX Writer/Content Co-Lead | https://www.linkedin.com/in/giselle-dizon
 Hasham Qaiser | Frontend Developer | linkedin.com/in/hasham-qaiser
@@ -16,10 +16,8 @@ Nikita Adhikari | UX Research | https://www.linkedin.com/in/nikita-adhikari-5467
 Prakriti Dumaru | UX Researcher | https://www.linkedin.com/in/prakriti-dumaru/
 Rachel Ichniowski | Product Manager | linkedin.com/in/rachel-ichniowski
 Rick Peng | Product Manager | linkedin.com/in/richardpeng
-Rosalyn Broddie | UX Dessigner | linkedin.com/in/rosalyn-broddie
-Sara I. Castro | UX Researcher | linkedin.com/in/saraicastro
+Rosalyn Broddie | UX Designer | linkedin.com/in/rosalyn-broddie
 Sydney Walcoff | Developer Lead | linkedin.com/in/sydneywalcoff
-Sylvia Nam | UX Research Lead | linkedin.com/in/sylvianam
 Taylor King | UX Writer | https://www.linkedin.com/in/taylor-king-78315a219/
 Troy Mathis | Frontend Developer | linkedin.com/in/troy-mathis-dev
 Whitney Gould | Frontend Developer | linkedin.com/in/whitney-gould-06062690
@@ -123,12 +121,14 @@ Ryan Curtis | UX Designer | linkedin.com/in/ryan-curtis
 Sahiba Guleria | UX Researcher | linkedin.com/in/sahibaguleria
 Sam Miyamoto | UX Researcher | linkedin.com/in/e-samantha-miyamoto
 Samantha Crook | UX Designer | linkedin.com/in/samanthacrook
+Sara I. Castro | UX Researcher | linkedin.com/in/saraicastro
 Sarah Ahmed | UX Designer | linkedin.com/in/sarahahmed31415
 Sarah Park | Full stack developer | linkedin.com/in/sarahyaepark
 Serena Sanders | UX Designer & Research | linkedin.com/in/serenasanders
 Sheron Virani | Product Manager | linkedin.com/in/sheronvirani
 Snigdha Behara | UX Designer | linkedin.com/in/snigbehara
 Sofia Laguna | UX Researcher | linkedin.com/in/sofialaguna
+Sylvia Nam | UX Research Lead | linkedin.com/in/sylvianam
 Thea Tapp | UX Writer and Content | linkedin.com/in/teaorerejtapp
 Thomas Demoner | Product Management | linkedin.com/in/demoner
 Thomas Pietruszewski | UX Researcher | linkedin.com/in/thomas-pietruszewski-8557a8171
