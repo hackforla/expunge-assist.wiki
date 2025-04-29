@@ -8,7 +8,6 @@ Eileen Burdekin | Frontend Developer | linkedin.com/in/eburdekin/
 Elle Thomas | UX designer | LinkedIn.com/in/timellethomasux
 Ellynna Ruan | UI/UX Designer | linkedin.com/in/eruan
 Giselle Dizon | UX Writer/Content Co-Lead | https://www.linkedin.com/in/giselle-dizon
-Hasham Qaiser | Frontend Developer | linkedin.com/in/hasham-qaiser
 Justin Yeh | UX Design Co-Lead | linkedin.com/in/justyeh
 Maria Weissman | Project Manager, Product Manager | linkedin.com/in/mariaweissman
 Melissa Ligertwood | UX Writer | linkedin.com/in/melissaligertwood
@@ -26,18 +25,13 @@ Yasmin Kleinbart | UX Writer/Content Designer | linkedin.com/in/yasminkleinbart
 ### Former Team Members
 Name | Role | LinkedIn
 -- | -- | --
-Amanda Castro-Caballero | Brand Designer | linkedin.com/in/amanda-castro-caballero
-Myranda Pierce | Project Management, Research | linkedin.com/in/myrandapierce
-Claudia Jankowski | UX Writer/Content Designer | linkedin.com/in/claudjankowski
-Mireya V. Aviles | PM Design | linkedin.com/in/mireyavanessa
-Runsheng Liu | Product Manager | linkedin.com/in/runsheng-sarina-liu-098304223
-Samantha Hyler | Content Design Co-Lead, UXR | linkedin.com/in/samanthahyler
 Adam Mitchell | UX Designer | linkedin.com/in/adam-mitch3ll
 Ailin C | Frontend | linkedin.com/in/ailinluca
 Alba Garcia | UX Researcher | linkedin.com/in/alba-garcia-alonso
 Alex Choi | Frontend | linkedin.com/in/alex-k-choi
 Alexis Ramos | Content Design/UX Writer | linkedin.com/in/alexisnicoleramos
 Alyssa Atain | Product Manager | linkedin.com/in/alyssa-atain
+Amanda Castro-Caballero | Brand Designer | linkedin.com/in/amanda-castro-caballero
 Ana Maria Lobos | UX Researcher | linkedin.com/in/anamarialobos
 Analicia Mejia Mesinas | UX Research & Product Management | linkedin.com/in/amejiamesinas
 Andan Eddy | Legal | linkedin.com/in/andaneddy
@@ -61,6 +55,7 @@ Cherry Yiu | UX Design & Research | linkedin.com/in/cherry-yiu
 Christina Campbell | UX/UI Designer | linkedin.com/in/christinaecampbell
 Christine Song | Marketing/Communications Consult | linkedin.com/in/christineysong
 Christine Ving | UX Designer | linkedin.com/in/christineving
+Claudia Jankowski | UX Writer/Content Designer | linkedin.com/in/claudjankowski
 Codi Yost | Full Stack Developer | linkedin.com/in/codi-yost
 Curtis Barber | PM Content Design | linkedin.com/in/curtisbarber
 Daisy Yiu | UX Designer/Researcher | linkedin.com/in/daisyckyiu
@@ -80,6 +75,7 @@ Genggeng Zhang | UX Research | linkedin.com/in/gzhang5240
 Gilles Babou | UX RESEARCH | linkedin.com/in/gilles-babou-86419a201
 Gretchen Howard | Product Management | linkedin.com/in/gretchen-howard-190a2085
 Harrison Katz | UX Researcher | linkedin.com/in/hkatzdev
+Hasham Qaiser | Frontend Developer | linkedin.com/in/hasham-qaiser
 Ife Ajiboye | Developer | linkedin.com/in/iajiboye
 Igor Kolpakov | QA Engineer | linkedin.com/in/igorkolpakov
 Irene Sin | UX Writer | linkedin.com/in/irenesin
@@ -107,6 +103,8 @@ Michael Aguilar | UX Researcher | linkedin.com/in/mjaguilar
 Michelle Bui | UX/UI Designer | linkedin.com/in/michelleuyenbui
 Mike Goode | Frontend Developer |  
 Minqi Chai | UX Research / Lead | linkedin.com/in/minqi-chai-ph-d-25981a94
+Mireya V. Aviles | PM Design | linkedin.com/in/mireyavanessa
+Myranda Pierce | Project Management, Research | linkedin.com/in/myrandapierce
 Nana Yaa Ansah | UX/UI Designer | linkedin.com/in/nanayaa
 Nick Doyle | UX Researcher / Lead | linkedin.com/in/nicolasdoyle1
 Nikita Shah | UX Researcher | linkedin.com/in/nikita-shah-266119127
@@ -117,10 +115,12 @@ Raman Kala | Frontend/Backend Developer | linkedin.com/in/raman-kala-3b1b79213
 Rhianna Bennett | UX Researcher | linkedin.com/in/rhiannabennett
 Rong Ann Chou | UX Researcher | linkedin.com/in/rong-ann-chou
 Royal Bai | Frontend Developer | linkedin.com/in/royal-bai
+Runsheng Liu | Product Manager | linkedin.com/in/runsheng-sarina-liu-098304223
 Ryan Curtis | UX Designer | linkedin.com/in/ryan-curtis
 Sahiba Guleria | UX Researcher | linkedin.com/in/sahibaguleria
 Sam Miyamoto | UX Researcher | linkedin.com/in/e-samantha-miyamoto
 Samantha Crook | UX Designer | linkedin.com/in/samanthacrook
+Samantha Hyler | Content Design Co-Lead, UXR | linkedin.com/in/samanthahyler
 Sara I. Castro | UX Researcher | linkedin.com/in/saraicastro
 Sarah Ahmed | UX Designer | linkedin.com/in/sarahahmed31415
 Sarah Park | Full stack developer | linkedin.com/in/sarahyaepark
