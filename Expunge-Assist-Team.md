@@ -18,8 +18,6 @@ Rick Peng | Product Manager | linkedin.com/in/richardpeng
 Rosalyn Broddie | UX Designer | linkedin.com/in/rosalyn-broddie
 Sydney Walcoff | Developer Lead | linkedin.com/in/sydneywalcoff
 Taylor King | UX Writer | https://www.linkedin.com/in/taylor-king-78315a219/
-Troy Mathis | Frontend Developer | linkedin.com/in/troy-mathis-dev
-Whitney Gould | Frontend Developer | linkedin.com/in/whitney-gould-06062690
 Yasmin Kleinbart | UX Writer/Content Designer | linkedin.com/in/yasminkleinbart
 
 ### Former Team Members
@@ -138,9 +136,11 @@ Tina Moh | UX Designer/Researcher | linkedin.com/in/tina-moh
 Tom G | Frontend Developer | linkedin.com/in/tomglaz
 Tracy N | Frontend Developer | linkedin.com/in/tracy-n/
 Travis Talcott | UX Researcher | linkedin.com/in/tntalcott
+Troy Mathis | Frontend Developer | linkedin.com/in/troy-mathis-dev
 Ugochukwu Onwubu | UX Designer | linkedin.com/in/ugochukwu-onwubu-a69b1427b
 Utkarsh Saboo | Full stack developer | linkedin.com/in/utkarshsaboo
 Valeriya Metla | UX Researcher | linkedin.com/in/valeriyametla
 Vyshiali Sundararajan | UX Researcher | linkedin.com/in/vyshiali-sundararajan-156531a5
 Wesley Rowe | Hack Night Host, initial project lead | linkedin.com/in/wesleyrowe
+Whitney Gould | Frontend Developer | linkedin.com/in/whitney-gould-06062690
 Yumeng Luo | UX Researcher | linkedin.com/in/yumeng-luo
