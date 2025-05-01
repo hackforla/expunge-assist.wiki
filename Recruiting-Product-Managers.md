@@ -22,10 +22,28 @@ Your work will have an **impact** on increasing access to justice across Califor
 
 ### ⭐ FAQs
 
-- Q: What is Expunge Assist? A: [Expunge Assist](https://expungeassist.org/) is a free digital tool designed to aid Californians with arrest and conviction histories in clearing their criminal records.
+- Q: What is Expunge Assist? 
+  A: [Expunge Assist](https://expungeassist.org/) is a free digital tool designed to aid Californians with arrest and conviction histories in clearing their criminal records.
 - Q: What type of **Product Management skills** can be developed? A: Managing product backlogs, facilitating meetings, collaborating with cross-functional teams (design, development, research, content), prioritizing tasks, and communicating with stakeholders. You’ll also gain experience delivering the MVP of this real-world civic tech product.
 - Q: Who can join? A: Anyone with an interest in applying or developing their skills further. Both seasoned Product Managers and those without PM experience who wish to gain Product Management experience welcome. 
 - Q: What type of commitment is required? A: Minimum of 6 hours/week of fully remote work.
+
+### ⭐ FAQs
+
+### ⭐ FAQs
+
+**Q: What is Expunge Assist?**  
+**A:** [Expunge Assist](https://expungeassist.org/) is a free digital tool designed to aid Californians with arrest and conviction histories in clearing their criminal records.
+
+**Q: What type of _Product Management skills_ can be developed?**  
+**A:** Managing product backlogs, facilitating meetings, collaborating with cross-functional teams (design, development, research, content), prioritizing tasks, and communicating with stakeholders. You’ll also gain experience delivering the MVP of this real-world civic tech product.
+
+**Q: Who can join?**  
+**A:** Anyone with an interest in applying or developing their skills further. Both seasoned Product Managers and those without PM experience who wish to gain Product Management experience are welcome.
+
+**Q: What type of commitment is required?**  
+**A:** Minimum of 6 hours/week of fully remote work.
+
 
 ---
 
@@ -33,6 +51,9 @@ Your work will have an **impact** on increasing access to justice across Califor
 
 > 🎯 **Ready to join?**  
 > 👉 [**Sign up for an upcoming onboarding session here!**](https://www.meetup.com/hackforla/events/)
+
+
+[Expunge Assist](https://www.hackforla.org/projects/expunge-assist) is a Hack for LA project. Hack for LA is a project of Civic Tech Structure Inc. a 501(c)(3)
 
 
 
