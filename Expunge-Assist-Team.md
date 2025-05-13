@@ -4,7 +4,6 @@ Name | Role | LinkedIn
 Anita Morales | UX Design Co-Lead | linkedin.com/in/a-morales
 Bonnie Wolfe | Product Manager | linkedin.com/in/bonnieawolfe
 Cheryl Cline | UX Writer/Content Designer | linkedin.com/in/clinecheryl
-Eileen Burdekin | Frontend Developer | linkedin.com/in/eburdekin/
 Giselle Dizon | UX Writer/Content Co-Lead | https://www.linkedin.com/in/giselle-dizon
 Justin Yeh | UX Design Co-Lead | linkedin.com/in/justyeh
 Maria Weissman | Project Manager, Product Manager | linkedin.com/in/mariaweissman
@@ -74,6 +73,7 @@ Dave Greenwold | Frontend | linkedin.com/in/davidgreenwold
 David Lee | UX Designer | linkedin.com/in/davidklee86
 David Wiese | Frontend/Backend | linkedin.com/in/davidwiesedev
 Davide Molino | Frontend Developer | linkedin.com/in/davide-molino
+Eileen Burdekin | Frontend Developer | linkedin.com/in/eburdekin/
 Elijiah A. Davis | Frontend Developer | linkedin.com/in/elijiahadavis
 Elizabeth Brown | UX/UI Designer | linkedin.com/in/elizabeth-brown-9390061a
 Emma Thrash | PM Content Design | linkedin.com/in/emma-thrash
