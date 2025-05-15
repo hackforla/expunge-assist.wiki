@@ -1,3 +1,7 @@
+## Intro to formatting with markdown
+
+If you're new to using GitHub and markdown, check out this [handy guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) about the basics of formatting text using markdown. 
+
 ## Change action items into Child Issues
 
 Easily turn action items into child issues by hovering over the action item and clicking the issue icon (circle with center dot).
