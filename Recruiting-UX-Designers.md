@@ -1,3 +1,5 @@
+# 🧩 Join Expunge Assist as a UX Designer!  
+
 ⚖️ Do you want to help expand access to justice for Californians?
 
 🎯 Excited to define features, user flows, and micro-interactions from the ground up?  
