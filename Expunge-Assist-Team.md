@@ -5,6 +5,7 @@ Anita Morales | UX Design Co-Lead | linkedin.com/in/a-morales
 Bonnie Wolfe | Product Manager | linkedin.com/in/bonnieawolfe
 Cheryl Cline | UX Writer/Content Designer | linkedin.com/in/clinecheryl
 Giselle Dizon | UX Writer/Content Co-Lead | https://www.linkedin.com/in/giselle-dizon
+Javier Barrera | Frontend Developer | 
 Justin Yeh | UX Design Co-Lead | linkedin.com/in/justyeh
 Maria Weissman | Project Manager, Product Manager | linkedin.com/in/mariaweissman
 Melissa Ligertwood | UX Writer | linkedin.com/in/melissaligertwood
