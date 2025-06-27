@@ -9,6 +9,7 @@ Justin Yeh | UX Design Co-Lead | linkedin.com/in/justyeh
 Maria Weissman | Project Manager, Product Manager | linkedin.com/in/mariaweissman
 Melissa Ligertwood | UX Writer | linkedin.com/in/melissaligertwood
 Nikita Adhikari | UX Research | https://www.linkedin.com/in/nikita-adhikari-5467031ab/
+Namitha Murali | UX Researcher | https://www.linkedin.com/in/namitha-murali-164169214/
 Prakriti Dumaru | UX Researcher | https://www.linkedin.com/in/prakriti-dumaru/
 Rachel Ichniowski | Product Manager | linkedin.com/in/rachel-ichniowski
 Rick Peng | Product Manager | linkedin.com/in/richardpeng
@@ -16,7 +17,7 @@ Shraddha Saraf | Product Manager | linkedin.com/in/shraddhasaraf/
 Sydney Walcoff | Developer Lead | linkedin.com/in/sydneywalcoff
 Taylor King | UX Writer | https://www.linkedin.com/in/taylor-king-78315a219/
 Yasmin Kleinbart | UX Writer/Content Designer | linkedin.com/in/yasminkleinbart
-Namitha Murali | UX Researcher | https://www.linkedin.com/in/namitha-murali-164169214/
+
 
 ### Former Team Members
 Name | Role | LinkedIn
