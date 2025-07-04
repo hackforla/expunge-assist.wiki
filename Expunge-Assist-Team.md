@@ -3,6 +3,7 @@ Name | Role | LinkedIn
 -- | -- | --
 Bonnie Wolfe | Product Manager | linkedin.com/in/bonnieawolfe
 Cheryl Cline | UX Writer/Content Designer | linkedin.com/in/clinecheryl
+Eunice Park | Frontend Developer | https://www.linkedin.com/in/parkeunice
 Giselle Dizon | UX Writer/Content Co-Lead | https://www.linkedin.com/in/giselle-dizon
 Javier Barrera | Frontend Developer | https://www.linkedin.com/feed/
 Justin Yeh | UX Design Co-Lead | linkedin.com/in/justyeh
