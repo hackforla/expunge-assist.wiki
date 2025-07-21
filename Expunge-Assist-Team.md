@@ -55,6 +55,7 @@ Claudia Jankowski | UX Writer/Content Designer | linkedin.com/in/claudjankowski
 Codi Yost | Full Stack Developer | linkedin.com/in/codi-yost
 Curtis Barber | PM Content Design | linkedin.com/in/curtisbarber
 Daniel Xiao | Dev Lead | linkedin.com/in/daniel-xiao-b4928a27
+Daniel L | Product Manager | linkedin.com/in/kipsbaydan/
 Danielle Lee | UX Design Lead | linkedin.com/in/danielleklee
 Andan Eddy | Legal | linkedin.com/in/andaneddy
 Danielle Rubio | UI Designer | linkedin.com/in/daniellemrubio
