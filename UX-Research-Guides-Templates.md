@@ -4,7 +4,7 @@
 ### Google Doc Templates
 * [EA: Template: Research Roadmap]
 * [EA: Template: Research Plan](https://docs.google.com/document/d/1S0L8qM4l8iMhwW1rTrnweCI5rzICIVoltPMnk8CyNNE/template/preview)
-* [EA: Template: Competitive Analysis] (https://docs.google.com/document/d/1uQ_rf1xr_noQ1djTBwUF388F0z5yOoLWcFKdaA8e9FU/template/preview)
+* [EA: Template: Competitive Analysis](https://docs.google.com/document/d/1uQ_rf1xr_noQ1djTBwUF388F0z5yOoLWcFKdaA8e9FU/template/preview)
 * [EA: Template: Report Template]
 
 ### Hack for LA and EA Guides (all wip)
