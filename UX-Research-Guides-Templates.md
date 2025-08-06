@@ -1,6 +1,6 @@
 ### Wiki Templates
 * [WIKI Template for Research Roadmap]
-* [WIKI Template for Research Plan]
+* [WIKI Template for Research Plan](https://github.com/hackforla/expunge-assist/wiki/Research-Plan-Wiki-Template)
 ### Google Doc Templates
 * [EA: Template: Research Roadmap]
 * [EA: Template: Research Plan](https://docs.google.com/document/d/1S0L8qM4l8iMhwW1rTrnweCI5rzICIVoltPMnk8CyNNE/template/preview)
