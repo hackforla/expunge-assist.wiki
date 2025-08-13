@@ -14,6 +14,7 @@ Namitha Murali | UX Researcher | https://www.linkedin.com/in/namitha-murali-1641
 Prakriti Dumaru | UX Researcher | https://www.linkedin.com/in/prakriti-dumaru/
 Rachel Ichniowski | Product Manager | linkedin.com/in/rachel-ichniowski
 Rick Peng | Product Manager | linkedin.com/in/richardpeng
+Ryan Keller | Developer |
 Shraddha Saraf | Product Manager | linkedin.com/in/shraddhasaraf/
 Sydney Walcoff | Developer Lead | linkedin.com/in/sydneywalcoff
 Taylor King | UX Writer | https://www.linkedin.com/in/taylor-king-78315a219/
