@@ -38,7 +38,6 @@ Anita Morales | UX Design Co-Lead | linkedin.com/in/a-morales
 Anthony Wells | Developer | linkedin.com/in/awells91
 Apurva Barve | UX Researcher/ Product Manager | linkedin.com/in/apurva-b-39744016
 Arpita | Frontend | linkedin.com/in/arpya
-Aruna Venkatasubramaniam | Product Manager | https://www.linkedin.com/in/aruna-venkatasubramaniam/
 Audrey Ma | Content Design/UX Writer | linkedin.com/in/audm
 Ayah Abo-Basha | UX Researcher | linkedin.com/in/ayah-abo-basha
 Az Tehranian | UX Researcher | linkedin.com/in/azadeh-tehranian-36178026
@@ -121,7 +120,6 @@ Rhianna Bennett | UX Researcher | linkedin.com/in/rhiannabennett
 Rong Ann Chou | UX Researcher | linkedin.com/in/rong-ann-chou
 Rosalyn Broddie | UX Dessigner | linkedin.com/in/rosalyn-broddie
 Royal Bai | Frontend Developer | linkedin.com/in/royal-bai
-Runsheng Liu | Product Manager | linkedin.com/in/runsheng-sarina-liu-098304223
 Ryan Curtis | UX Designer | linkedin.com/in/ryan-curtis
 Sahiba Guleria | UX Researcher | linkedin.com/in/sahibaguleria
 Sam Miyamoto | UX Researcher | linkedin.com/in/e-samantha-miyamoto
@@ -150,7 +148,6 @@ Wesley Rowe | Hack Night Host, initial project lead | linkedin.com/in/wesleyrowe
 Ugochukwu Onwubu | UX Designer | linkedin.com/in/ugochukwu-onwubu-a69b1427b
 Utkarsh Saboo | Full stack developer | linkedin.com/in/utkarshsaboo
 Valeriya Metla | UX Researcher | linkedin.com/in/valeriyametla
-Vijay Sanikal | Product Manager | https://www.linkedin.com/in/vijaysanikal/
 Vyshiali Sundararajan | UX Researcher | linkedin.com/in/vyshiali-sundararajan-156531a5
 Whitney Gould | Frontend Developer | linkedin.com/in/whitney-gould-06062690
 Yumeng Luo | UX Researcher | linkedin.com/in/yumeng-luo
