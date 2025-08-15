@@ -4,11 +4,10 @@ Name | Role | LinkedIn
 Bonnie Wolfe | Product Manager | linkedin.com/in/bonnieawolfe
 Cheryl Cline | UX Writer/Content Designer | linkedin.com/in/clinecheryl
 Eunice Park | Frontend Developer | https://www.linkedin.com/in/parkeunice
-Giselle Dizon | UX Writer/Content Co-Lead | https://www.linkedin.com/in/giselle-dizon
 Javier Barrera | Frontend Developer | https://www.linkedin.com/feed/
 Justin Yeh | UX Design Co-Lead | linkedin.com/in/justyeh
 Maria Weissman | Project Manager, Product Manager | linkedin.com/in/mariaweissman
-Melissa Ligertwood | UX Writer | linkedin.com/in/melissaligertwood
+Melissa Ligertwood | Content Lead/UX Writer | https://www.linkedin.com/in/melissaligertwood/
 Nikita Adhikari | UX Research | https://www.linkedin.com/in/nikita-adhikari-5467031ab/
 Namitha Murali | UX Researcher | https://www.linkedin.com/in/namitha-murali-164169214/
 Prakriti Dumaru | UX Researcher | https://www.linkedin.com/in/prakriti-dumaru/
@@ -77,6 +76,7 @@ Camila Arias | UX Researcher/UX Designer | linkedin.com/in/camila-arias
 Gilles Babou | UX RESEARCH | linkedin.com/in/gilles-babou-86419a201
 Cherry Yiu | UX Design & Research | linkedin.com/in/cherry-yiu
 Christine Song | Marketing/Communications Consult | linkedin.com/in/christineysong
+Giselle Dizon | UX Writer/Content Co-Lead | https://www.linkedin.com/in/giselle-dizon
 Gretchen Howard | Product Management | linkedin.com/in/gretchen-howard-190a2085
 Harrison Katz | UX Researcher | linkedin.com/in/hkatzdev
 Hasham Qaiser | Frontend Developer | linkedin.com/in/hasham-qaiser
