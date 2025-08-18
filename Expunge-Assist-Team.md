@@ -1,7 +1,7 @@
 ### Current Team
 Name | Role | LinkedIn
 -- | -- | --
-Albert Phan | Product Manager | https://www.linkedin.com/in/albert-phan-a0400a19a/
+Albert Phan | Product Manager | linkedin.com/in/albertdphan
 Bonnie Wolfe | Product Manager | linkedin.com/in/bonnieawolfe
 Cheryl Cline | UX Writer/Content Designer | linkedin.com/in/clinecheryl
 Eunice Park | Frontend Developer | https://www.linkedin.com/in/parkeunice
