@@ -1,6 +1,7 @@
 ### Current Team
 Name | Role | LinkedIn
 -- | -- | --
+Albert Phan | Product Manager | https://www.linkedin.com/in/albert-phan-a0400a19a/
 Bonnie Wolfe | Product Manager | linkedin.com/in/bonnieawolfe
 Cheryl Cline | UX Writer/Content Designer | linkedin.com/in/clinecheryl
 Eunice Park | Frontend Developer | https://www.linkedin.com/in/parkeunice
@@ -11,6 +12,7 @@ Melissa Ligertwood | Content Lead/UX Writer | https://www.linkedin.com/in/meliss
 Nikita Adhikari | UX Research | https://www.linkedin.com/in/nikita-adhikari-5467031ab/
 Namitha Murali | UX Researcher | https://www.linkedin.com/in/namitha-murali-164169214/
 Prakriti Dumaru | UX Researcher | https://www.linkedin.com/in/prakriti-dumaru/
+Rama Nugraha | UX Writer |
 Rachel Ichniowski | Product Manager | linkedin.com/in/rachel-ichniowski
 Rick Peng | Product Manager | linkedin.com/in/richardpeng
 Ryan Keller | Developer | https://www.linkedin.com/in/ryanfkeller
