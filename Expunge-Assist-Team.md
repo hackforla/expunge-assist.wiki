@@ -4,15 +4,15 @@ Name | Role | LinkedIn
 Albert Phan | Product Manager | linkedin.com/in/albertdphan
 Bonnie Wolfe | Product Manager | linkedin.com/in/bonnieawolfe
 Cheryl Cline | UX Writer/Content Designer | linkedin.com/in/clinecheryl
-Eunice Park | Frontend Developer | https://www.linkedin.com/in/parkeunice
-Javier Barrera | Frontend Developer | https://www.linkedin.com/feed/
+Eunice Park | Frontend Developer | linkedin.com/in/parkeunice
+Javier Barrera | Frontend Developer | linkedin.com/feed/
 Justin Yeh | UX Design Co-Lead | linkedin.com/in/justyeh
 Maria Weissman | Project Manager, Product Manager | linkedin.com/in/mariaweissman
-Melissa Ligertwood | Content Lead/UX Writer | https://www.linkedin.com/in/melissaligertwood/
-Nikita Adhikari | UX Research | https://www.linkedin.com/in/nikita-adhikari-5467031ab/
-Namitha Murali | UX Researcher | https://www.linkedin.com/in/namitha-murali-164169214/
-Prakriti Dumaru | UX Researcher | https://www.linkedin.com/in/prakriti-dumaru/
-Rama Nugraha | UX Writer |
+Melissa Ligertwood | Content Lead/UX Writer | linkedin.com/in/melissaligertwood/
+Nikita Adhikari | UX Research | linkedin.com/in/nikita-adhikari-5467031ab/
+Namitha Murali | UX Researcher | linkedin.com/in/namitha-murali-164169214/
+Prakriti Dumaru | UX Researcher | linkedin.com/in/prakriti-dumaru/
+Rama Nugraha | UX Writer | linkedin.com/in/rama-setya-nugraha/
 Rachel Ichniowski | Product Manager | linkedin.com/in/rachel-ichniowski
 Rick Peng | Product Manager | linkedin.com/in/richardpeng
 Ryan Keller | Developer | https://www.linkedin.com/in/ryanfkeller
