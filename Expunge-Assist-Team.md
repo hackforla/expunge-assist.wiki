@@ -5,7 +5,7 @@ Albert Phan | Product Manager | linkedin.com/in/albertdphan
 Bonnie Wolfe | Product Manager | linkedin.com/in/bonnieawolfe
 Cheryl Cline | UX Writer/Content Designer | linkedin.com/in/clinecheryl
 Eunice Park | Frontend Developer | linkedin.com/in/parkeunice
-Farnaz S | Product Manger| <>
+Farnaz S | Product Manger| linkedin.com/in/farnaz-s-a3016b1a/
 Javier Barrera | Frontend Developer | linkedin.com/feed/
 Justin Yeh | UX Design Co-Lead | linkedin.com/in/justyeh
 Maria Weissman | Project Manager, Product Manager | linkedin.com/in/mariaweissman
