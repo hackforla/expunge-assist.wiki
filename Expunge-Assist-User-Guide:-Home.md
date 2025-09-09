@@ -1,4 +1,4 @@
-# Home
+# Home / Landing Page
 ## About this page
 - This is the site landing page encountered on navigating to [expungeassist.org](https://expungeassist.org/)
 - This page is intended to give the user an overview of the functionality of Expunge Assist letter generator tool, with details on: 
