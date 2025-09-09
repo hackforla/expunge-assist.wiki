@@ -17,7 +17,7 @@
 
 ## Issue Label
 * Issue label on Issue tab: https://github.com/hackforla/expunge-assist/issues?q=state%3Aopen%20label%3A%22p-feature%3A%20landing%20page%22
-* Issue label on Project board: https://github.com/orgs/hackforla/projects/77/views/1?filterQuery=p-feature%3A+landing+page
+* Issue label on Project board: https://github.com/orgs/hackforla/projects/77/views/1?filterQuery=label%3A%22p-feature%3A+landing+page%22
 
 ## Technical Details
 - React functional component using Material-UI styling
