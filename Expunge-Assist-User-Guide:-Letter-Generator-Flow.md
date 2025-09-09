@@ -21,7 +21,9 @@ Initial URL: /form/intro
 - Browser navigation (refresh, back, etc.) will cause data loss
 - Data is not retained once the browser session is closed
 
-## 1. Initial Static Informational Pages
+## Letter Generator Sections
+
+### 1. Initial Static Informational Pages
 These pages appear for all users in this sequence to provide essential guidance before beginning the letter generation process.
 
 | Page | Purpose |
@@ -38,7 +40,7 @@ These pages appear for all users in this sequence to provide essential guidance 
 
 </details>
 
-## 2. Introductory Input Pages
+### 2. Introductory Input Pages
 These pages collect basic user information and determine the included involvement options for each user. The involvement selection page requires the user to select at least one option before forward navigation becomes available.
 
 | Page | Collects | Paragraph Preview |
@@ -56,7 +58,7 @@ These pages collect basic user information and determine the included involvemen
 
 </details>
 
-## 3. Involvement Details Pages
+### 3. Involvement Details Pages
 These pages conditionally appear only if the involvement category is selected in the Involvement Selection page. Each involvement category follows the same pattern: the user enters the specified information on an input page, then is presented with an editable preview page. Upon completion, they navigate to the next selected involvement category or to the "Final Information" pages if all involvement options have been completed.
 
 | Page | Collects | Paragraph Preview |
@@ -90,7 +92,7 @@ These pages conditionally appear only if the involvement category is selected in
 
 </details>
 
-## 4. Final Information Pages
+### 4. Final Information Pages
 These pages capture the user's goals and motivation for seeking expungement. The pages follow the same flow: input to preview/edit flow.
 
 | Page | Collects | Paragraph Preview |
@@ -109,7 +111,7 @@ These pages capture the user's goals and motivation for seeking expungement. The
 
 </details>
 
-## 5. Review and Download Pages
+### 5. Review and Download Pages
 These final pages allow comprehensive review and completion of the letter generation process. The review page allows the user to edit all of the previously generated letter paragraphs. The Preview and Download allows the user to view the generated letter, and download it after checking a liability release.
 
 | Page | Purpose |
