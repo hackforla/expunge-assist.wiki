@@ -72,7 +72,7 @@ David Lee | UX Designer | linkedin.com/in/davidklee86
 David Wiese | Frontend/Backend | linkedin.com/in/davidwiesedev
 Davide Molino | Frontend Developer | linkedin.com/in/davide-molino
 Eileen Burdekin | Frontend Developer | linkedin.com/in/eburdekin/
-EJ Knighton | Frontend Developer | 
+EJ Knighton | Frontend Developer | linkedin.com/in/ejknighton
 Elijiah A. Davis | Frontend Developer | linkedin.com/in/elijiahadavis
 Elizabeth Brown | UX/UI Designer | linkedin.com/in/elizabeth-brown-9390061a
 Elle Thomas | Ux designer | LinkedIn.com/in/timellethomasux
