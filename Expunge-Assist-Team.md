@@ -20,7 +20,6 @@ Rick Peng | Product Manager | linkedin.com/in/richardpeng
 Ryan Keller | Developer | linkedin.com/in/ryanfkeller
 Shraddha Saraf | Product Manager | linkedin.com/in/shraddhasaraf/
 Sydney Walcoff | Developer Lead | linkedin.com/in/sydneywalcoff
-Taylor King | UX Writer | linkedin.com/in/taylor-king-78315a219/
 Vy Nguyen | UX Designer |linkedin.com/in/vyn-design
 
 
@@ -142,6 +141,7 @@ Serena Sanders | UX Designer & Research | linkedin.com/in/serenasanders
 Snigdha Behara | UX Designer | linkedin.com/in/snigbehara
 Sofia Laguna | UX Researcher | linkedin.com/in/sofialaguna
 Sylvia Nam | UX Research Lead | linkedin.com/in/sylvianam
+Taylor King | UX Writer | linkedin.com/in/taylor-king-78315a219/
 Tierney Sadowski | UX Design & Research | linkedin.com/in/jaredafowler
 Thea Tapp | UX Writer and Content | linkedin.com/in/teaorerejtapp
 Tina Moh | UX Designer/Researcher | linkedin.com/in/tina-moh
