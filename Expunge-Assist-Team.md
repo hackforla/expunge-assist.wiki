@@ -22,7 +22,7 @@ Shraddha Saraf | Product Manager | linkedin.com/in/shraddhasaraf/
 Sydney Walcoff | Developer Lead | linkedin.com/in/sydneywalcoff
 Taylor King | UX Writer | linkedin.com/in/taylor-king-78315a219/
 Vy Nguyen | UX Designer |linkedin.com/in/vyn-design
-Yasmin Kleinbart | UX Writer/Content Designer | linkedin.com/in/yasminkleinbart
+
 
 ### Former Team Members
 
@@ -159,5 +159,6 @@ Valeriya Metla | UX Researcher | linkedin.com/in/valeriyametla
 Vijay Sanikal | Product Manager | linkedin.com/in/vijaysanikal/
 Vyshiali Sundararajan | UX Researcher | linkedin.com/in/vyshiali-sundararajan-156531a5
 Whitney Gould | Frontend Developer | linkedin.com/in/whitney-gould-06062690
+Yasmin Kleinbart | UX Writer/Content Designer | linkedin.com/in/yasminkleinbart
 Yumeng Luo | UX Researcher | linkedin.com/in/yumeng-luo
 
