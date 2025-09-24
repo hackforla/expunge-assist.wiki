@@ -1,5 +1,10 @@
+Research Plan 00x: Declaration Generator Usability Testing
 
 
+*this page is being updated
+
+***
+Old Research Data to be updated
 Below we have detailed all of the research we intend to perform during the Expunge Assist Project.
 
 
