@@ -2,20 +2,34 @@ This page will house all the research done by the Expunge Assist Research team. 
 
 [Summary of Research Plans and Goals](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Research-Plans-and-Goals)
 
-## Research Documents by User Group
+## Research Plans by Number
+* [RP001: Discovery Research, Phase 1](https://github.com/hackforla/expunge-assist/wiki/Discovery-Research---Phase-1)
+* [RP002: Discovery Research, Phase 2](https://github.com/hackforla/expunge-assist/wiki/Discovery-Research-Phase-2)
+* [RP003: Internal Usability Testing, Round 1](https://github.com/hackforla/expunge-assist/wiki/Internal-Usability-Testing,-Round-1)
+* [RP004: Information Gathering Survey](https://github.com/hackforla/expunge-assist/wiki/Research-Plan-1:-Information-Gathering-Survey)
+* [RP005: Terminology Survey](https://github.com/hackforla/expunge-assist/wiki/Research-Plan-2:-Terminology-Survey)
+* [RP006: Internal Usability Testing, Round 2]
+* [RP007: Improve the Color System]
+* [RP008: Declaration Generator Usability Testing] 
+
+
+## Research Plans by User Group (WIP)
 * [Legal Professionals](https://github.com/hackforla/expunge-assist/wiki/Legal-Professionals)
 * [Justice Impacted Individuals](https://github.com/hackforla/expunge-assist/wiki/Justice-Impacted-Individuals)
 
-## Research Documents by Each Plan
+## Research Plans by Status
 _Note:_ Numbered research plans (Research Plan 1, Research Plan 2, etc.) indicate that the research involves target users. 
 
 ### Completed
-* [Discovery Research, Phase 1](https://github.com/hackforla/expunge-assist/wiki/Discovery-Research---Phase-1)
-* [Discovery Research, Phase 2](https://github.com/hackforla/expunge-assist/wiki/Discovery-Research-Phase-2)
-* [Internal Usability Testing, Round 1](https://github.com/hackforla/expunge-assist/wiki/Internal-Usability-Testing,-Round-1)
+* [RP001: Discovery Research, Phase 1](https://github.com/hackforla/expunge-assist/wiki/Discovery-Research---Phase-1)
+* [RP002: Discovery Research, Phase 2](https://github.com/hackforla/expunge-assist/wiki/Discovery-Research-Phase-2)
+* [RP003: Internal Usability Testing, Round 1](https://github.com/hackforla/expunge-assist/wiki/Internal-Usability-Testing,-Round-1)
+* [RP004: Information Gathering Survey](https://github.com/hackforla/expunge-assist/wiki/Research-Plan-1:-Information-Gathering-Survey)
+* [RP005: Terminology Survey](https://github.com/hackforla/expunge-assist/wiki/Research-Plan-2:-Terminology-Survey)
+* [RP006: Internal Usability Testing, Round 2]
 ### In Progress
-* [Research Plan 1: Information Gathering Survey](https://github.com/hackforla/expunge-assist/wiki/Research-Plan-1:-Information-Gathering-Survey)
-* [Research Plan 2: Terminology Survey](https://github.com/hackforla/expunge-assist/wiki/Research-Plan-2:-Terminology-Survey)
+* [RP007: Improve the Color System]
+* [RP008: Declaration Generator Usability Testing] 
 ### Future Research
 
 ---
