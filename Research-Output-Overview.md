@@ -10,7 +10,8 @@ This page will house all the research done by the Expunge Assist Research team. 
 * [RP005: Terminology Survey](https://github.com/hackforla/expunge-assist/wiki/Research-Plan-2:-Terminology-Survey)
 * [RP006: Internal Usability Testing, Round 2]
 * [RP007: Improve the Color System]
-* [RP008: Declaration Generator Usability Testing] 
+* [RP008: Prop 47 Updates]
+* [RP009: Declaration Generator Usability Testing] 
 
 
 ## Research Plans by User Group (WIP)
@@ -27,9 +28,10 @@ _Note:_ Numbered research plans (Research Plan 1, Research Plan 2, etc.) indicat
 * [RP004: Information Gathering Survey](https://github.com/hackforla/expunge-assist/wiki/Research-Plan-1:-Information-Gathering-Survey)
 * [RP005: Terminology Survey](https://github.com/hackforla/expunge-assist/wiki/Research-Plan-2:-Terminology-Survey)
 * [RP006: Internal Usability Testing, Round 2]
+* [RP008: Prop 47 Updates]
 ### In Progress
 * [RP007: Improve the Color System]
-* [RP008: Declaration Generator Usability Testing] 
+* [RP009: Declaration Generator Usability Testing] 
 ### Future Research
 
 ---
