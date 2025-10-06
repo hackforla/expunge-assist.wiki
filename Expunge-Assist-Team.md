@@ -52,7 +52,6 @@ Yasmin Kleinbart	UX Writer/Content Designer	[linkedin.com/in/yasminkleinbart](ht
 
 
 ### Former Team Members
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 Name | Role | LinkedIn
 -- | -- | --
 Adam Mitchell | UX Designer | linkedin.com/in/adam-mitch3ll
