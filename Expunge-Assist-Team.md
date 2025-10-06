@@ -1,4 +1,5 @@
 ### Current Team
+
 Name | Role | LinkedIn
 -- | -- | --
 Albert Phan | PM - Content | linkedin.com/in/albertdphan
@@ -49,7 +50,6 @@ Sydney Walcoff	Developer Lead	[linkedin.com/in/sydneywalcoff](http://linkedin.co
 Taylor King	UX Writer	[linkedin.com/in/taylor-king-78315a219/](https://www.linkedin.com/in/taylor-king-78315a219/)
 Vy Nguyen	UX Designer	https://www.linkedin.com/in/vyn-design/
 Yasmin Kleinbart	UX Writer/Content Designer	[linkedin.com/in/yasminkleinbart](https://www.linkedin.com/in/yasminkleinbart/)
-
 
 ### Former Team Members
 Name | Role | LinkedIn
@@ -320,4 +320,3 @@ Vijay Sanikal	Product Manager	[linkedin.com/in/vijaysanikal/](https://www.linked
 Vyshiali Sundararajan	UX Researcher	[linkedin.com/in/vyshiali-sundararajan-156531a5](https://www.linkedin.com/in/vyshiali-sundararajan-156531a5/)
 Whitney Gould	Frontend Developer	[linkedin.com/in/whitney-gould-06062690](https://www.linkedin.com/in/whitney-gould-06062690/)
 Yumeng Luo	UX Researcher	[linkedin.com/in/yumeng-luo](https://www.linkedin.com/in/yumeng-luo/)
-
