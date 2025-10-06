@@ -1,5 +1,4 @@
 ### Current Team
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 Name | Role | LinkedIn
 -- | -- | --
 Albert Phan | PM - Content | linkedin.com/in/albertdphan
