@@ -5,7 +5,8 @@
 * [EA: Template: Research Roadmap]
 * [EA: Template: Research Plan](https://docs.google.com/document/d/1S0L8qM4l8iMhwW1rTrnweCI5rzICIVoltPMnk8CyNNE/template/preview)
 * [EA: Template: Competitive Analysis](https://docs.google.com/document/d/1uQ_rf1xr_noQ1djTBwUF388F0z5yOoLWcFKdaA8e9FU/template/preview)
-* [EA: Template: Report](https://docs.google.com/document/d/1b9Mx3HFq2SPKA9rAIPlaQnT5QzEgTBJW0iJF0kPLb9k/template/preview)
+* [EA: Template: Report (document)](https://docs.google.com/document/d/1b9Mx3HFq2SPKA9rAIPlaQnT5QzEgTBJW0iJF0kPLb9k/template/preview)
+* [EA: Template: Report (slide deck)](https://docs.google.com/presentation/d/1_8UwEvEh-IShxAynHr_7TlPmpvzKfu7m0EujBTW5fRw/template/preview)
 
 ### Hack for LA and EA Guides (all wip)
 * [Template: Conducting a Peer Review](https://github.com/hackforla/UI-UX/wiki/How-to-Conduct-a-Peer-Review)
