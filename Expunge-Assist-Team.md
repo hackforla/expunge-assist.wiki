@@ -16,7 +16,6 @@ Melissa Ligertwood | UX Writer | linkedin.com/in/melissaligertwood
 Namitha Murali | UX Research Lead | linkedin.com/in/namitha-murali-164169214
 Prakriti Dumaru | UX Researcher | linkedin.com/in/prakriti-dumaru
 Rachel Ichniowski | Product Manager | linkedin.com/in/rachel-ichniowski
-Rama Setya nugraha | UX Writer and Content | linkedin.com/in/rama-setya-nugraha/
 Rick Peng | Product Manager | linkedin.com/in/richardpeng
 Ryan Keller | Developer | https://www.linkedin.com/in/ryanfkeller/
 Shraddha Saraf | Product Manager | linkedin.com/in/shraddhasaraf/
@@ -122,6 +121,7 @@ Nikita Shah | UX Researcher | linkedin.com/in/nikita-shah-266119127
 Perry Fallahi | UX/UI Designer |  
 Phillip Sanchez | Frontend Developer | linkedin.com/in/plang-psm
 Phuong Van | UX Designer | linkedin.com/in/phuong-van
+Rama Setya nugraha | UX Writer and Content | linkedin.com/in/rama-setya-nugraha/
 Raman Kala | Frontend/Backend Developer | linkedin.com/in/raman-kala-3b1b79213
 Rhianna Bennett | UX Researcher | linkedin.com/in/rhiannabennett
 Rong Ann Chou | UX Researcher | linkedin.com/in/rong-ann-chou
