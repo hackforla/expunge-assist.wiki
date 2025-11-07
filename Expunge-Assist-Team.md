@@ -12,7 +12,6 @@ EJ Knighton | Frontend Developer | kedin.com/in/ejknighton/
 Farnaz Siddiqui | Product Manager | https://www.linkedin.com/in/farnaz-s-a3016b1a/
 Javier Barrera | Frontend Developer | linkedin.com/feed/
 Justin Yeh | UX Design Co-Lead | linkedin.com/in/justyeh
-Maria Weissman | Project Manager, Product Manager | linkedin.com/in/mariaweissman
 Melissa Ligertwood | UX Writer | linkedin.com/in/melissaligertwood
 Namitha Murali | UX Research Lead | linkedin.com/in/namitha-murali-164169214
 Prakriti Dumaru | UX Researcher | linkedin.com/in/prakriti-dumaru
@@ -105,6 +104,7 @@ Larisa Gavrilova | UX Researcher | linkedin.com/in/larisa-gavrilova
 Lexie Ulven | Product Manager | linkedin.com/in/alexandra-ulven-9ba851104
 Mahmoud A. | Designer Product Manager | linkedin.com/in/mahmoud-danladi-miller-a8837711a
 Marco Barrera | Frontend Developer | linkedin.com/in/marco-barrera
+Maria Weissman | Project Manager, Product Manager | linkedin.com/in/mariaweissman
 Melissa Renau Cano | UX Researcher | linkedin.com/in/melissa-renau-cano
 Michael Aguilar | UX Researcher | linkedin.com/in/mjaguilar
 Michelle Bui | UX/UI Designer | linkedin.com/in/michelleuyenbui
