@@ -1,8 +1,7 @@
 ### Current Team
 
 Albert Phan | PM - Content | linkedin.com/in/albertdphan
--- | -- | --
-Ankush Ashok Kumar | UX Designer |  
+-- | -- | --  
 Bonnie Wolfe | Product Manager | linkedin.com/in/bonnieawolfe
 Cesar Diaz | Developer | linkedin.com/in/cesar-a-diaz14/
 Cheryl Cline | UX Writer/Content Designer | linkedin.com/in/clinecheryl
@@ -37,6 +36,7 @@ Analicia Mejia Mesinas | UX Research & Product Management | linkedin.com/in/amej
 Andre Oosthuizen | UX Researcher | linkedin.com/in/andreuxr
 Angela Molina | Product Manager | linkedin.com/in/angela-r-molina
 Anita Morales | UX Design Co-Lead | linkedin.com/in/a-morales
+Ankush Ashok Kumar | UX Designer |
 Anthony Wells | Developer | linkedin.com/in/awells91
 Apurva Barve | UX Researcher/ Product Manager | linkedin.com/in/apurva-b-39744016
 Arpita | Frontend | linkedin.com/in/arpya
