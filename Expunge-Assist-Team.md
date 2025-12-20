@@ -8,7 +8,7 @@ Eunice Park | Frontend Developer | https://www.linkedin.com/in/parkeunice/
 EJ Knighton | Frontend Developer | kedin.com/in/ejknighton/
 Farnaz Siddiqui | Product Manager | https://www.linkedin.com/in/farnaz-s-a3016b1a/
 Javier Barrera | Frontend Developer | linkedin.com/feed/
-Justin Yeh | UX Design Co-Lead | linkedin.com/in/justyeh
+Justin Yeh | UX Design Lead | linkedin.com/in/justyeh
 Melissa Ligertwood | UX Writer | linkedin.com/in/melissaligertwood
 Namitha Murali | UX Research Lead | linkedin.com/in/namitha-murali-164169214
 Prakriti Dumaru | UX Research Lead | linkedin.com/in/prakriti-dumaru
