@@ -1,7 +1,6 @@
 ### Current Team
 
 Albert Phan | PM - Content | linkedin.com/in/albertdphan
--- | -- | --  
 Bonnie Wolfe | Product Manager | linkedin.com/in/bonnieawolfe
 Cesar Diaz | Developer | linkedin.com/in/cesar-a-diaz14/
 Cheryl Cline | UX Writer/Content Designer | linkedin.com/in/clinecheryl
