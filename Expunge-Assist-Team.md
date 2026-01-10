@@ -1,16 +1,28 @@
 ### Current Team
 Albert Phan | Product Manager | linkedin.com/in/albertdphan
+
 Bonnie Wolfe | Product Manager | linkedin.com/in/bonnieawolfe
+
 Cesar Diaz | Developer | linkedin.com/in/cesar-a-diaz14/
+
 Eunice Park | Frontend Developer | https://www.linkedin.com/in/parkeunice/
+
 EJ Knighton | Frontend Developer | kedin.com/in/ejknighton/
+
 Farnaz Siddiqui | Product Manager | https://www.linkedin.com/in/farnaz-s-a3016b1a/
+
 Javier Barrera | Frontend Developer | linkedin.com/feed/
+
 Justin Yeh | UX Design Lead | linkedin.com/in/justyeh
+
 Namitha Murali | UX Research Lead | linkedin.com/in/namitha-murali-164169214
+
 Prakriti Dumaru | UX Research Lead | linkedin.com/in/prakriti-dumaru
+
 Ryan Keller | Developer | https://www.linkedin.com/in/ryanfkeller/
+
 Shraddha Saraf | Product Manager | linkedin.com/in/shraddhasaraf/
+
 Vy Nguyen | UX Designer | https://www.linkedin.com/in/vyn-design/
 
 
