@@ -1,4 +1,5 @@
 ### Current Team
+Name | Position | Linkedin
 -- | -- | --
 Bonnie Wolfe | Product Manager | linkedin.com/in/bonnieawolfe
 Albert Phan | Product Manager | linkedin.com/in/albertdphan
@@ -16,6 +17,7 @@ Vy Nguyen | UX Designer | https://www.linkedin.com/in/vyn-design/
 
 
 ### Former Team Members
+Name | Position | Linkedin
 -- | -- | --
 Adam Mitchell | UX Designer | linkedin.com/in/adam-mitch3ll
 Ailin C | Frontend | linkedin.com/in/ailinluca
