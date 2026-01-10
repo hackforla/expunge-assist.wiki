@@ -1,6 +1,6 @@
 ### Current Team
-Bonnie Wolfe | Product Manager | linkedin.com/in/bonnieawolfe
 -- | -- | --
+Bonnie Wolfe | Product Manager | linkedin.com/in/bonnieawolfe
 Albert Phan | Product Manager | linkedin.com/in/albertdphan
 Cesar Diaz | Developer | linkedin.com/in/cesar-a-diaz14/
 Eunice Park | Frontend Developer | https://www.linkedin.com/in/parkeunice/
@@ -16,8 +16,8 @@ Vy Nguyen | UX Designer | https://www.linkedin.com/in/vyn-design/
 
 
 ### Former Team Members
-Adam Mitchell | UX Designer | linkedin.com/in/adam-mitch3ll
 -- | -- | --
+Adam Mitchell | UX Designer | linkedin.com/in/adam-mitch3ll
 Ailin C | Frontend | linkedin.com/in/ailinluca
 Alba Garcia | UX Researcher | linkedin.com/in/alba-garcia-alonso
 Alex Choi | Frontend | linkedin.com/in/alex-k-choi
