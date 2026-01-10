@@ -1,25 +1,18 @@
 ### Current Team
-Albert Phan | PM - Content | linkedin.com/in/albertdphan
--- | -- | --
+Albert Phan | Product Manager | linkedin.com/in/albertdphan
 Bonnie Wolfe | Product Manager | linkedin.com/in/bonnieawolfe
 Cesar Diaz | Developer | linkedin.com/in/cesar-a-diaz14/
-Cheryl Cline | UX Writer/Content Designer | linkedin.com/in/clinecheryl
 Eunice Park | Frontend Developer | https://www.linkedin.com/in/parkeunice/
 EJ Knighton | Frontend Developer | kedin.com/in/ejknighton/
 Farnaz Siddiqui | Product Manager | https://www.linkedin.com/in/farnaz-s-a3016b1a/
 Javier Barrera | Frontend Developer | linkedin.com/feed/
 Justin Yeh | UX Design Lead | linkedin.com/in/justyeh
-Melissa Ligertwood | UX Writer | linkedin.com/in/melissaligertwood
 Namitha Murali | UX Research Lead | linkedin.com/in/namitha-murali-164169214
 Prakriti Dumaru | UX Research Lead | linkedin.com/in/prakriti-dumaru
-Rachel Ichniowski | Product Manager | linkedin.com/in/rachel-ichniowski
-Rama Setya nugraha | UX Writer and Content | linkedin.com/in/rama-setya-nugraha/
-Rick Peng | Product Manager | linkedin.com/in/richardpeng
 Ryan Keller | Developer | https://www.linkedin.com/in/ryanfkeller/
 Shraddha Saraf | Product Manager | linkedin.com/in/shraddhasaraf/
-Taylor King | UX Writer | linkedin.com/in/taylor-king-78315a219/
 Vy Nguyen | UX Designer | https://www.linkedin.com/in/vyn-design/
-Yasmin Kleinbart | UX Writer/Content Designer | linkedin.com/in/yasminkleinbart
+
 
 ### Former Team Members
 Adam Mitchell | UX Designer | linkedin.com/in/adam-mitch3ll
@@ -50,6 +43,7 @@ Bridget Ofomhi | Product Manager | linkedin.com/in/bridget-ofomhi-08b72b193
 Britney Veal | UX Researcher | linkedin.com/in/britney-veal-5b641516b
 Cade Mallett | Frontend |  
 Charlotte Soestini | UI/UX Designer |  
+Cheryl Cline | UX Writer/Content Designer | linkedin.com/in/clinecheryl
 Christina Campbell | UX/UI Designer | linkedin.com/in/christinaecampbell
 Christine Ving | UX Designer | linkedin.com/in/christineving
 Claudia Jankowski | UX Writer/Content Designer | linkedin.com/in/claudjankowski
@@ -95,12 +89,14 @@ Kelsey Justis | Frontend Developer | linkedin.com/in/kelseyjustis
 Kelsey Robbins | UX Researcher | linkedin.com/in/kelseyrobbins
 Kevin Moutoucarpin | UX Researcher | linkedin.com/in/kevinmoutoucarpin
 Kimali Piyasena | UX Researcher | linkedin.com/in/kimali-p-633a5b132
+Kyle Whitaker | UX Writing/Researcher | linkedin.com/in/kyle-whitaker-81bbb188
 Lane Mitchell | Product Manager | linkedin.com/in/lanemitch
 Larisa Gavrilova | UX Researcher | linkedin.com/in/larisa-gavrilova
 Lexie Ulven | Product Manager | linkedin.com/in/alexandra-ulven-9ba851104
 Mahmoud A. | Designer Product Manager | linkedin.com/in/mahmoud-danladi-miller-a8837711a
 Marco Barrera | Frontend Developer | linkedin.com/in/marco-barrera
 Maria Weissman | Project Manager, Product Manager | linkedin.com/in/mariaweissman
+Melissa Ligertwood | UX Writer | linkedin.com/in/melissaligertwood
 Melissa Renau Cano | UX Researcher | linkedin.com/in/melissa-renau-cano
 Michael Aguilar | UX Researcher | linkedin.com/in/mjaguilar
 Michelle Bui | UX/UI Designer | linkedin.com/in/michelleuyenbui
@@ -108,7 +104,6 @@ Mike Goode | Frontend Developer |  
 Minqi Chai | UX Research / Lead | linkedin.com/in/minqi-chai-ph-d-25981a94
 Mireya V. Aviles | PM Design | linkedin.com/in/mireyavanessa
 Myranda Pierce | Project Management, Research | linkedin.com/in/myrandapierce
-Kyle Whitaker | UX Writing/Researcher | linkedin.com/in/kyle-whitaker-81bbb188
 Nana Yaa Ansah | UX/UI Designer | linkedin.com/in/nanayaa
 Nick Doyle | UX Researcher / Lead | linkedin.com/in/nicolasdoyle1
 Nikita Adhikari | UX Research | linkedin.com/in/nikita-adhikari-5467031ab/
@@ -118,7 +113,10 @@ Nikita Shah | UX Researcher | linkedin.com/in/nikita-shah-266119127
 Perry Fallahi | UX/UI Designer |  
 Phillip Sanchez | Frontend Developer | linkedin.com/in/plang-psm
 Phuong Van | UX Designer | linkedin.com/in/phuong-van
+Rachel Ichniowski | Product Manager | linkedin.com/in/rachel-ichniowski
+Rama Setya nugraha | UX Writer and Content | linkedin.com/in/rama-setya-nugraha/
 Raman Kala | Frontend/Backend Developer | linkedin.com/in/raman-kala-3b1b79213
+Rick Peng | Product Manager | linkedin.com/in/richardpeng
 Rhianna Bennett | UX Researcher | linkedin.com/in/rhiannabennett
 Rong Ann Chou | UX Researcher | linkedin.com/in/rong-ann-chou
 Rosalyn Broddie | UX Dessigner | linkedin.com/in/rosalyn-broddie
@@ -139,6 +137,7 @@ Snigdha Behara | UX Designer | linkedin.com/in/snigbehara
 Sofia Laguna | UX Researcher | linkedin.com/in/sofialaguna
 Sydney Walcoff | Developer Lead | linkedin.com/in/sydneywalcoff
 Sylvia Nam | UX Research Lead | linkedin.com/in/sylvianam
+Taylor King | UX Writer | linkedin.com/in/taylor-king-78315a219/
 Tierney Sadowski | UX Design & Research | linkedin.com/in/jaredafowler
 Thea Tapp | UX Writer and Content | linkedin.com/in/teaorerejtapp
 Tina Moh | UX Designer/Researcher | linkedin.com/in/tina-moh
@@ -156,5 +155,6 @@ Valeriya Metla | UX Researcher | linkedin.com/in/valeriyametla
 Vijay Sanikal | Product Manager | linkedin.com/in/vijaysanikal/
 Vyshiali Sundararajan | UX Researcher | linkedin.com/in/vyshiali-sundararajan-156531a5
 Whitney Gould | Frontend Developer | linkedin.com/in/whitney-gould-06062690
+Yasmin Kleinbart | UX Writer/Content Designer | linkedin.com/in/yasminkleinbart
 Yumeng Luo | UX Researcher | linkedin.com/in/yumeng-luo
   
