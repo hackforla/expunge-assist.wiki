@@ -160,4 +160,3 @@ Vyshiali Sundararajan | UX Researcher | linkedin.com/in/vyshiali-sundararajan-15
 Whitney Gould | Frontend Developer | linkedin.com/in/whitney-gould-06062690
 Yasmin Kleinbart | UX Writer/Content Designer | linkedin.com/in/yasminkleinbart
 Yumeng Luo | UX Researcher | linkedin.com/in/yumeng-luo
-  
