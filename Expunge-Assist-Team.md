@@ -12,6 +12,7 @@ Justin Yeh | UX Design Lead | linkedin.com/in/justyeh
 Namitha Murali | UX Research Lead | linkedin.com/in/namitha-murali-164169214
 Prakriti Dumaru | UX Research Lead | linkedin.com/in/prakriti-dumaru
 Ryan Keller | Developer | https://www.linkedin.com/in/ryanfkeller/
+Sarah Jackson | Ux Research |
 Shraddha Saraf | Product Manager | linkedin.com/in/shraddhasaraf/# 
 Vy Nguyen | UX Designer | https://www.linkedin.com/in/vyn-design/
 
