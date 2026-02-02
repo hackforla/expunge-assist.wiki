@@ -3,7 +3,7 @@ Welcome Researchers!
 
 ### Project Board:
 See what we are working on by tickets
-- [Project Board, filter by Research issue](https://github.com/hackforla/expunge-assist/projects/1?card_filter_query=label%3A%22role%3A+research%22)
+- [Project Board, filter by Research issue](https://github.com/orgs/hackforla/projects/77/views/7)
 
 ### Research Output
 See the status of all our research projects
