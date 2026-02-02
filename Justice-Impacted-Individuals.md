@@ -1,6 +1,5 @@
 _Stakeholder Interviews:_
 * [Stakeholder Interview #1](https://docs.google.com/document/d/1izktc--6d8PAN7ayw6l74X5bfvbxN6bc)
-* [Stakeholder Interview #2](https://docs.google.com/document/d/1P-l8f3UNZFNWtPJePuPYdwLuD5uBBV2E)
 * [Interviews with Participants at Legal Clinics](https://docs.google.com/document/d/1ROOo89beWfjyE_UFcxnovPC03eV-QnyoTAEJ_KS_MVI)
 
 _Personas:_
