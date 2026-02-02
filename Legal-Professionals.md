@@ -13,7 +13,7 @@ _Personas:_
 _Service Map:_
 * [Service Map from Second Phase of Discovery Research](https://docs.google.com/document/d/1J1nmW8WvGrZJ56JYm19Gv64375rufCmM)
     
-  ## For Research Participants
+## For Research Participants
     
   ### Recruitment
     
