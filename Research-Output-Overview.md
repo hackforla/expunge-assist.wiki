@@ -15,10 +15,11 @@ _Note:_ Numbered research plans (Research Plan 1, Research Plan 2, etc.) indicat
 * [RP003: Internal Usability Testing, Round 1](https://github.com/hackforla/expunge-assist/wiki/Internal-Usability-Testing,-Round-1)
 * [RP004: Information Gathering Survey](https://github.com/hackforla/expunge-assist/wiki/Research-Plan-1:-Information-Gathering-Survey)
 * [RP005: Terminology Survey](https://github.com/hackforla/expunge-assist/wiki/Research-Plan-2:-Terminology-Survey)
-* [RP006: Internal Usability Testing, Round 2]
-* [RP008: Prop 47 Updates]
+
 
 ### In Progress
+* [RP006: Internal Usability Testing, Round 2]
+* [RP008: Prop 47 Updates]
 * [RP007: Improve the Color System]
 * [RP009: Declaration Generator Usability Testing]
 
