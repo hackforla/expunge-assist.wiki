@@ -5,8 +5,6 @@ _Stakeholder Interviews:_
 
 _Personas:_
 * [Record Clearance Event Personas](https://drive.google.com/drive/u/0/folders/12-1yK0UMW_XH1Q6sTtlXmq0LjVu7E_Tr)
-* [Legal Clinic Personas](https://docs.google.com/document/d/185mp79LvhY80w7LIctKHiHKO8uCIWRTu)
 
 _Service Map:_
 * [Service Map from First Phase of Discovery Research](https://drive.google.com/file/d/1ZW6GgfifgjunNKvji2oK-ct2TA5QHTG-/view)
-* [Service Map from Second Phase of Discovery Research](https://docs.google.com/document/d/1J1nmW8WvGrZJ56JYm19Gv64375rufCmM)
