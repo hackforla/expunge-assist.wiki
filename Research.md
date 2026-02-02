@@ -1,6 +1,5 @@
 ### Research Plans
 * [Research Output Overview](https://github.com/hackforla/expunge-assist/wiki/Research-Output-Overview) 
-* [Research Plans and Goals](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Research-Plans-and-Goals)
 
 ### Research Assets
 * [About UX Research for Expunge Assist](https://github.com/hackforla/expunge-assist/wiki/UX-Researcher)
