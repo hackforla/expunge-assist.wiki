@@ -36,4 +36,4 @@ _Note:_ Numbered research plans (Research Plan 1, Research Plan 2, etc.) indicat
 
 ---
 ### Related Wiki Pages
-- [Research Home](https://github.com/hackforla/expunge-assist/wiki/Expunge-Assist-Research)
+- [Research Home](https://github.com/hackforla/expunge-assist/wiki/Research)
