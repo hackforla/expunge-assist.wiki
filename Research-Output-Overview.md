@@ -34,7 +34,7 @@ _Note:_ Numbered research plans (Research Plan 1, Research Plan 2, etc.) indicat
 * [RP006: Internal Usability Testing, Round 2]
 * [RP007: Improve the Color System]
 * [RP008: Prop 47 Updates]
-* [RP009: Declaration Generator Usability Testing]
+* [RP009: Declaration Generator Usability Testing](https://docs.google.com/document/d/1TzlcIvuuthAht2epm10O1EXpWcQcpcG_UoCA-g22q_8/edit?tab=t.0)
 
 ## Issue Links
 * [UX Research Issues](https://github.com/hackforla/expunge-assist/issues?q=is%3Aissue%20label%3A%22role%3A%20research%22)
