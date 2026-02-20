@@ -29,8 +29,8 @@ Recent California clean slate laws, namely AB 1076 and SB 731, make most misdeme
 ## Project One Sheet
 You can access our Project One Sheet [here](https://docs.google.com/document/d/1Xwbyumj7zm5jluCh2MWHUs2mXwU4xXNoUxgUuWTzGaE/edit).
 
-##User Journey
-a general floe of what the user journey looks like is present in [figma](https://www.figma.com/design/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?node-id=2-34&p=f&t=WrCKuJlK31na9bgv-0).
+## User Journey
+A general flo2 of what the user journey looks like when someone is trying the letter generator is present in [figma](https://www.figma.com/design/hYqRxmBVtJbDv9DJXV6nra/Expunge-Assist-Main-Figma?node-id=2-34&p=f&t=WrCKuJlK31na9bgv-0).
 
 ## Project Accomplishment Timeline
 **History**
