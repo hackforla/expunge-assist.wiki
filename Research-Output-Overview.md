@@ -17,7 +17,7 @@ _Note:_ Numbered research plans (Research Plan 1, Research Plan 2, etc.) indicat
 
 
 ### In Progress
-* [RP005: Terminology Survey](https://github.com/hackforla/expunge-assist/wiki/Research-Plan-2:-Terminology-Survey)
+* [RP005: Terminology Survey]
 * [RP006: Internal Usability Testing, Round 2]
 * [RP007: Improve the Color System]
 * [RP008: Prop 47 Updates]
