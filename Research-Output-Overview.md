@@ -21,7 +21,7 @@ _Note:_ Numbered research plans (Research Plan 1, Research Plan 2, etc.) indicat
 * [RP006: Internal Usability Testing, Round 2]
 * [RP007: Improve the Color System](https://github.com/hackforla/expunge-assist/wiki/RP007:-Improve-the-Color-System)
 * [RP008: Prop 47 Updates]
-* [RP009: Declaration Generator Usability Testing]
+* [RP009: Declaration Generator Usability Testing](https://github.com/hackforla/expunge-assist/wiki/RP009-%E2%80%90-Declaration-Generator-Usability-Testing)
 
 ### Future Research
 
