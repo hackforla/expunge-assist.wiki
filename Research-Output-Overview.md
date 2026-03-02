@@ -19,7 +19,7 @@ _Note:_ Numbered research plans (Research Plan 1, Research Plan 2, etc.) indicat
 ### In Progress
 * [RP005: Terminology Survey]
 * [RP006: Internal Usability Testing, Round 2]
-* [RP007: Improve the Color System]
+* [RP007: Improve the Color System](https://github.com/hackforla/expunge-assist/wiki/RP007:-Improve-the-Color-System)
 * [RP008: Prop 47 Updates]
 * [RP009: Declaration Generator Usability Testing](https://docs.google.com/document/d/1TzlcIvuuthAht2epm10O1EXpWcQcpcG_UoCA-g22q_8/edit?tab=t.0)
 
